@@ -1,0 +1,46 @@
+:root {
+  /* ===== ألوان أساسية للواجهة ===== */
+  --bg-void: #05070a;
+  --bg-panel: rgba(15, 18, 24, 0.86);
+  --bg-panel-solid: #12151c;
+  --border-soft: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.28);
+
+  --text-primary: #f5f6f8;
+  --text-secondary: rgba(245, 246, 248, 0.7);
+  --text-muted: rgba(245, 246, 248, 0.45);
+
+  --accent-gold: #d4af37;
+  --accent-gold-soft: rgba(212, 175, 55, 0.35);
+
+  --positive: #2fbf5f;
+  --positive-bg: rgba(47, 191, 95, 0.16);
+  --positive-border: #2fbf5f;
+
+  --negative: #e2453c;
+  --negative-bg: rgba(226, 69, 60, 0.16);
+  --negative-border: #e2453c;
+
+  --shadow-deep: 0 18px 50px rgba(0, 0, 0, 0.55);
+  --shadow-soft: 0 6px 20px rgba(0, 0, 0, 0.35);
+
+  /* ===== خطوط ===== */
+  --font-main: "Tajawal", "Cairo", "Segoe UI", system-ui, sans-serif;
+
+  /* ===== حركة ===== */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 340ms;
+  --dur-slow: 500ms;
+
+  /* ===== مقاسات ===== */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --scoreboard-w: 108px;
+}
+
+/* لون افتراضي محايد للفرق قبل اختيار لون خاص */
+:root {
+  --team-default: #6c8ebf;
+}
