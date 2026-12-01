@@ -5,10 +5,10 @@ const VIEW_MAX_W = 520;
 /**
  * نافذة تحديد الجزء الظاهر من الصورة: الإطار بنفس شكل (نسبة) النافذة اللي الصورة
  * هتظهر فيها. اسحب الصورة لتحريكها، واستخدم المنزلق (أو عجلة الماوس) للتكبير.
- * الصورة الأصلية بتفضل محفوظة دايمًا، فتقدر تعدّل القص في أي وقت.
+ * الصورة الأصلية هي الوحيدة المحفوظة، والقص بيتخزّن كبيانات بس.
  *  - src: الصورة الأصلية (dataUrl أو blob URL)
  *  - initialRect: آخر قص متحفوظ { sx, sy, sw, sh } (اختياري)
- *  - onConfirm({ cropped, rect, original }): original = المصدر الحالي (لو اتبدّل بصورة تانية)
+ *  - onConfirm({ rect, original, replaced }): rect نسبي لحجم الأصل، replaced = اتبدّلت بصورة تانية
  *  - onCancel(): إلغاء
  */
 export default function ImageCropModal({ src, aspect = 1, initialRect = null, onConfirm, onCancel }) {
@@ -100,21 +100,16 @@ export default function ImageCropModal({ src, aspect = 1, initialRect = null, on
   };
 
   const confirm = () => {
-    if (!nat || !imgRef.current) return;
+    if (!nat) return;
+    // مكان القص كنِسَب من حجم الصورة الأصلية (الصورة نفسها مش بتتعدّل ولا بتتنسخ)
     const sw = viewW / scale;
     const sh = viewH / scale;
     const sx = -pos.x / scale;
     const sy = -pos.y / scale;
-    const outW = Math.max(1, Math.min(1600, Math.round(sw)));
-    const outH = Math.max(1, Math.round(outW / aspect));
-    const canvas = document.createElement("canvas");
-    canvas.width = outW;
-    canvas.height = outH;
-    canvas.getContext("2d").drawImage(imgRef.current, sx, sy, sw, sh, 0, 0, outW, outH);
     onConfirm({
-      cropped: canvas.toDataURL("image/webp", 0.92),
       rect: { nx: sx / nat.w, ny: sy / nat.h, nw: sw / nat.w, nh: sh / nat.h },
       original: curSrc,
+      replaced,
     });
   };
 

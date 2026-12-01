@@ -25,3 +25,12 @@
 npm install   # أول مرة بس
 npm start     # أو npm run dev
 ```
+
+## Data & images (important)
+When you run the app with `start.bat` (dev server), everything you add in the admin panel is saved as real files inside the project:
+- `public/seed-data.json` – questions, helpers, modes, region settings, etc.
+- `public/user-images/` – every image you upload.
+
+Commit and push these two with the rest of the code, and anyone who opens the app sees your content.
+
+Use the admin button **تصدير إلى ملفات التطبيق** to gather every image/data into these files without duplicates (identical images are stored once, named by their content hash).

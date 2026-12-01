@@ -9,7 +9,9 @@ import React, {
 } from "react";
 import { mergeIncoming } from "../storage/merge.js";
 import { loadState, saveState, resetAllData as resetStorage, parseBackupJson } from "../storage/storage";
-import { hydrateImageCache, clearAllImages, restoreImagesFromBackup, restoreCropRects, migrateInlineImagesToStore } from "../storage/imageCache";
+import { prepareBundledSeed, markSeedApplied, writeSeedToProject } from "../storage/seed.js";
+import { applySeedState } from "../storage/merge.js";
+import { hydrateImageCache, clearAllImages, restoreImagesFromBackup, restoreCropRects, migrateInlineImagesToStore, migrateIdbImagesToFiles, migrateLegacyCroppedFiles, prepareCrops } from "../storage/imageCache";
 import { uid } from "../utils/id";
 import { pickRandom, shuffle } from "../utils/shuffle";
 import {
@@ -31,6 +33,7 @@ import {
 } from "../data/constants";
 import { aramPackPoints } from "../utils/aramBridge.js";
 import { RUNETERRA_ID, ARAM_ID, TIEBREAKER_ID, TIEBREAKER_QUESTIONS_PER_PLAYER } from "../data/regions";
+import Loader from "../components/Loader.jsx";
 
 const GameStateContext = createContext(null);
 
@@ -1328,6 +1331,10 @@ function rootReducer(state, action) {
     return action.freshState;
   }
 
+  if (action.type === "APPLY_SEED") {
+    return applySeedState(state, action.seed);
+  }
+
   if (action.type === "SET_INTRO_TEXT") {
     // عنوان/نص إنترو رونتيرا وأرام (بيتعدّلوا من لوحة التحكم)
     return {
@@ -1479,6 +1486,7 @@ export function GameProvider({ children }) {
   useEffect(() => {
     (async () => {
       await hydrateImageCache();
+      let working = state;
 
       if (!state.imagesMigrated) {
         const { state: migratedState, migratedCount } = await migrateInlineImagesToStore(state);
@@ -1486,8 +1494,45 @@ export function GameProvider({ children }) {
         if (migratedCount > 0) {
           saveState(finalState);
         }
+        working = finalState;
         dispatch({ type: "RESET_ALL", freshState: finalState });
       }
+
+      // وقت التشغيل المحلي: صور المتصفح (IndexedDB) بتتنقل لملفات حقيقية جوه المشروع
+      if (import.meta.env.DEV) {
+        const { state: fileState, count } = await migrateIdbImagesToFiles(working);
+        if (count > 0) {
+          working = fileState;
+          saveState(fileState);
+          dispatch({ type: "RESET_ALL", freshState: fileState });
+        }
+      }
+
+      // صور كانت مقصوصة + أصل (نظام قديم): الأصل بس هو المحفوظ، والقص بيتحول لبيانات
+      if (import.meta.env.DEV) {
+        const legacy = await migrateLegacyCroppedFiles(working);
+        if (legacy.count > 0) {
+          working = legacy.state;
+          saveState(legacy.state);
+          dispatch({ type: "RESET_ALL", freshState: legacy.state });
+        }
+      }
+
+      // ملف البداية المدمج مع التطبيق (لو موجود وجديد)
+      // (على جهازك وقت التشغيل المحلي، بيانات المتصفح هي الأصل: ملف البداية بيتطبّق بس لو
+      // المتصفح فاضي — مثلًا بعد ما تنزّل المشروع من GitHub على جهاز جديد)
+      const localHasContent =
+        (working.helpers || []).length > 0 ||
+        Object.values(working.regionsData || {}).some((r) => (r.questionBank || []).length > 0);
+      const seed = import.meta.env.DEV && localHasContent ? null : await prepareBundledSeed();
+      if (seed) {
+        dispatch({ type: "APPLY_SEED", seed: seed.state });
+        markSeedApplied(seed.version);
+      }
+
+      // نجهّز الصور المقصوصة في الذاكرة (القص بيتطبّق وقت العرض على الأصل)
+      await prepareCrops(working);
+      if (seed) await prepareCrops(seed.state);
 
       setImagesReady(true);
     })();
@@ -1499,6 +1544,16 @@ export function GameProvider({ children }) {
   useEffect(() => {
     saveState(state);
   }, [state]);
+
+  // وضع التطوير (start.bat): بيحدّث public/seed-data.json أوتوماتيك بآخر بيانات مفتوحة،
+  // فأي حد يحمّل المشروع من GitHub يلاقي نفس البيانات من غير تصدير يدوي.
+  useEffect(() => {
+    if (!import.meta.env.DEV || !imagesReady) return undefined;
+    const t = setTimeout(() => {
+      writeSeedToProject(stateRef.current).catch(() => {});
+    }, 4000);
+    return () => clearTimeout(t);
+  }, [state.regionsData, state.helpers, state.playerIcons, state.globalAssets, state.introTexts, imagesReady]);
 
   const actions = useMemo(
     () => ({
@@ -1609,6 +1664,7 @@ export function GameProvider({ children }) {
       clearPinnedHelper: (participantId) =>
         dispatch({ type: "CLEAR_PINNED_HELPER", participantId }),
       clearAllPinnedHelpers: () => dispatch({ type: "CLEAR_ALL_PINNED_HELPERS" }),
+      replaceAll: (freshState) => dispatch({ type: "RESET_ALL", freshState }),
       clearRegionPinnedHelpers: () => dispatch({ type: "CLEAR_REGION_PINNED_HELPERS" }),
       setIntroText: (key, patch) => dispatch({ type: "SET_INTRO_TEXT", key, patch }),
       advanceMapTurn: () => dispatch({ type: "ADVANCE_MAP_TURN" }),
@@ -1633,7 +1689,15 @@ export function GameProvider({ children }) {
     []
   );
 
-  const value = useMemo(() => ({ state, actions }), [state, actions]);
+  // لما صورة مقصوصة تجهز (بعد ما الواجهة اترسمت)، نعمل تحديث خفيف عشان تظهر
+  const [imagesVersion, setImagesVersion] = useState(0);
+  useEffect(() => {
+    const bump = () => setImagesVersion((v) => v + 1);
+    window.addEventListener("lol-images-updated", bump);
+    return () => window.removeEventListener("lol-images-updated", bump);
+  }, []);
+
+  const value = useMemo(() => ({ state, actions }), [state, actions, imagesVersion]);
 
   if (!imagesReady) {
     return (
@@ -1645,12 +1709,9 @@ export function GameProvider({ children }) {
           alignItems: "center",
           justifyContent: "center",
           background: "#070a10",
-          color: "#d4af37",
-          fontWeight: 800,
-          fontSize: "1.1rem",
         }}
       >
-        جارٍ التحميل...
+        <Loader />
       </div>
     );
   }

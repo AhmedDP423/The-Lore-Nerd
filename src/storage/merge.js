@@ -109,3 +109,35 @@ export function mergeIncoming(state, incoming, scope = "all") {
     imageRefs: collectImageRefs(touched),
   };
 }
+
+
+/**
+ * تطبيق ملف البداية (seed) المدمج مع التطبيق على حالة موجودة (أو فاضية لأول مرة):
+ *  - الأسئلة والمساعدين: دمج بالكود (الجديد بيتضاف، المتغيّر بيتحدّث، اللي صنعه المستخدم بنفسه بيفضل).
+ *  - إعدادات المناطق (الـModes والخلفيات والإنترو) والأصول العامة والنصوص: من ملف البداية.
+ *  - أيقونات اللاعبين: بتاعة الملف + أي أيقونات أضافها المستخدم بنفسه.
+ *  - الجلسة وإعداداتها مش بتتأثر.
+ */
+export function applySeedState(state, seed) {
+  const merged = mergeIncoming(state, seed, "all").state;
+
+  const regionsData = {};
+  for (const [rid, region] of Object.entries(merged.regionsData)) {
+    const sr = seed.regionsData?.[rid];
+    regionsData[rid] = sr ? { ...region, ...sr, questionBank: region.questionBank } : region;
+  }
+
+  const seedIcons = Array.isArray(seed.playerIcons) ? seed.playerIcons : [];
+  const seedIconIds = new Set(seedIcons.map((i) => i.id));
+  const playerIcons = seedIcons.length
+    ? [...seedIcons, ...(merged.playerIcons || []).filter((i) => !seedIconIds.has(i.id))]
+    : merged.playerIcons;
+
+  return {
+    ...merged,
+    regionsData,
+    playerIcons,
+    globalAssets: seed.globalAssets ? { ...merged.globalAssets, ...seed.globalAssets } : merged.globalAssets,
+    introTexts: { ...(merged.introTexts || {}), ...(seed.introTexts || {}) },
+  };
+}

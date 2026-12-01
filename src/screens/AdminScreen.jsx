@@ -8,7 +8,7 @@ import AdminQuestionEditor from "../components/admin/AdminQuestionEditor.jsx";
 import AdminHelperList from "../components/admin/AdminHelperList.jsx";
 import AdminModesPanel from "../components/admin/AdminModesPanel.jsx";
 import AdminPlayerIcons from "../components/admin/AdminPlayerIcons.jsx";
-import DataTransferModal from "../components/admin/DataTransferModal.jsx";
+import ExportToFilesModal from "../components/admin/ExportToFilesModal.jsx";
 import ResetDataModal from "../components/admin/ResetDataModal.jsx";
 
 const SCREEN_TITLES = {
@@ -24,8 +24,8 @@ const SCREEN_TITLES = {
 export default function AdminScreen({ navigate }) {
   const { state, actions } = useGame();
   const [view, setView] = useState({ screen: "main" });
-  const [transferKind, setTransferKind] = useState(null); // "questions" | "helpers"
   const [showReset, setShowReset] = useState(false);
+  const [showExport, setShowExport] = useState(false);
 
   const go = (screen, extra = {}) => setView({ screen, ...extra });
 
@@ -120,11 +120,8 @@ export default function AdminScreen({ navigate }) {
               <button className="btn btn-secondary btn-ghost" onClick={() => go("icons")}>
                 🧑‍🎤 تعديل ايقونات اللاعبين
               </button>
-              <button className="btn btn-secondary btn-ghost" onClick={() => setTransferKind("questions")}>
-                ⇅ استيراد/تصدير أسئلة
-              </button>
-              <button className="btn btn-secondary btn-ghost" onClick={() => setTransferKind("helpers")}>
-                ⇅ استيراد/تصدير مساعدين
+              <button className="btn btn-secondary btn-ghost" onClick={() => setShowExport(true)}>
+                📁 تصدير إلى ملفات التطبيق
               </button>
               <button
                 className="btn btn-icon-danger"
@@ -147,9 +144,7 @@ export default function AdminScreen({ navigate }) {
         {body}
       </div>
 
-      {transferKind && (
-        <DataTransferModal kind={transferKind} onClose={() => setTransferKind(null)} />
-      )}
+      {showExport && <ExportToFilesModal onClose={() => setShowExport(false)} />}
       {showReset && (
         <ResetDataModal
           onClose={() => setShowReset(false)}

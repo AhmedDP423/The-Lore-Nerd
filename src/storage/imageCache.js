@@ -13,6 +13,43 @@ import { idbPut, idbDelete, idbGetAll, idbClear } from "./imageDb.js";
  */
 
 const REF_PREFIX = "idb://";
+// صور المستخدم المحفوظة كملفات حقيقية جوه المشروع (public/user-images) — بتتحط تلقائيًا
+// وقت التشغيل المحلي (start.bat)، وبتتحمّل لكل الزوار لأنها جزء من ملفات التطبيق.
+const FILE_PREFIX = "/user-images/";
+const isFileRef = (v) => typeof v === "string" && v.startsWith(FILE_PREFIX);
+const rectKey = (ref) => (ref.startsWith(REF_PREFIX) ? ref.slice(REF_PREFIX.length) : ref);
+const origPathOf = (path) => path.replace(/(\.[a-z0-9]+)$/i, "__orig$1");
+const IS_DEV = Boolean(import.meta.env?.DEV);
+
+async function fileApi(endpoint, body) {
+  try {
+    const res = await fetch(endpoint, { method: "POST", body: JSON.stringify(body) });
+    if (!res.ok) return null;
+    return await res.json();
+  } catch {
+    return null;
+  }
+}
+
+/** أي صورة → webp (مع تصغير لو أكبر من maxDim). لو فشل بنرجّع الأصل زي ما هو. */
+async function toWebpDataUrl(dataUrl, maxDim = 2000) {
+  try {
+    const img = new Image();
+    img.src = dataUrl;
+    await img.decode();
+    const { naturalWidth: w, naturalHeight: h } = img;
+    if (!w || !h) return dataUrl;
+    const scale = Math.min(1, maxDim / Math.max(w, h));
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.max(1, Math.round(w * scale));
+    canvas.height = Math.max(1, Math.round(h * scale));
+    canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+    const out = canvas.toDataURL("image/webp", 0.92);
+    return out.startsWith("data:image/webp") ? out : dataUrl;
+  } catch {
+    return dataUrl;
+  }
+}
 let cache = new Map(); // id -> dataUrl (للتخزين والتصدير)
 let urlCache = new Map(); // id -> blob: URL (للعرض: أسرع بكتير في الفك والرسم من base64 ضخم)
 let ready = false;
@@ -77,27 +114,117 @@ export function isImageCacheReady() {
 
 /** يحوّل أي قيمة صورة مخزّنة في الـstate (مرجع idb://، أو مسار static، أو
  * base64 قديم) لمصدر فعلي صالح لاستخدامه في <img src=...> مباشرة. */
+/* ---------------------------------------------------------------------------
+ * القص كبيانات: قيمة الصورة بتحمل مكان القص في آخرها:  <مسار الأصل>#c=nx,ny,nw,nh
+ * (نِسَب من حجم الصورة الأصلية). الملف الوحيد المحفوظ هو الأصل، والقص بيتطبّق وقت
+ * العرض (مرة واحدة وبيتكاش في الذاكرة).
+ * ------------------------------------------------------------------------- */
+const CROP_RE = /#c=([0-9.]+),([0-9.]+),([0-9.]+),([0-9.]+)$/;
+
+export function splitCrop(value) {
+  if (typeof value !== "string") return { base: value, rect: null };
+  const m = CROP_RE.exec(value);
+  if (!m) return { base: value, rect: null };
+  return { base: value.slice(0, m.index), rect: { nx: +m[1], ny: +m[2], nw: +m[3], nh: +m[4] } };
+}
+export function withCrop(base, rect) {
+  if (!rect) return base;
+  return `${base}#c=${[rect.nx, rect.ny, rect.nw, rect.nh].map((n) => +Number(n).toFixed(4)).join(",")}`;
+}
+
+const cropCache = new Map(); // قيمة (مع القص) -> blob URL للصورة المقصوصة
+const cropJobs = new Map();
+
+function resolveBase(base) {
+  if (!base) return base;
+  if (typeof base === "string" && isFileRef(base)) return encodeURI(base);
+  if (typeof base !== "string" || !base.startsWith(REF_PREFIX)) return base;
+  const id = base.slice(REF_PREFIX.length);
+  return urlCache.get(id) || cache.get(id) || null;
+}
+
 export function resolveImageSrc(value) {
   if (!value) return value;
-  if (typeof value !== "string" || !value.startsWith(REF_PREFIX)) return value;
-  const id = value.slice(REF_PREFIX.length);
-  return urlCache.get(id) || cache.get(id) || null;
+  const { base, rect } = splitCrop(value);
+  if (rect) {
+    const done = cropCache.get(value);
+    if (done) return done;
+    ensureCropped(value); // لسه متجهزتش: بنعرض الأصل لحد ما تخلص وبعدها بنبلّغ الواجهة
+  }
+  return resolveBase(base);
+}
+
+/** بتجهّز الصورة المقصوصة (في الذاكرة) لقيمة فيها قص. */
+export function ensureCropped(value) {
+  const { base, rect } = splitCrop(value);
+  if (!rect) return Promise.resolve(null);
+  if (cropCache.has(value)) return Promise.resolve(cropCache.get(value));
+  if (cropJobs.has(value)) return cropJobs.get(value);
+  const job = (async () => {
+    try {
+      const src = resolveBase(base);
+      if (!src) return null;
+      const img = new Image();
+      img.src = src;
+      await img.decode();
+      const sw = rect.nw * img.naturalWidth;
+      const sh = rect.nh * img.naturalHeight;
+      if (!(sw > 0 && sh > 0)) return null;
+      const outW = Math.max(1, Math.min(1600, Math.round(sw)));
+      const outH = Math.max(1, Math.round((outW * sh) / sw));
+      const canvas = document.createElement("canvas");
+      canvas.width = outW;
+      canvas.height = outH;
+      canvas.getContext("2d").drawImage(img, rect.nx * img.naturalWidth, rect.ny * img.naturalHeight, sw, sh, 0, 0, outW, outH);
+      const blob = await new Promise((res) => canvas.toBlob(res, "image/webp", 0.92));
+      if (!blob) return null;
+      const url = URL.createObjectURL(blob);
+      cropCache.set(value, url);
+      if (typeof window !== "undefined") window.dispatchEvent(new Event("lol-images-updated"));
+      return url;
+    } catch {
+      return null;
+    } finally {
+      cropJobs.delete(value);
+    }
+  })();
+  cropJobs.set(value, job);
+  return job;
+}
+
+/** بتجهّز كل الصور المقصوصة اللي في بيانات (كائن أو نص JSON) — وقت بدء التطبيق. */
+export async function prepareCrops(data) {
+  const json = typeof data === "string" ? data : JSON.stringify(data || {});
+  const values = [
+    ...new Set(
+      json.match(/(?:idb:\/\/[A-Za-z0-9_\-/]+|\/user-images\/[^"\\#]+)#c=[0-9.,]+/g) || []
+    ),
+  ];
+  let next = 0;
+  const worker = async () => {
+    while (next < values.length) await ensureCropped(values[next++]);
+  };
+  await Promise.all([worker(), worker(), worker(), worker()]);
 }
 
 /** بتتخزن صورة جديدة (category = "questions" | "helpers" | "regions" | "map")
  * وبترجع المرجع الخفيف اللي يتخزن هو بس جوه الـstate. */
-export async function storeImage(category, dataUrl, { original = null } = {}) {
+export async function storeImage(category, dataUrl, { original = null, name = null } = {}) {
+  // وقت التشغيل المحلي: الصورة بتتحفظ كملف حقيقي في public/user-images
+  if (IS_DEV) {
+    const main = category === "icons" ? dataUrl : await toWebpDataUrl(dataUrl, 2400);
+    const saved = await fileApi("/__save-image", { category, name, dataUrl: main });
+    if (saved?.path) {
+      if (session) session.created.add(saved.path);
+      return saved.path;
+    }
+    // السيرفر مش متاح: نكمل بالتخزين في المتصفح (IndexedDB)
+  }
   const id = `${category}/${uid()}`;
   if (category !== "icons") dataUrl = await downscaleDataUrl(dataUrl);
   await idbPut(id, dataUrl);
   cache.set(id, dataUrl);
   await cacheBlobUrl(id, dataUrl);
-  // الأصل بيتحفظ دايمًا (قبل القص) عشان نقدر نعدّل القص بعدين على الصورة الكاملة
-  if (original) {
-    const orig = await downscaleDataUrl(original, 2400);
-    await idbPut(`${id}${ORIG_SUFFIX}`, orig);
-    cache.set(`${id}${ORIG_SUFFIX}`, orig);
-  }
   const ref = `${REF_PREFIX}${id}`;
   if (session) session.created.add(ref);
   return ref;
@@ -121,22 +248,15 @@ function writeRects(map) {
   }
 }
 
-/** الصورة الأصلية (قبل القص) لمرجع صورة، أو null لو مفيش أصل محفوظ. */
-export function getOriginalSrc(ref) {
-  if (!ref || typeof ref !== "string" || !ref.startsWith(REF_PREFIX)) return null;
-  return cache.get(`${ref.slice(REF_PREFIX.length)}${ORIG_SUFFIX}`) || null;
+/** مكان القص المتحفوظ في قيمة الصورة (أو null). */
+export function getCropRect(value) {
+  return splitCrop(value).rect;
 }
-
-/** آخر مستطيل قص (بإحداثيات الصورة الأصلية) متحفوظ لمرجع صورة. */
-export function getCropRect(ref) {
-  if (!ref || typeof ref !== "string") return null;
-  return readRects()[ref.slice(REF_PREFIX.length)] || null;
-}
-export function setCropRect(ref, rect) {
-  if (!ref || !rect) return;
-  const map = readRects();
-  map[ref.slice(REF_PREFIX.length)] = rect;
-  writeRects(map);
+/** (قديم) القص بقى جزء من قيمة الصورة نفسها — بيتسيب كده للتوافق. */
+export function setCropRect() {}
+/** مستطيلات القص القديمة (من النظام اللي كان بيحفظ ملف مقصوص) — بتُستخدم للتحويل بس. */
+export function getAllCropRects() {
+  return readRects();
 }
 
 /** أي قيمة صورة (blob: / data: / مرجع) → dataUrl (علشان نخزّنها كأصل). */
@@ -157,7 +277,15 @@ export async function toDataUrl(src) {
 }
 
 /** نسخة مستقلة تمامًا من صورة مخزّنة (بأصلها ومستطيل قصها) — للنسخ من المساعدين مثلًا. */
-export async function duplicateStoredImage(ref) {
+export async function duplicateStoredImage(rawRef) {
+  const { base: ref, rect } = splitCrop(rawRef);
+  const dup = await duplicateBase(ref);
+  return withCrop(dup, rect);
+}
+
+async function duplicateBase(ref) {
+  // ملفات المشروع بتتشارك بين النسخ (الملف نفسه بيتحفظ مرة واحدة، والعناصر مستقلة عن بعض)
+  if (isFileRef(ref)) return ref;
   if (!ref || typeof ref !== "string" || !ref.startsWith(REF_PREFIX)) return ref;
   const oldId = ref.slice(REF_PREFIX.length);
   const data = cache.get(oldId);
@@ -184,11 +312,15 @@ export async function duplicateStoredImage(ref) {
 let session = null; // { created:Set, pending:Set }
 
 export function beginImageSession() {
-  session = { created: new Set(), pending: new Set() };
+  session = { created: new Set(), pending: new Set(), keep: new Set() };
 }
 /** حذف مؤجّل: الصورة القديمة بتتشال فعليًا بعد الحفظ بس. */
+/** الأصل ده لسه مستخدم (مثلًا اتعدّل القص بس): ميتمسحش بعد الحفظ. */
+export function keepImage(value) {
+  if (session) session.keep.add(splitCrop(value).base);
+}
 export function deferDeleteImage(ref) {
-  if (!ref || typeof ref !== "string" || !ref.startsWith(REF_PREFIX)) return;
+  if (!ref || typeof ref !== "string" || !(ref.startsWith(REF_PREFIX) || isFileRef(ref))) return;
   if (session) session.pending.add(ref);
   else deleteStoredImage(ref);
 }
@@ -197,7 +329,9 @@ export async function commitImageSession() {
   const s = session;
   session = null;
   if (!s) return;
-  for (const ref of s.pending) await deleteStoredImage(ref);
+  for (const ref of s.pending) {
+    if (!s.keep.has(splitCrop(ref).base)) await deleteStoredImage(ref);
+  }
 }
 /** خرجنا من غير حفظ: نشيل الصور اللي اترفعت في الجلسة دي، والقديمة تفضل زي ما هي. */
 export async function rollbackImageSession() {
@@ -210,7 +344,11 @@ export async function rollbackImageSession() {
 /** بتحذف صورة (لو المرجع فعلاً idb://؛ غير كده no-op بأمان — زي مسارات
  * static أو قيم null) — بتتنادى كل ما عنصر (سؤال/مساعد/خلفية) يتحذف أو
  * صورته تتستبدل بواحدة تانية، عشان المساحة متمتلئش بصور مالهاش لازمة. */
-export async function deleteStoredImage(value) {
+export async function deleteStoredImage(rawValue) {
+  const value = splitCrop(rawValue).base;
+  // ملفات المشروع (user-images) ممكن تكون مستخدمة في أكتر من مكان، فمبنمسحهاش من هنا؛
+  // الملفات اللي مفيش حاجة بتستخدمها بتتمسح عند «تصدير إلى ملفات التطبيق».
+  if (isFileRef(value)) return;
   if (!value || typeof value !== "string" || !value.startsWith(REF_PREFIX)) return;
   const id = value.slice(REF_PREFIX.length);
   cache.delete(id);
@@ -451,7 +589,7 @@ async function buildThumb(src, size) {
 /** نسخة مصغّرة جاهزة من الكاش (أو null لو لسه متولّدتش). مسارات static بترجع زي ما هي. */
 export function getThumbSrc(value, size = 160) {
   if (!value || typeof value !== "string") return null;
-  if (!value.startsWith(REF_PREFIX) && !value.startsWith("data:")) return value;
+  if (!value.startsWith(REF_PREFIX) && !value.startsWith("data:") && !isFileRef(value)) return value;
   return thumbUrls.get(thumbKey(value, size)) || null;
 }
 
@@ -461,10 +599,14 @@ export function ensureThumb(value, size = 160) {
   if (ready || !value || typeof value !== "string") return Promise.resolve(ready);
   const key = thumbKey(value, size);
   if (thumbJobs.has(key)) return thumbJobs.get(key);
-  const full = resolveImageSrc(value);
-  if (!full) return Promise.resolve(null);
   const p = new Promise((resolve) => {
     thumbQueue.push(async () => {
+      await ensureCropped(value); // لو فيها قص نجهّز المقصوصة الأول
+      const full = resolveImageSrc(value);
+      if (!full) {
+        resolve(null);
+        return;
+      }
       const url = (await buildThumb(full, size)) || full;
       thumbUrls.set(key, url);
       resolve(url);
@@ -490,4 +632,90 @@ export function restoreCropRects(rects, onlyIds = null) {
     if (rect && typeof rect.nw === "number") map[id] = rect;
   }
   writeRects(map);
+}
+
+
+/**
+ * ترحيل (وقت التشغيل المحلي): أي صورة لسه متخزّنة في متصفحك (IndexedDB) بتتنقل لملف
+ * حقيقي في public/user-images. الصور اللي كان ليها قص قديم (نسخة مقصوصة + أصل) بتتحول:
+ * الأصل بس هو اللي بيتحفظ، والقص بيتحط كبيانات في القيمة. بترجع { state, count }.
+ */
+export async function migrateIdbImagesToFiles(state) {
+  if (!IS_DEV) return { state, count: 0 };
+  const json = JSON.stringify(state);
+  const baseRefs = [...new Set(json.match(/idb:\/\/[A-Za-z0-9_\-/]+/g) || [])];
+  if (baseRefs.length === 0) return { state, count: 0 };
+
+  const rects = readRects();
+  const plan = new Map(); // idb ref -> { path, legacyFragment }
+  let count = 0;
+  for (const ref of baseRefs) {
+    const id = ref.slice(REF_PREFIX.length);
+    const mainData = cache.get(id);
+    if (!mainData) continue; // الصورة مش موجودة في المتصفح ده
+    const category = id.split("/")[0];
+    const origData = cache.get(`${id}${ORIG_SUFFIX}`);
+    const rect = rects[id];
+    // قص قديم (مقصوصة + أصل): نحفظ الأصل ونحوّل القص لبيانات
+    const useOrig = Boolean(origData && rect && category !== "icons");
+    const raw = useOrig ? origData : mainData;
+    const data = category === "icons" ? raw : await toWebpDataUrl(raw, 2400);
+    const saved = await fileApi("/__save-image", { category, dataUrl: data });
+    if (!saved?.path) continue;
+    plan.set(ref, { path: saved.path, fragment: useOrig ? withCrop("", rect) : "" });
+    count += 1;
+  }
+  if (count === 0) return { state, count: 0 };
+  const next = json.replace(/idb:\/\/[A-Za-z0-9_\-/]+(#c=[0-9.,]+)?/g, (m) => {
+    const baseRef = m.split("#")[0];
+    const p = plan.get(baseRef);
+    if (!p) return m;
+    return m.includes("#c=") ? p.path + m.slice(m.indexOf("#")) : p.path + p.fragment;
+  });
+  return { state: JSON.parse(next), count };
+}
+
+/**
+ * تحويل صور قديمة كانت ملف مقصوص + ملف أصل (…__orig): بنخلّي القيمة تشاور على الأصل
+ * مع القص كبيانات، والملف المقصوص بيبقى غير مستخدم (بيتمسح عند التصدير).
+ */
+export async function migrateLegacyCroppedFiles(state) {
+  if (!IS_DEV) return { state, count: 0 };
+  const rects = readRects();
+  let json = JSON.stringify(state);
+  let count = 0;
+  for (const [key, rect] of Object.entries(rects)) {
+    if (!key.startsWith(FILE_PREFIX) || !rect || typeof rect.nw !== "number") continue;
+    const needle = `"${key}"`;
+    if (!json.includes(needle)) continue;
+    const origPath = origPathOf(key);
+    let ok = false;
+    try {
+      const res = await fetch(encodeURI(origPath), { method: "HEAD" });
+      ok = res.ok && (res.headers.get("content-type") || "").startsWith("image/");
+    } catch {
+      ok = false;
+    }
+    if (!ok) continue;
+    json = json.split(needle).join(`"${withCrop(origPath, rect)}"`);
+    delete rects[key];
+    count += 1;
+  }
+  if (count > 0) writeRects(rects);
+  return { state: count > 0 ? JSON.parse(json) : state, count };
+}
+
+/** dataUrl الصورة المخزّنة في المتصفح (idb://) أو null. */
+export function getStoredDataUrl(ref) {
+  if (typeof ref !== "string" || !ref.startsWith(REF_PREFIX)) return null;
+  return cache.get(ref.slice(REF_PREFIX.length)) || null;
+}
+/** dataUrl الأصل (قبل القص) لصورة مخزّنة في المتصفح، أو null. */
+export function getStoredOriginalDataUrl(ref) {
+  if (typeof ref !== "string" || !ref.startsWith(REF_PREFIX)) return null;
+  return cache.get(`${ref.slice(REF_PREFIX.length)}${ORIG_SUFFIX}`) || null;
+}
+/** استبدال كل مستطيلات القص (بعد نقل الصور لملفات بمسارات جديدة). */
+export function replaceCropRects(map) {
+  writeRects(map || {});
 }

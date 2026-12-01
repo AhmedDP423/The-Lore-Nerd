@@ -2,9 +2,10 @@ import React, { useRef, useState } from "react";
 import {
   storeImage,
   resolveImageSrc,
-  getOriginalSrc,
-  getCropRect,
-  setCropRect,
+  splitCrop,
+  withCrop,
+  ensureCropped,
+  keepImage,
   toDataUrl,
 } from "../storage/imageCache.js";
 import ImageCropModal from "./ImageCropModal.jsx";
@@ -43,21 +44,29 @@ export default function ImageUploadButton({
     setCropJob(null);
   };
 
-  // خزّن النتيجة: الصورة المقصوصة + الأصل (كامل) + مستطيل القص، وارجع المرجع الجديد
-  const saveCropResult = async (result) => {
-    const original = await toDataUrl(result.original);
-    const ref = await storeImage(category, result.cropped, { original });
-    setCropRect(ref, result.rect);
-    return ref;
+  // الأصل بيتحفظ مرة واحدة بس (ولو نفس الصورة محفوظة قبل كده بيتستخدم نفس الملف)،
+  // ومكان القص بيتحط كبيانات في آخر القيمة (#c=...).
+  const saveCropResult = async (result, name = null, existingBase = null) => {
+    let base = existingBase;
+    if (!base || result.replaced) {
+      base = await storeImage(category, await toDataUrl(result.original), { name });
+    } else {
+      keepImage(base);
+    }
+    const value = withCrop(base, result.rect);
+    await ensureCropped(value); // نجهّز المقصوصة في الذاكرة قبل ما نعرضها
+    return value;
   };
 
   const handleEdit = async () => {
-    // بنفتح الأصل (لو محفوظ)، وإلا الصورة الحالية بتتعامل كأصل
-    const src = getOriginalSrc(existing) || resolveImageSrc(existing);
+    const { base, rect } = splitCrop(existing);
+    const src = resolveImageSrc(base);
     if (!src) return;
-    const result = await askCrop(src, getCropRect(existing));
+    const result = await askCrop(src, rect);
     if (!result) return;
-    onUpload?.(await saveCropResult(result), null);
+    // نفس اسم الملف الحالي (من غير الامتداد) لو الصورة اتبدّلت
+    const fileBase = decodeURIComponent(String(base).split("/").pop() || "").replace(/\.[^.]+$/, "");
+    onUpload?.(await saveCropResult(result, fileBase || null, base), null);
   };
 
   const handleChange = (e) => {
@@ -72,6 +81,7 @@ export default function ImageUploadButton({
           rejected.push({ name: file.name, reason });
           continue;
         }
+        const baseName = file.name.replace(/\.[^.]+$/, ""); // الاسم الأصلي من غير الامتداد
         const dataUrl = await new Promise((resolve, reject) => {
           const reader = new FileReader();
           reader.onload = () => resolve(reader.result);
@@ -81,10 +91,10 @@ export default function ImageUploadButton({
         if (useCrop) {
           const result = await askCrop(dataUrl);
           if (!result) continue; // إلغاء
-          onUpload?.(await saveCropResult(result), file);
+          onUpload?.(await saveCropResult(result, baseName), file);
           continue;
         }
-        const ref = await storeImage(category, dataUrl);
+        const ref = await storeImage(category, dataUrl, { name: baseName });
         onUpload?.(ref, file);
       }
       onBatchDone?.(rejected);
