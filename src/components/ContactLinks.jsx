@@ -5,7 +5,7 @@ import { CONTACTS } from "../data/contacts.js";
 export default function ContactLinks() {
   return (
     <div className="contact-links">
-      <span className="contact-links-title">تابعونا على</span>
+      <span className="contact-links-title">تابعوني على</span>
       <div className="contact-links-row">
         {CONTACTS.map((c) => (
           <a

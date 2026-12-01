@@ -44,7 +44,7 @@ export default function StartScreen({ navigate }) {
             <br />
             مسابقة دحيح اللولي
           </h1>
-          <p className="subtitle">من إعداد و تقديم: Lore of Legends</p>
+          <p className="subtitle">إعداد: Lore of Legends</p>
         </div>
 
         <div className="center-col" style={{ marginTop: 12, gap: 14 }}>

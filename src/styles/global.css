@@ -785,14 +785,30 @@ select option {
 }
 
 .version-badge-btn {
-  font-size: 0.72rem;
+  font-size: calc(0.72rem + 3px); /* أكبر بـ3 درجات من الحجم القديم */
   font-weight: 700;
   color: var(--text-muted);
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid var(--border-soft);
   border-radius: 999px;
-  padding: 5px 14px;
+  padding: 6px 17px;
   direction: ltr;
+}
+
+/* تاريخ التحديث: أعلى يسار الشاشة الرئيسية، رمادي ورفيع (Cairo بيدعم الأوزان الرفيعة) */
+.version-date {
+  position: fixed;
+  top: 16px;
+  left: 20px;
+  z-index: 30;
+  font-family: "Cairo", var(--font-main);
+  font-size: calc(0.72rem + 3px);
+  font-weight: 300;
+  color: var(--text-muted);
+  direction: ltr;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+  user-select: none;
 }
 
 .version-badge-btn:hover {

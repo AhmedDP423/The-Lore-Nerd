@@ -1,8 +1,8 @@
 import React, { useEffect, useRef, useState } from "react";
-import { APP_VERSION, PATCH_NOTES } from "../data/changelog.js";
+import { APP_VERSION, APP_VERSION_DATE, PATCH_NOTES } from "../data/changelog.js";
 
 const SECTIONS = [
-  { key: "newFeatures", title: "المميزات الجديدة", tone: "green" },
+  { key: "newFeatures", title: "الإضافات الجديدة", tone: "green" },
   { key: "improvements", title: "التحسينات", tone: "blue" },
   { key: "fixes", title: "اصلاح الاخطاء", tone: "red" },
 ];
@@ -20,7 +20,10 @@ export default function VersionBadge() {
   }, []);
 
   return (
-    <div className="version-badge-root" ref={rootRef}>
+    <>
+      {/* تاريخ التحديث: أعلى يسار الشاشة (عكس رقم الإصدار) */}
+      <div className="version-date">{APP_VERSION_DATE}</div>
+      <div className="version-badge-root" ref={rootRef}>
       <button className="version-badge-btn" onClick={() => setOpen((o) => !o)}>
         v{APP_VERSION}
       </button>
@@ -46,6 +49,7 @@ export default function VersionBadge() {
           </div>
         </div>
       )}
-    </div>
+      </div>
+    </>
   );
 }

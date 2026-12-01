@@ -33,7 +33,6 @@ import {
 } from "../data/constants";
 import { aramPackPoints } from "../utils/aramBridge.js";
 import { RUNETERRA_ID, ARAM_ID, TIEBREAKER_ID, TIEBREAKER_QUESTIONS_PER_PLAYER } from "../data/regions";
-import Loader from "../components/Loader.jsx";
 
 const GameStateContext = createContext(null);
 
@@ -1710,20 +1709,8 @@ export function GameProvider({ children }) {
   const value = useMemo(() => ({ state, actions }), [state, actions, imagesVersion]);
 
   if (!imagesReady) {
-    return (
-      <div
-        style={{
-          width: "100vw",
-          height: "100vh",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          background: "#070a10",
-        }}
-      >
-        <Loader />
-      </div>
-    );
+    // مفيش شاشة تحميل: البرنامج بيجهز في ثواني قليلة والخلفية الداكنة هي الظاهرة لحد ما يفتح
+    return null;
   }
 
   return (

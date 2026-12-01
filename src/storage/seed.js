@@ -64,6 +64,7 @@ export async function buildSeedBackup(state, rects = null) {
     r: state.regionsData,
     h: state.helpers,
     p: state.playerIcons,
+    pg: state.playerIconGroups, // مجموعات الأيقونات (تغيير فيها لازم يغيّر نسخة الملف عشان يتطبّق عند الباقي)
     g: state.globalAssets,
     i: state.introTexts,
     c: cropRects,

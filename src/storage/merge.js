@@ -115,7 +115,8 @@ export function mergeIncoming(state, incoming, scope = "all") {
  * تطبيق ملف البداية (seed) المدمج مع التطبيق على حالة موجودة (أو فاضية لأول مرة):
  *  - الأسئلة والمساعدين: دمج بالكود (الجديد بيتضاف، المتغيّر بيتحدّث، اللي صنعه المستخدم بنفسه بيفضل).
  *  - إعدادات المناطق (الـModes والخلفيات والإنترو) والأصول العامة والنصوص: من ملف البداية.
- *  - أيقونات اللاعبين: بتاعة الملف + أي أيقونات أضافها المستخدم بنفسه.
+ *  - أيقونات اللاعبين ومجموعاتها: بتاعة الملف (الأيقونات بمجموعاتها) + أي أيقونات أو مجموعات
+ *    أضافها المستخدم بنفسه.
  *  - الجلسة وإعداداتها مش بتتأثر.
  */
 export function applySeedState(state, seed) {
@@ -133,10 +134,19 @@ export function applySeedState(state, seed) {
     ? [...seedIcons, ...(merged.playerIcons || []).filter((i) => !seedIconIds.has(i.id))]
     : merged.playerIcons;
 
+  // المجموعات لازم تتدمج مع الأيقونات: الأيقونة بتشاور على مجموعتها بالـ id، ولو المجموعة مش
+  // موجودة في الحالة بيتشال ارتباط الأيقونة بيها وتبقى «بدون مجموعة» (ودي كانت المشكلة).
+  const seedGroups = Array.isArray(seed.playerIconGroups) ? seed.playerIconGroups : null;
+  const seedGroupIds = new Set((seedGroups || []).map((g) => g.id));
+  const playerIconGroups = seedGroups
+    ? [...seedGroups, ...(merged.playerIconGroups || []).filter((g) => !seedGroupIds.has(g.id))]
+    : merged.playerIconGroups;
+
   return {
     ...merged,
     regionsData,
     playerIcons,
+    playerIconGroups,
     globalAssets: seed.globalAssets ? { ...merged.globalAssets, ...seed.globalAssets } : merged.globalAssets,
     introTexts: { ...(merged.introTexts || {}), ...(seed.introTexts || {}) },
   };
