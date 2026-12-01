@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { preloadImages, questionImageRefs } from "../utils/preload.js";
+import { preloadImages, questionImageRefs, helperImageRefs } from "../utils/preload.js";
 import { resolveTimerConfig, effectiveSettings } from "../data/constants.js";
 import { useGame } from "../context/GameContext.jsx";
 import {
@@ -56,6 +56,11 @@ export default function RegionIntroScreen({ navigate, regionId }) {
     for (const entry of introProgress.order.slice(0, 4)) {
       const bank = regionsData[entry.sourceRegionId || regionId]?.questionBank || [];
       refs.push(...questionImageRefs(bank.find((q) => q.id === entry.questionId)));
+    }
+    // شخصيات المساعدة المتاحة للمنطقة (بتظهر وقت «طلب مساعد»)
+    for (const h of state.helpers || []) {
+      const ids = h.regionIds || [];
+      if (ids.includes(regionId) || ids.includes(RUNETERRA_ID)) refs.push(...helperImageRefs(h));
     }
     preloadImages(refs);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -142,11 +147,12 @@ export default function RegionIntroScreen({ navigate, regionId }) {
           </div>
         ))}
 
-        {/* زر البدء في النص، التعديل على يمينه والرجوع على يساره (نفس تصميم التعديل) */}
+        {/* زر البدء في النص، التعديل على يمينه والرجوع على يساره (نفس تصميم التعديل).
+            في نزاع القبائل (الفريليورد): «تخطي» تحت «تعديل» في نفس العمود. */}
         <div className="intro-actions">
           {isFreljordTribal ? (
             <>
-              <div className="intro-side-right" style={{ display: "flex", gap: 10 }}>
+              <div className="intro-side-right intro-side-stack">
                 <button
                   className="btn btn-secondary"
                   onClick={() =>

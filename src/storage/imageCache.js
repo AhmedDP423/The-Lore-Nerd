@@ -32,6 +32,10 @@ async function fileApi(endpoint, body) {
 }
 
 /** أي صورة → webp (مع تصغير لو أكبر من maxDim). لو فشل بنرجّع الأصل زي ما هو. */
+// الصور الجديدة بتتحفظ بدقة وجودة كافية للعرض (أخف بكتير في التحميل من 2400px/92%)
+const MAX_IMAGE_DIM = 1600;
+const WEBP_QUALITY = 0.8;
+
 async function toWebpDataUrl(dataUrl, maxDim = 2000) {
   try {
     const img = new Image();
@@ -44,7 +48,7 @@ async function toWebpDataUrl(dataUrl, maxDim = 2000) {
     canvas.width = Math.max(1, Math.round(w * scale));
     canvas.height = Math.max(1, Math.round(h * scale));
     canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
-    const out = canvas.toDataURL("image/webp", 0.92);
+    const out = canvas.toDataURL("image/webp", WEBP_QUALITY);
     return out.startsWith("data:image/webp") ? out : dataUrl;
   } catch {
     return dataUrl;
@@ -134,6 +138,7 @@ export function withCrop(base, rect) {
 
 const cropCache = new Map(); // قيمة (مع القص) -> blob URL للصورة المقصوصة
 const cropJobs = new Map();
+const cropFailed = new Set(); // قيم القص اللي فشل تجهيزها (بنعرض الأصل بدالها)
 
 function resolveBase(base) {
   if (!base) return base;
@@ -143,13 +148,21 @@ function resolveBase(base) {
   return urlCache.get(id) || cache.get(id) || null;
 }
 
-export function resolveImageSrc(value) {
+/**
+ * pendingAsNull: لو الصورة مقصوصة ولسه القص مخلصش، بنرجّع null بدل الأصل غير المقصوص
+ * (عشان ما يظهرش وميض لصورة غلط وبعدين تتبدّل) — الصورة بتظهر أول ما تجهز.
+ * من غير الخيار ده بنعرض الأصل لحد ما القص يخلص (للمصغّرات وصفحات الأدمن).
+ */
+export function resolveImageSrc(value, { pendingAsNull = false } = {}) {
   if (!value) return value;
   const { base, rect } = splitCrop(value);
   if (rect) {
     const done = cropCache.get(value);
     if (done) return done;
-    ensureCropped(value); // لسه متجهزتش: بنعرض الأصل لحد ما تخلص وبعدها بنبلّغ الواجهة
+    if (!cropFailed.has(value)) {
+      ensureCropped(value); // لسه متجهزتش: بنجهّزها وبعدها بنبلّغ الواجهة
+      if (pendingAsNull) return null;
+    }
   }
   return resolveBase(base);
 }
@@ -161,6 +174,7 @@ export function ensureCropped(value) {
   if (cropCache.has(value)) return Promise.resolve(cropCache.get(value));
   if (cropJobs.has(value)) return cropJobs.get(value);
   const job = (async () => {
+    let url = null;
     try {
       const src = resolveBase(base);
       if (!src) return null;
@@ -178,14 +192,16 @@ export function ensureCropped(value) {
       canvas.getContext("2d").drawImage(img, rect.nx * img.naturalWidth, rect.ny * img.naturalHeight, sw, sh, 0, 0, outW, outH);
       const blob = await new Promise((res) => canvas.toBlob(res, "image/webp", 0.92));
       if (!blob) return null;
-      const url = URL.createObjectURL(blob);
+      url = URL.createObjectURL(blob);
       cropCache.set(value, url);
-      if (typeof window !== "undefined") window.dispatchEvent(new Event("lol-images-updated"));
       return url;
     } catch {
       return null;
     } finally {
       cropJobs.delete(value);
+      // لو القص فشل (الصورة ماتحمّلتش مثلًا) بنعرض الأصل بدل ما الصورة تفضل مخفية
+      if (!url) cropFailed.add(value);
+      if (typeof window !== "undefined") window.dispatchEvent(new Event("lol-images-updated"));
     }
   })();
   cropJobs.set(value, job);
@@ -212,7 +228,7 @@ export async function prepareCrops(data) {
 export async function storeImage(category, dataUrl, { original = null, name = null } = {}) {
   // وقت التشغيل المحلي: الصورة بتتحفظ كملف حقيقي في public/user-images
   if (IS_DEV) {
-    const main = category === "icons" ? dataUrl : await toWebpDataUrl(dataUrl, 2400);
+    const main = category === "icons" ? dataUrl : await toWebpDataUrl(dataUrl, MAX_IMAGE_DIM);
     const saved = await fileApi("/__save-image", { category, name, dataUrl: main });
     if (saved?.path) {
       if (session) session.created.add(saved.path);
@@ -659,7 +675,7 @@ export async function migrateIdbImagesToFiles(state) {
     // قص قديم (مقصوصة + أصل): نحفظ الأصل ونحوّل القص لبيانات
     const useOrig = Boolean(origData && rect && category !== "icons");
     const raw = useOrig ? origData : mainData;
-    const data = category === "icons" ? raw : await toWebpDataUrl(raw, 2400);
+    const data = category === "icons" ? raw : await toWebpDataUrl(raw, MAX_IMAGE_DIM);
     const saved = await fileApi("/__save-image", { category, dataUrl: data });
     if (!saved?.path) continue;
     plan.set(ref, { path: saved.path, fragment: useOrig ? withCrop("", rect) : "" });

@@ -3437,15 +3437,18 @@ img {
 /* ---------- أزرار الإنترو: البدء في النص، التعديل يمينه، الرجوع يساره ---------- */
 .intro-actions {
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  /* minmax(0, 1fr): العمودين الجانبيين متساويين دايمًا مهما كان محتواهم، فزر البدء يفضل في النص بالظبط */
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
   gap: 12px;
   width: 100%;
   margin-top: 8px;
 }
-.intro-actions .intro-center { grid-column: 2; }
+.intro-actions .intro-center { grid-column: 2; white-space: nowrap; }
 .intro-actions .intro-side-right { grid-column: 1; justify-self: end; }
 .intro-actions .intro-side-left { grid-column: 3; justify-self: start; }
+/* أزرار فوق بعض (تعديل ثم تخطي) بنفس العرض */
+.intro-actions .intro-side-stack { display: flex; flex-direction: column; align-items: stretch; gap: 10px; }
 
 /* ---------- أزرار الاختيار من متعدد: الزر نفسه أصغر (مش الصورة بس) ---------- */
 .mcq-grid { gap: 10px; max-width: 560px; }

@@ -24,7 +24,7 @@ export default function McqGrid({ choices, selectedIndex, onSelect, visible = tr
             onClick={() => onSelect(idx)}
           >
             {choice.image && (
-              <img className="mcq-option-image" src={resolveImageSrc(choice.image)} alt="" decoding="async" />
+              <img className="mcq-option-image" src={resolveImageSrc(choice.image, { pendingAsNull: true })} alt="" decoding="async" />
             )}
             <span>{choice.text}</span>
           </button>

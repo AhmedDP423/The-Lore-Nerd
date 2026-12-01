@@ -45,7 +45,7 @@ export default function OrderingBoard({ items, correctItems, onReorder, checkedP
               }}
             >
               <span className="ordering-index">{idx + 1}</span>
-              {item.image && <img className="ordering-image" src={resolveImageSrc(item.image)} alt="" decoding="async" />}
+              {item.image && <img className="ordering-image" src={resolveImageSrc(item.image, { pendingAsNull: true })} alt="" decoding="async" />}
               <span className="ordering-text">{item.text}</span>
               <span className="ordering-handle">⠿</span>
             </div>

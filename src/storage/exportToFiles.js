@@ -6,6 +6,7 @@ import {
   migrateLegacyCroppedFiles,
 } from "./imageCache.js";
 import { buildSeedBackup } from "./seed.js";
+import { formatSeedJson } from "./seedFormat.js";
 
 // أي إشارة لصورة جوه البيانات: مخزّنة في المتصفح، base64 مضمّن، أو ملف في المشروع
 const WHOLE_REF_RE =
@@ -173,7 +174,7 @@ export async function exportToAppFiles(inputState, writer, onProgress) {
 
   onProgress?.("كتابة ملف البيانات…");
   const seed = await buildSeedBackup(newState, rectsOut);
-  const seedText = JSON.stringify(seed);
+  const seedText = formatSeedJson(seed); // مرتب وسهل القراءة (بدل سطر واحد)، والقراءة بتدعم القديم والجديد
   await writer.writeSeed(seedText);
 
   // مسح ملفات الصور اللي مفيش أي عنصر مستخدمها (النسخ المقصوصة القديمة، المتكررة، اليتيمة)

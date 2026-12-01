@@ -45,7 +45,7 @@ export default function HelperBubble({
         </button>
       )}
       {helper.image && (
-        <img className="helper-avatar" src={resolveImageSrc(helper.image)} alt={helper.name} decoding="async" />
+        <img className="helper-avatar" src={resolveImageSrc(helper.image, { pendingAsNull: true })} alt={helper.name} decoding="async" />
       )}
       <div className="helper-info">
         <div className="helper-name">{helper.name || "مساعد مجهول"}</div>
@@ -82,7 +82,7 @@ export default function HelperBubble({
                     className="helper-choice-btn"
                     onClick={() => onPickChoice(choice)}
                   >
-                    {choice.image && <img src={resolveImageSrc(choice.image)} alt="" decoding="async" />}
+                    {choice.image && <img src={resolveImageSrc(choice.image, { pendingAsNull: true })} alt="" decoding="async" />}
                     <span>{choice.text || "حسناً"}</span>
                   </button>
                 ))}

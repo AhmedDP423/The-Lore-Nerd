@@ -11,7 +11,7 @@ import { mergeIncoming } from "../storage/merge.js";
 import { loadState, saveState, resetAllData as resetStorage, parseBackupJson } from "../storage/storage";
 import { prepareBundledSeed, markSeedApplied, writeSeedToProject } from "../storage/seed.js";
 import { applySeedState } from "../storage/merge.js";
-import { hydrateImageCache, clearAllImages, restoreImagesFromBackup, restoreCropRects, migrateInlineImagesToStore, migrateIdbImagesToFiles, migrateLegacyCroppedFiles, prepareCrops } from "../storage/imageCache";
+import { hydrateImageCache, clearAllImages, restoreImagesFromBackup, restoreCropRects, migrateInlineImagesToStore, migrateIdbImagesToFiles, migrateLegacyCroppedFiles } from "../storage/imageCache";
 import { uid } from "../utils/id";
 import { pickRandom, shuffle } from "../utils/shuffle";
 import {
@@ -1530,10 +1530,9 @@ export function GameProvider({ children }) {
         markSeedApplied(seed.version);
       }
 
-      // نجهّز الصور المقصوصة في الذاكرة (القص بيتطبّق وقت العرض على الأصل)
-      await prepareCrops(working);
-      if (seed) await prepareCrops(seed.state);
-
+      // البرنامج يفتح فورًا. الصور المقصوصة ما بتتجهّزش هنا (كان ده بينزّل كل الصور قبل
+      // ما يفتح): بتتجهّز لما تتطلب، وصور أول أسئلة كل منطقة بتتحمّل مسبقًا في
+      // شاشة الإنترو وأثناء اللعب (انظر utils/preload.js).
       setImagesReady(true);
     })();
     // بيتنفّذ مرة واحدة بس عند فتح البرنامج، باستخدام الحالة الابتدائية
@@ -1692,9 +1691,20 @@ export function GameProvider({ children }) {
   // لما صورة مقصوصة تجهز (بعد ما الواجهة اترسمت)، نعمل تحديث خفيف عشان تظهر
   const [imagesVersion, setImagesVersion] = useState(0);
   useEffect(() => {
-    const bump = () => setImagesVersion((v) => v + 1);
+    // لو كذا صورة جهزوا في نفس اللحظة، بنجمّعهم في تحديث واحد بدل تحديث لكل صورة
+    let raf = 0;
+    const bump = () => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        setImagesVersion((v) => v + 1);
+      });
+    };
     window.addEventListener("lol-images-updated", bump);
-    return () => window.removeEventListener("lol-images-updated", bump);
+    return () => {
+      window.removeEventListener("lol-images-updated", bump);
+      if (raf) cancelAnimationFrame(raf);
+    };
   }, []);
 
   const value = useMemo(() => ({ state, actions }), [state, actions, imagesVersion]);

@@ -1,4 +1,5 @@
 import { parseBackupJson } from "./storage.js";
+import { formatSeedJson } from "./seedFormat.js";
 import {
   restoreImagesFromBackup,
   restoreCropRects,
@@ -85,6 +86,6 @@ export async function writeSeedToProject(state) {
     Object.values(state.regionsData || {}).some((r) => (r.questionBank || []).length > 0);
   if (!hasContent) return false; // حماية: متكتبش ملف فاضي فوق ملف البداية الموجود
   const backup = await buildSeedBackup(state);
-  const res = await fetch("/__save-seed", { method: "POST", body: JSON.stringify(backup) });
+  const res = await fetch("/__save-seed", { method: "POST", body: formatSeedJson(backup) });
   return res.ok;
 }
