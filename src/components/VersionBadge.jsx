@@ -21,8 +21,6 @@ export default function VersionBadge() {
 
   return (
     <>
-      {/* تاريخ التحديث: أعلى يسار الشاشة (عكس رقم الإصدار) */}
-      <div className="version-date">{APP_VERSION_DATE}</div>
       <div className="version-badge-root" ref={rootRef}>
       <button className="version-badge-btn" onClick={() => setOpen((o) => !o)}>
         v{APP_VERSION}
@@ -31,7 +29,11 @@ export default function VersionBadge() {
         <div className="version-changelog-popup fade-in">
           <div className="version-changelog-scroll">
             <div className="version-changelog-entry">
-              <div className="version-changelog-version">v{PATCH_NOTES.version}</div>
+              {/* أعلى النافذة: رقم الإصدار على اليمين، وتاريخ آخر تحديث على اليسار */}
+              <div className="version-changelog-head">
+                <div className="version-changelog-version">v{PATCH_NOTES.version}</div>
+                <div className="version-changelog-date">{APP_VERSION_DATE}</div>
+              </div>
               {SECTIONS.map(
                 (sec) =>
                   PATCH_NOTES[sec.key]?.length > 0 && (
