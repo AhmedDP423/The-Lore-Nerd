@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { preloadImages, questionImageRefs, helperImageRefs } from "../utils/preload.js";
+import { preloadImages, questionImageRefs, helperImageRefs, regionBackgroundRef } from "../utils/preload.js";
 import { resolveTimerConfig, effectiveSettings } from "../data/constants.js";
 import { useGame } from "../context/GameContext.jsx";
 import {
@@ -51,8 +51,9 @@ export default function RegionIntroScreen({ navigate, regionId }) {
   const introProgress = session?.regionProgress?.[regionId];
   useEffect(() => {
     if (!introProgress) return;
+    // خلفية المنطقة اللي داخلينها الأول (الأولوية قبل أي حاجة مستنية في الطابور)
+    preloadImages([regionBackgroundRef(region)], { priority: true });
     const refs = [];
-    if (!isRuneterra && region?.assets?.background) refs.push(region.assets.background);
     for (const entry of introProgress.order.slice(0, 4)) {
       const bank = regionsData[entry.sourceRegionId || regionId]?.questionBank || [];
       refs.push(...questionImageRefs(bank.find((q) => q.id === entry.questionId)));

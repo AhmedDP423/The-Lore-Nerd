@@ -32,6 +32,7 @@ import {
   isAuto,
 } from "../data/constants";
 import { aramPackPoints } from "../utils/aramBridge.js";
+import { preloadImages, essentialImageRefs } from "../utils/preload.js";
 import { RUNETERRA_ID, ARAM_ID, TIEBREAKER_ID, TIEBREAKER_QUESTIONS_PER_PLAYER } from "../data/regions";
 
 const GameStateContext = createContext(null);
@@ -1705,6 +1706,15 @@ export function GameProvider({ children }) {
       if (raf) cancelAnimationFrame(raf);
     };
   }, []);
+
+  // أول ما البرنامج يفتح: نحمّل الأساسيات في الخلفية بالترتيب (الخريطة، شعارات المناطق، خلفيات
+  // كل المناطق) عشان لما المستخدم يوصل لأي شاشة منهم تكون جاهزة (انظر utils/preload.js)
+  useEffect(() => {
+    if (!imagesReady) return;
+    preloadImages(essentialImageRefs(state), { pin: true });
+    // مرة واحدة بس بعد ما البرنامج يجهز
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [imagesReady]);
 
   const value = useMemo(() => ({ state, actions }), [state, actions, imagesVersion]);
 
