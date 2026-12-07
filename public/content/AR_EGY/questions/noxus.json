@@ -1,0 +1,397 @@
+[
+  {
+    "id": "q_mryyziuh_e44d07fe",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ما هي مبادئ نوكسوس الثلاثة؟",
+    "answerText": "القوة، الحيلة، والبصيرة\n(Might, Guile, Vision)",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "مبادئ متمثلة في القادة الثلاثة بتوعهم",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Noxus_LoR_Background.webp#c=0.1836,0,0.7312,1",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryz0ww3_416b0713",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من الذي أنشأ الـ Immortal Bastion في قلب عاصمة نوكسوس؟",
+    "answerText": "Mordekaiser",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "شخصية كل الي في نوكسوس بيخافو من ذكر اسمها بس",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/efflam-mercier-gabriel-yeganyan-noxu-wide-shot.webp#c=0.3129,0,0.4421,1",
+        "after": "/user-images/helpers/Mordekaiser.webp#c=0.1344,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryz5thm_2ed26f16",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ماهي اسماء حكام نوكسوس الثلاثة الحاليين؟",
+    "answerText": "Swain, Darius, The Faceless",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "LeBlanc مش منهم!",
+    "explanation": "عديم الوجه او The Faceless هي شخصية مجهولة ومحدش متأكد لسا هي مين بالظبط (بالتالي مينفعش نقول انها LeBlanc)",
+    "images": [
+      { "before": "/user-images/questions/image (8).webp#c=0.3017,0,0.5234,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryzb0k2_4c220776",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ما اسم الجماعة التي أنشأها Vladimir لخدمته خصيصاً؟",
+    "answerText": "جماعة الـ Crimson Circle",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "اسمها فيه كلمة \"دائرة\" بالانجليزية",
+    "explanation": "الـ Crimson Circle هي جماعة سرية في نوكسوس. جميع أعضائها من مستخدمي سحر الدماء ومخلصين فقط لسيدهم Vladimir Putin",
+    "images": [
+      {
+        "before": "/user-images/questions/VLADIMIR-L01.webp#c=0.24,0,0.65,1",
+        "after": "/user-images/questions/CRIMSON-CIRCLE.webp#c=0.1363,0,0.65,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryzi7kx_ca19275b",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ما هي آخر حرب دخلتها نوكسوس حتى الآن؟",
+    "answerText": "حربهم ضد ايونيا",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "وكانت اول خسارة ليهم في تاريخم الأستعماري الطويل",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/02NX002-full.webp#c=0.1775,0,0.65,1",
+        "after": "/user-images/questions/04IO009-full.webp#c=0.2575,0,0.65,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryzkkwy_a6458ab5",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ما اسم حاكم نوكسوس السابق الي Swain قتله؟",
+    "answerText": "Boram Darkwill",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "اسمه الاول يبدأ بحرف \"B\" والاسم الثاني بـ \"D\"",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/efflam-mercier-balcony-shot-copy.webp#c=0.1596,0,0.6808,1",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msauluyi_bb1f03be",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "إيه اسم الفرقة العسكرية الأقوى والأكثر احترامًا ورهبة في جيش نوكسوس؟",
+    "answerText": "الـ Trifarian Legion",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "اسمها منشق من اسم الـ Trifarix",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/01NX051-hd-full.webp#c=0.1363,0,0.65,1", "after": null }
+    ],
+    "bonus": {
+      "questionText": "مين هو قائد الفرقة دي؟",
+      "answerText": "Darius",
+      "image": null,
+      "imageAfter": "/user-images/questions/DARIUS-L01.webp#c=0.085,0,0.65,1",
+      "points": 1
+    },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msy9iqqe_0553d842",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من هي الشخصية القادرة على التلاعب بالمعادن؟",
+    "answerText": "Rell",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "تمتطي حصان من المعدن وعدوة للـ Black Rose",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Rell.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msy9m67b_c18ca716",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من الشخص الي قدر يقتل ملك ديماسيا جارفان الاول، ولكنه مات معاه؟",
+    "answerText": "Sion",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "تم اعادة احياءه من جديد بعد ما مات بسنين",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Sion level (1).webp#c=0.175,0,0.65,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu0j9epc_3d77d2bd",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اللقب الي Draven اكتسبه في حلبات القتال؟",
+    "answerText": "الجلاد المجيد / The Glorious Executioner",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "نفس اللقب الي بتلاقيه في وصفه داخل اللعبة",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/DRAVEN-L02.webp#c=0.175,0,0.65,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu0jbiyf_73dfd581",
+    "type": "ordering",
+    "header": "رتب ما يلي:",
+    "questionText": "رتب افراد عائلة Du Couteau من الأكبر للأصغر سناً:",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "Cassiopeia هي الأخت الكبرى",
+    "explanation": "Marcus هو الأب وكبير العائلة، Cassiopeia هي الأخت الكبرى، Katarina الأخت الوسطى، Talon الأخت الأصغر المتبنى",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "Marcus", "image": "/user-images/questions/13.webp#c=0,0.0106,1,0.9789" },
+
+      {
+        "text": "Cassiopeia",
+        "image": "/user-images/questions/Cassiopeia.webp#c=0.4286,0,0.4226,0.7513"
+      },
+
+      { "text": "Katarina", "image": "/user-images/helpers/Katarina.webp#c=0.3626,0,0.5625,1" },
+
+      { "text": "Talon", "image": "/user-images/helpers/Talon.webp#c=0.3572,0,0.5625,1" }
+    ],
+    "orderingImage": { "before": null, "after": null }
+  },
+
+  {
+    "id": "q_mu0jirfy_c8b7073f",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "مين الشخص الي Vladimir أستخدم سحر الدماء بتاعه علشان يرجعه للحياة ويستعمله كأداة حرب؟",
+    "answerText": "Sion",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "شخصية ضخمة وجسمه مليان قطع معدنية",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Sion.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu0jllfj_15d1bbc8",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "من الشخصية الي عندها ندوب دايمة في ذراعها بسبب الغاز السام الي نوكسوس أستخدمتها وقت الحرب؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بتستعمل سيف مكسور في القتال",
+    "explanation": "نوكسوس كانت بتستعمل غاز سام وخطير في أرض المعركة تسبب بترك علامات وندوب في ذراعها وبقت بتخبيها بالضمادات",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Riven", "image": "/user-images/helpers/Riven.webp#c=0.4124,0,0.5625,1" },
+      { "text": "Katarina", "image": "/user-images/helpers/Katarina.webp#c=0.3756,0,0.5625,1" },
+      { "text": "Swain", "image": "/user-images/helpers/Swain.webp#c=0.3929,0,0.5625,1" },
+      { "text": "Rell", "image": "/user-images/questions/Rell.webp#c=0.1625,0,0.5625,1" }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "mcqImage": {
+      "before": null,
+      "afterCorrect": "/user-images/helpers/Riven.webp#c=0.4106,0.2643,0.3411,0.4665",
+      "afterWrong": "/user-images/helpers/Riven.webp#c=0.4087,0.2675,0.3417,0.4673"
+    }
+  },
+
+  {
+    "id": "q_mu0jotu7_e89a968b",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم العيلة الي بتنتمي إليها Ambessa وابنتها Mel؟",
+    "answerText": "عائلة Medarda",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "اسمهم بيبدأ بـ \"Med\" وذكر اكتر من مرة في Arcane",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/helpers/Ambessa.webp#c=0.1344,0,0.7312,1", "after": null },
+      { "before": "/user-images/questions/Mel.webp#c=0.0641,0,0.7312,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  }
+]

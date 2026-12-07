@@ -5,7 +5,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 // وضع التطوير فقط (start.bat): بيحفظ بيانات التطبيق وصور المستخدم كملفات حقيقية جوه المشروع
-//  - public/seed-data.json : كل البيانات (أسئلة، مساعدين، إعدادات...)
+//  - public/content/       : كل البيانات في ملفات مقسّمة (أسئلة كل منطقة، مساعدين، إعدادات المناطق، أيقونات...)
 //  - public/user-images/   : كل الصور اللي ترفعها (بأسمائها الأصلية، ومن غير تكرار)
 // فبعد ما ترفع المشروع على GitHub، أي حد يفتح التطبيق يلاقيهم.
 function seedSync() {
@@ -116,13 +116,27 @@ function seedSync() {
         }
       });
 
-      server.middlewares.use('/__save-seed', async (req, res) => {
+      // حفظ ملفات المحتوى: { files: { "content/AR_EGY/helpers.json": "نص JSON", ... } }
+      // مسموح بس بملفات .json جوه public/content، وبتتكتب بس لو اتغيّرت.
+      const CONTENT_PATH_RE = /^content\/[A-Za-z0-9_\-]+(\/[A-Za-z0-9_\-]+)*\.json$/;
+      server.middlewares.use('/__save-content', async (req, res) => {
         if (req.method !== 'POST') return json(res, 405, {});
         try {
-          const file = path.resolve(root, 'public', 'seed-data.json');
-          const next = await readBody(req);
-          if (!fs.existsSync(file) || !fs.readFileSync(file).equals(next)) fs.writeFileSync(file, next);
-          json(res, 200, { ok: true });
+          const body = JSON.parse((await readBody(req)).toString('utf-8'));
+          const entries = Object.entries(body.files || {});
+          for (const [rel, text] of entries) {
+            if (!CONTENT_PATH_RE.test(rel) || typeof text !== 'string') return json(res, 400, { error: 'bad path: ' + rel });
+          }
+          let written = 0;
+          for (const [rel, text] of entries) {
+            const file = path.resolve(root, 'public', rel);
+            const next = Buffer.from(text, 'utf-8');
+            if (fs.existsSync(file) && fs.readFileSync(file).equals(next)) continue;
+            fs.mkdirSync(path.dirname(file), { recursive: true });
+            fs.writeFileSync(file, next);
+            written += 1;
+          }
+          json(res, 200, { ok: true, written });
         } catch (e) {
           json(res, 500, { error: String(e) });
         }

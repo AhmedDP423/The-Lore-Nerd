@@ -8,10 +8,10 @@ import React, {
   useState,
 } from "react";
 import { mergeIncoming } from "../storage/merge.js";
-import { loadState, saveState, resetAllData as resetStorage, parseBackupJson } from "../storage/storage";
-import { prepareBundledSeed, markSeedApplied, writeSeedToProject } from "../storage/seed.js";
+import { loadState, saveState, buildClearedState, parseBackupJson } from "../storage/storage";
+import { prepareBundledSeed, loadBundledSeed, markSeedApplied, setSeedOptOut, writeSeedToProject } from "../storage/seed.js";
 import { applySeedState } from "../storage/merge.js";
-import { hydrateImageCache, clearAllImages, restoreImagesFromBackup, restoreCropRects, migrateInlineImagesToStore, migrateIdbImagesToFiles, migrateLegacyCroppedFiles } from "../storage/imageCache";
+import { hydrateImageCache, pruneStoredImages, restoreImagesFromBackup, restoreCropRects, migrateInlineImagesToStore, migrateIdbImagesToFiles, migrateLegacyCroppedFiles } from "../storage/imageCache";
 import { uid } from "../utils/id";
 import { pickRandom, shuffle } from "../utils/shuffle";
 import {
@@ -1332,7 +1332,7 @@ function rootReducer(state, action) {
   }
 
   if (action.type === "APPLY_SEED") {
-    return applySeedState(state, action.seed);
+    return applySeedState(state, action.seed, action.options);
   }
 
   if (action.type === "SET_INTRO_TEXT") {
@@ -1544,7 +1544,7 @@ export function GameProvider({ children }) {
     saveState(state);
   }, [state]);
 
-  // وضع التطوير (start.bat): بيحدّث public/seed-data.json أوتوماتيك بآخر بيانات مفتوحة،
+  // وضع التطوير (start.bat): بيحدّث ملفات public/content أوتوماتيك بآخر بيانات مفتوحة،
   // فأي حد يحمّل المشروع من GitHub يلاقي نفس البيانات من غير تصدير يدوي.
   useEffect(() => {
     if (!import.meta.env.DEV || !imagesReady) return undefined;
@@ -1552,7 +1552,7 @@ export function GameProvider({ children }) {
       writeSeedToProject(stateRef.current).catch(() => {});
     }, 4000);
     return () => clearTimeout(t);
-  }, [state.regionsData, state.helpers, state.playerIcons, state.globalAssets, state.introTexts, imagesReady]);
+  }, [state.regionsData, state.helpers, state.playerIcons, state.playerIconGroups, state.globalAssets, state.introTexts, imagesReady]);
 
   const actions = useMemo(
     () => ({
@@ -1591,10 +1591,25 @@ export function GameProvider({ children }) {
       setGlobalAsset: (key, dataUrl) =>
         dispatch({ type: "SET_GLOBAL_ASSET", key, dataUrl }),
 
-      resetAllData: () => {
-        const fresh = resetStorage();
-        clearAllImages();
-        dispatch({ type: "RESET_ALL", freshState: fresh });
+      // «حذف كل البيانات»: الأسئلة والمساعدين والإعدادات والجلسة بتتمسح من المتصفح ده بس.
+      // أيقونات اللاعبين وخلفيات المناطق بتفضل. وملف اللعبة ما بيتطبّقش تاني لوحده لحد ما
+      // الزائر يدوس «استعادة عناصر اللعبة».
+      deleteAllData: () => {
+        const cleared = buildClearedState(stateRef.current);
+        saveState(cleared);
+        setSeedOptOut(true);
+        pruneStoredImages(cleared).catch(() => {});
+        dispatch({ type: "RESET_ALL", freshState: cleared });
+      },
+      // «استعادة عناصر اللعبة»: بترجّع عناصر اللعبة الأصلية من ملفات المشروع (أسئلة، مساعدين، إعدادات).
+      // اللي الزائر أضافه بنفسه بيفضل، وخلفياته وأيقوناته ما بتتغيّرش.
+      restoreGameContent: async () => {
+        const { seed, error } = await loadBundledSeed({ force: true });
+        if (!seed) return { ok: false, error: error || "مفيش ملفات لعبة متاحة." };
+        dispatch({ type: "APPLY_SEED", seed: seed.state, options: { keepBackgrounds: true } });
+        markSeedApplied(seed.version);
+        setSeedOptOut(false);
+        return { ok: true };
       },
       // استيراد بالدمج: الأسئلة/المساعدين الجديدة بس بتتضاف، والموجودة بنفس الكود بتتبدّل.
       mergeImport: async (rawJsonString, scope = "all") => {

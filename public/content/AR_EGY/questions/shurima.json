@@ -1,0 +1,390 @@
+[
+  {
+    "id": "q_mrywwvgp_1016a47f",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "عاش ومات متشرد ولكنه رجع للحياة تاني بسلاح معلمته؟",
+    "answerText": "Akshan",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "معاه السلاح الي بيصحى الاموات لما ينتقم هو من الي قتلهم",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/The Rebuilt Sun Disc Over The streets of Nashramae.webp#c=0.1962,0,0.6006,1",
+        "after": "/user-images/questions/Akshan.webp#c=0.1597,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mrywz4m0_7028769e",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "شخصية معاها السلاح الاسطورى المعروف بالـChalicar؟",
+    "answerText": "Sivir",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بتستعمل السلاح الاسطوري دا كـ Boomerang",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Sivir.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryx1i96_a0f64679",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "لما اتحول لـ Ascended، بيُقال انه كان عنده أجنحة كبيرة من نور، من هو؟",
+    "answerText": "Aatrox",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بعد سقوط شوريما، بقى مجنون وعايز يدمر البشرية كلها",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/aleksandr-nikonov-wr-shurima-2.webp#c=0.1677,0,0.4909,1",
+        "after": "/user-images/questions/Aatrox.webp#c=0.2687,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryx39vk_366aa72a",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "محارب قديم عمره مئات السنين، بيعرف يستخدم جميع الاسلحة بكل مهارة وخفة؟",
+    "answerText": "Jax",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بيحب البيض المسلوق",
+    "explanation": "عندما كان شابًا، كرس Jax نفسه علشان يتعلم القتال بجميع انواع الاسلحة، لحد ما بقى يطلق لقب \"سيد الاسلحة الكبير\" (Grandmaster of Arms)",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Jax.webp#c=0.223,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryx95x5_7d341da3",
+    "type": "text",
+    "header": "ما النتائج المترتبة على:",
+    "questionText": "عبور القوافل التجارية من وسط صحراء Sai'Kahleek؟",
+    "answerText": "تعرضها لهجمات مخلوقات الـ Xer'Sai وملكتهم Rek'Sai",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "ليها علاقة بخطر بيعيش تحت الرمال",
+    "explanation": "صحراء Sai'Kahleek هي المنطقة الصحراوية الكبيرة وسط شوريما، والتي سيطرت عليها Rek'Sai ومخلوقاتها من الـ Xer'Sai، والتي يقومون فيها بالهجوم على اي قافلة تمر من هذه المنطقة",
+    "images": [
+      {
+        "before": "/user-images/questions/Sai_Kahleek_map.webp#c=0.2163,0.0491,0.5743,0.7513",
+        "after": "/user-images/questions/04SH022-full-2.webp#c=0.16,0,0.65,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryxg5ex_30c3f03d",
+    "type": "text",
+    "header": "علل ما يلى:",
+    "questionText": "أسباب قيام ثورة إيكاثيا سنة 2500 ق.ن؟",
+    "answerText": "فرض شوريما الحماية على إيكاثيا\nظلم الحكام وفرض الضرائب\nرغبة إيكاثيا في الاستقلال",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "انت عمرك ما ذاكرت تاريخ ولا ايه؟ تفتكر ايه هي اسباب الثورات",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/IMG_٢٠٢١٠٥١٦_١٧٤٣٠٠.webp#c=0.0106,0,0.6176,1",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqrniae_73880ee9",
+    "type": "text",
+    "header": "بم تفسر:",
+    "questionText": "انهيار امبراطورية شوريما القديمة بالكامل رغم قوتها وتفوقها الحضاري ؟",
+    "answerText": "بسبب خيانة الوزير Xerath للإمبراطور Azir أثناء طقوس الـAscention، مما أدى بعدها لتدمير قرص الشمس وسقوط العاصمة",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "بسبب خيانة شخص مقرب للامبراطور",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/aleksandr-nikonov-wr-shurima.webp#c=0.1709,0,0.6737,1",
+        "after": "/user-images/questions/Fall_of_the_Empire_3.webp#c=0.0071,0.0648,0.6043,0.8264"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqrt9w3_0d8ef51e",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ما اسم الأخوين الذان أصبحا من الـ Ascended في نفس الوقت؟",
+    "answerText": "الأخوين Nasus و Renekton",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "الاول بقى برأس ابن اوى، والاخر بقى برأس تمساح",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/j-nn-srm.webp#c=0.2126,0,0.564,1",
+        "after": "/user-images/helpers/Renekton.webp#c=0.2033,0,0.7312,1"
+      },
+
+      { "before": null, "after": "/user-images/helpers/Nasus.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqrz3gi_41512cf8",
+    "type": "ordering",
+    "header": "رتب ما يلي:",
+    "questionText": "رتب الاحداث التالية من الاقدم للأحدث:",
+    "answerText": "",
+    "points": 3,
+    "difficulty": "medium",
+    "hint": "تمرد إيكاثيا كان بعد توحيد شوريما",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      {
+        "text": "شوريما توحّد شعوب الجنوب المتفرقة تحت حكمها",
+        "image": "/user-images/questions/04SH003T10-full.webp#c=0.505,0.0233,0.3833,0.7666"
+      },
+
+      {
+        "text": "سحق تمرد إيكاثيا بلا رحمة",
+        "image": "/user-images/questions/IMG_٢٠٢١٠٥١٦_١٧٤٣٠٠.webp#c=0,0,0.4751,1"
+      },
+
+      {
+        "text": "فشل صعود الإمبراطور الأخير Azir وخيانة Xerath",
+        "image": "/user-images/questions/Fall_of_the_Empire_2.webp#c=0.3925,0,0.5114,0.9091"
+      },
+
+      {
+        "text": "سقوط العاصمة وتحوّل مجدها لمجرد أسطورة بين البدو",
+        "image": "/user-images/questions/aleksandr-nikonov-wr-shurima.webp#c=0.2548,0,0.5182,1"
+      }
+    ],
+    "orderingImage": {
+      "before": "/user-images/questions/IMG_٢٠٢١٠٥١٦_١٧٤٣١٥.webp#c=0.1547,0,0.5624,1",
+      "after": null
+    }
+  },
+
+  {
+    "id": "q_msy99hj2_a31bede1",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم ملكة الـAscended وصاحبة سلاح الـChalicar؟",
+    "answerText": "Setaka",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "اسمها بيبدأ بحرف \"S\" وبينتهي بحرف \"A\"",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/04SH062T1-full.webp#c=0.1388,0,0.5372,0.8264",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu1da56e_93c3fd0f",
+    "type": "text",
+    "header": "ما النتائج المترتبة على:",
+    "questionText": "سقوط Sivir جريحة في مدينة شوريما القديمة؟",
+    "answerText": "إحياء الإمبراطور Azir من جديد، وبعث العاصمة من تحت الرمال، وبداية استعادة مجد شوريما",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "دمها من نفس السلالة الملكية القديمة",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/helpers/Sivir.webp#c=0.1344,0,0.7312,1",
+        "after": "/user-images/questions/Azir_Ascension_1.webp#c=0.1341,0,0.7319,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu1de9oe_7571ff72",
+    "type": "text",
+    "header": "بم تفسر:",
+    "questionText": "كره Renekton الشديد لأخوه Nasus ورغبته المستمرة في قتله؟",
+    "answerText": "بسبب حبسه لقرون بداخل المقبرة مع Xerath الذي شوه عقله وتفكيره وملئه بالغضب والانتقام، وجعله يعتقد ان أخوه هو سبب معاناته",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "Xerath ليه علاقة بالموضوع",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Renekton lvl 3.webp#c=0.2612,0,0.65,1",
+        "after": "/user-images/questions/Fall_of_the_Empire_5.webp#c=0.3854,0.0333,0.6043,0.8264"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu1dkp6n_ae39ea86",
+    "type": "text",
+    "header": "ما النتائج المترتبة على:",
+    "questionText": "تمرد شعب إيكاثيا على حكم شوريما؟",
+    "answerText": "سحق التمرد بلا رحمة من الإمبراطور، وفتح الباب لاحقاً لظهور قوة الـVoid المدمرة ",
+    "points": 3,
+    "difficulty": "medium",
+    "hint": "عقاب قاسي كان ليه تبعات خطيرة جداً",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/jayison-devadas-b.webp#c=0.2601,0.1873,0.5596,0.7513",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  }
+]

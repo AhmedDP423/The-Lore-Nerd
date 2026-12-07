@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "contentVersion": "1p5alm0",
+  "defaultLanguage": "AR_EGY",
+  "languages": ["AR_EGY"],
+  "files": {
+    "shared": ["shared/player-icons.json", "shared/global-assets.json", "shared/crop-rects.json"],
+    "AR_EGY": [
+      "AR_EGY/regions.json",
+      "AR_EGY/helpers.json",
+      "AR_EGY/intro-texts.json",
+      "AR_EGY/questions/demacia.json",
+      "AR_EGY/questions/noxus.json",
+      "AR_EGY/questions/shurima.json",
+      "AR_EGY/questions/ionia.json",
+      "AR_EGY/questions/freljord.json",
+      "AR_EGY/questions/bilgewater.json",
+      "AR_EGY/questions/shadow_isles.json",
+      "AR_EGY/questions/ixtal.json",
+      "AR_EGY/questions/targon.json",
+      "AR_EGY/questions/bandle_city.json",
+      "AR_EGY/questions/piltover_zaun.json"
+    ]
+  }
+}

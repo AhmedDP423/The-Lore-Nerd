@@ -118,14 +118,25 @@ export function mergeIncoming(state, incoming, scope = "all") {
  *  - أيقونات اللاعبين ومجموعاتها: بتاعة الملف (الأيقونات بمجموعاتها) + أي أيقونات أو مجموعات
  *    أضافها المستخدم بنفسه.
  *  - الجلسة وإعداداتها مش بتتأثر.
+ *
+ * keepBackgrounds: لو الزائر حاطط خلفية لمنطقة، بتفضل خلفيته (بنستخدمها في «استعادة عناصر اللعبة»
+ * عشان الاستعادة ماتغيّرش الخلفيات).
  */
-export function applySeedState(state, seed) {
+export function applySeedState(state, seed, { keepBackgrounds = false } = {}) {
   const merged = mergeIncoming(state, seed, "all").state;
 
   const regionsData = {};
   for (const [rid, region] of Object.entries(merged.regionsData)) {
     const sr = seed.regionsData?.[rid];
-    regionsData[rid] = sr ? { ...region, ...sr, questionBank: region.questionBank } : region;
+    if (!sr) {
+      regionsData[rid] = region;
+      continue;
+    }
+    const next = { ...region, ...sr, questionBank: region.questionBank };
+    if (keepBackgrounds && region.assets?.background) {
+      next.assets = { ...(sr.assets || {}), background: region.assets.background };
+    }
+    regionsData[rid] = next;
   }
 
   const seedIcons = Array.isArray(seed.playerIcons) ? seed.playerIcons : [];

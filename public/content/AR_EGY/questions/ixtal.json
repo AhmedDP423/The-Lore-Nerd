@@ -1,0 +1,466 @@
+[
+  {
+    "id": "q_ms1xidsj_1d859281",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "كان بيستمتع بمشاهدة البشر والحضارة الي بنوها، وقرر يبقى الحامي بتاعهم؟",
+    "answerText": "Skarner",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "كائن ضخم جداً وبيستعمل عنصر الأرض",
+    "explanation": "كان بيراقب البشر الي جوم يبنو الحضارة بتاعتهم في الادغال، لحد ما انهيار صخري كان هدمر القرية بتاعتهم فـ Skarner قرر يتدخل ويحميهم، ومن ساعتها وهو الحامي بتاع Ixtal",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Skarner.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_ms1xlr0q_92ef3700",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "كان جزء من سلاح مدمر ضد الفويد؟",
+    "answerText": "Malphite",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "شخصية حرفياً بحجم جبل",
+    "explanation": "كان جزء من سلاح ضخم جدا اسمه الـ Monolith، بناه واحد من الـ Ascended اسم Ne'Zuk كوسيلة لردع الفويد، ولكن السلاح اتدمر في النهاية وسقط منه قطعة صغيرة والي هو Malphite",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Malphite lvl 2.webp#c=0.2325,0,0.65,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_ms1xuphe_cfdb8257",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Fire burns, but it doesn't have to hurt\"\n\"النيران تحرق، ولكن لا داعي لأن تكون مؤلمة.\"",
+    "answerText": "Milio",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "ولد صغير بيستعمل أحد العناصر",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Milio.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_ms1y2g1v_ecb810df",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"I'm not homesick, I just really... really miss my bed!\"\n\"انا لا اشعر بالحنين للوطن، انا حقاً ... حقاً افتقد سريري فقط!\"",
+    "answerText": "Milio",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "ولد صغير بيستعمل أحد العناصر",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Milio.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_ms1y7nle_e94827de",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "ايه هو اسم عاصمة إيشتال؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "hard",
+    "hint": "اسم العاصمة مشتق من اسم المنطقة",
+    "explanation": "",
+    "images": [
+      { "before": "idb://questions/ms1yvp86z56si3", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "إيشوكان / Ixaocan", "image": null },
+      { "text": "بيلزون / Bel’Zhun", "image": null },
+      { "text": "زفيرا / Zeffira", "image": null },
+      { "text": "البلاسيديوم / The Placidium", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "mcqImage": {
+      "before": "/user-images/questions/efflam-mercier-centralarcology-illustration-v04-copy-1-2.webp#c=0.1344,0,0.7312,1",
+      "afterCorrect": null,
+      "afterWrong": null
+    }
+  },
+
+  {
+    "id": "q_ms1ysuai_f67629fe",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم الحديقة الخاصة بـ Zyra؟",
+    "answerText": "حديقة Zyr او Garden of Zyr",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "اسم الحديقة مشتق من اسم صاحبها",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/helpers/Zyra-2.webp#c=0.3385,0,0.5998,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msy9v2ji_c1f843c7",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "شخصية من مخلوقات الـ Kiilash الصيادة الي عايشة في الادغال؟",
+    "answerText": "Rengar",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "عشيرة من الفاستايا الي بيقدسو الصيد",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Rengar.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msy9x447_247b69df",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "عندها 9 أخوات وهي الاخت الصغرى في عيلتها؟",
+    "answerText": "Qiyana",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "بتستعمل سلاح يشبه الحلقة",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Qiyana.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msya493c_13e8ab3b",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "عندها القدرة تتحول لوحش من الـ Pakaa؟",
+    "answerText": "Nidalee",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بشرية و بتتحول لوحش يشبه النمر",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Nidalee lvl 1.webp#c=0.1025,0,0.65,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msya854m_6a71f8eb",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "اكلتها المُفضلة هي العيش بالجبنة؟",
+    "answerText": "Neeko",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بتقدر تغير شكلها",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Neeko.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv6ygpx0_9910ea9d",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "شعب Ixtal اشتهروا بإتقان نوع معين من السحر أكتر من أي منطقة تانية. إيه هو؟",
+    "answerText": "سحر العناصر / Elemental magic",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "سحر مُستلهم من الطبيعة الي حواليهم",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/efflam-mercier-53e40a0e-42c0-4b69-89e3-39c31b0e008c.webp#c=0.109,0,0.782,1",
+        "after": "/user-images/questions/FGGJHKLGFJK.webp#c=0.1076,0,0.7848,1"
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv6yqik1_fe3bbb22",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "إيه اسم السلاح التقليدي الي على شكل حلقة اللي Qiyana بتستخدمه وبتصبّ فيه سحرها العنصري؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "السلاح المقصود مش هو الـDrakebane ",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "mcqImage": {
+      "before": "/user-images/helpers/Qiyana.webp#c=0.1288,0,0.7312,1",
+      "afterCorrect": null,
+      "afterWrong": null
+    },
+    "choices": [
+      { "text": "الأومْلاتل / Ohmlatl", "image": null },
+      { "text": "الشاليكار / Chalicar", "image": null },
+      { "text": "دريكباين / Drakebane", "image": null },
+      { "text": "فيش بونز / Fishbones", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv6yyvzv_13c1a767",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "Skarner ينتمي لعرق معين من الكائنات الضخمة في إيشتال. إيه اسم العرق ده؟",
+    "answerText": "البراكيرن / Brackern",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "اسم ينتهي بـ ern...",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/helpers/Skarner.webp#c=0.1344,0,0.7312,1", "after": null }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv6z3kex_34f26263",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو العنصر الي Milio قدر يتقنه رغم سنه الصغير؟",
+    "answerText": "عنصر النار",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "انت بجد عايز تلميحة للسؤال دا؟؟ طب بص عالصورة طب",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/helpers/Milio.webp#c=0.1752,0,0.7312,1", "after": null }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv6z5mds_de96fe87",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه الحيوان السحري الي Nidalee بتقدر تتحول ليه؟",
+    "answerText": "الكوجر / Cougar",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "اسمه قريب من فصيلة من الفهود",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Nidalee lvl 1.webp#c=0.095,0,0.65,1",
+        "after": "/user-images/questions/Nidalee lvl 2.webp#c=0.235,0,0.65,1"
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv6z9q13_49423bce",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "Rengar صياد هوسه الأكبر هو تعقب مخلوق من الفويد. اسم المخلوق دا إيه؟",
+    "answerText": "Kha’Zix",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "كائن يشبه الحشرة",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/helpers/Rengar.webp#c=0.2427,0,0.7312,1",
+        "after": "/user-images/questions/IMG_٢٠٢١٠٥٠٢_٠٧١٣١٨.webp#c=0.0767,0,0.8633,1"
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv6zb3tc_eed21e83",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه الحاجة الي Qiyana مميزة فيها عن أغلب الـYun Tal؟",
+    "answerText": "أتقنت ثلاثة عناصر مش عنصر واحد",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "بتتمثل في قدراتها في اللعبة",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/helpers/Qiyana.webp#c=0.0472,0,0.7312,1", "after": null }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  }
+]

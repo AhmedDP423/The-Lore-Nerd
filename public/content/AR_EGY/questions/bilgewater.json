@@ -1,0 +1,361 @@
+[
+  {
+    "id": "q_msqt23iu_24302dee",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ما هو اسم الجزيرة التي تقع فيها بيلجواتر؟",
+    "answerText": "جزر الثعبان / Serpent Isles",
+    "points": 3,
+    "difficulty": "medium",
+    "hint": "اسمها ليه علاقة بـ \"الثعابين\"",
+    "explanation": "ضمن أرخبيل جزر اللهب الأزرق / Blue Flame Isles",
+    "images": [
+      { "before": "/user-images/questions/Butcher's Bridge.webp#c=0.2687,0,0.497,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqt50ke_d9b19013",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه اسم السفينة الي Gangplank سرقها من أسطول سفن الجنرال Swain؟",
+    "answerText": "الليفياثان / Leviathan",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "اسمها معناه \"الوحش البحري الضخم\"",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Gankplank lvl 1.webp#c=0.175,0,0.65,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqt703y_214a6584",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو لقب Twisted Fate الي كان مشهور بيه؟",
+    "answerText": "سيد الكروت / Card Master",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "الاسم بيرمز للقوة بتاعته ومهارته بالكروت",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Twisted Fate lvl (1).webp#c=0.175,0,0.65,1",
+        "after": "/user-images/questions/Twisted Fate lvl (2).webp#c=0.1437,0,0.65,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqt9fem_48236541",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم الحدث الي بيحصل لما اشباح الشادو ايلز بتتسلل لبيلجواتر؟",
+    "answerText": "حدث الـ Harrowing",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "اسمه معناه بالانجليزية \"مُروع/مؤلم\"",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Bilgewater_The_Harrowing.webp#c=0.3928,0,0.5202,1",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqtc0v1_22dca1bc",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "مين الشخصية التي جاءت بيلجواتر من اراضي بعيدة بعد حادثة الـ Ruination مباشرة؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "بتستعمل قوة شيطان الفرح",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Nilah", "image": "/user-images/helpers/Nilah.webp#c=0.3734,0,0.5625,1" },
+
+      { "text": "Illaoi", "image": "/user-images/helpers/Illaoi.webp#c=0.3388,0,0.5625,1" },
+
+      { "text": "Tahm Kench", "image": "/user-images/helpers/Tahm Kench.webp#c=0.3626,0,0.5625,1" },
+
+      {
+        "text": "Twisted Fate",
+        "image": "/user-images/helpers/Twisted Fate.webp#c=0.4375,0,0.5625,1"
+      }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqth650_2af3607b",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "شخصية لازم تدفعلها الجزية قبل ما تبحر، وإلا هتغرق سفينتك؟",
+    "answerText": "Nautilus ",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "شخصية ضخمة جدا وعايشة في اعماق المحيط",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Nautilus lvl 2.webp#c=0.18,0,0.65,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqtk025_67c55246",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "هو في الاصل عايش ومش عايش؟",
+    "answerText": "Pyke (مش عمرو دياب)",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "مات غرقان ولكنه بقى يقدر يعوم في الشط",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Pyke lvl 2.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqto4uk_1a1f7a30",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "الشخصية الوحيدة من جماعة الـ Buhru؟",
+    "answerText": "Illaoi",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "بتستعمل قوة شبيهة بأذرع الاخطبوط",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/tim-warnock-nf-set6environments-darken-extestablishing-c-05.webp#c=0.0037,0,0.65,1",
+        "after": "/user-images/questions/Illaoi lvl (1).webp#c=0.05,0,0.65,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqtqgqs_0ce581c6",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "مين هو الي بيحب يزعج ويرخم على البحارة دايماً بالمقالب بتاعته؟",
+    "answerText": "Fizz",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "شخصية مش من البشر ولا الفاستايا",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Fizz old lvl (1).webp#c=0.1713,0,0.65,1" }
+    ],
+    "bonus": {
+      "questionText": "اسم القرش الي بيرافقه ايه؟",
+      "answerText": "Longtooth",
+      "image": "/user-images/questions/02BW046T2-full.webp#c=0.2062,0,0.65,1",
+      "imageAfter": null,
+      "points": 1
+    },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqts97g_23c26017",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو الاسم الكامل لـ Miss Fortune؟",
+    "answerText": "سارة فورتشن / Sarah Fortune",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "اسم قريب من اسم \"سيرافين\"",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/MISS-FORTUNE-LV2.webp#c=0.1237,0,0.65,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv6zqx3q_49b902fe",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Cheater's just a fancy word for winner.\"\n\"الغش ليس إلا كلمة منمقة للفائز.\"",
+    "answerText": "Twisted Fate",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "بيستعمل الكروت في اللعبة",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Twisted Fate.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv7039il_eceaf574",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"I'll burn it all down if I can't have it.\"\n\"سأحرق كل شيء إذا لم استطع الحصول عليه.\"",
+    "answerText": "Gangplank",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "ملك القراصنة السابق (مش من ون بيس)",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Gangplank.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv707o04_3bb1f1b1",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Nasty people meet nasty ends.\"\n\"الأشخاص السيئون يلقون نهايات سيئة.\"",
+    "answerText": "Pyke",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "شبح لصياد وحوش بحرية",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Pyke.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  }
+]

@@ -1,0 +1,501 @@
+{
+  "demacia": {
+    "id": "demacia",
+    "name": "ديماسيا",
+    "order": 1,
+    "themeColor": "#9fb4d6",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": true,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": false,
+        "config": { "harmonyPoints": 5 }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": true,
+        "config": {
+          "welcomeTitle": "الكل للواحد والواحد للجميع!",
+          "welcomeText": "مفيش حد بيقاتل لواحده في دايماسيا، تقدر تستخدم مساعدة \"تلميحة\" في كل الاسئلة!",
+          "openAssist": "hint"
+        }
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": false,
+        "config": {}
+      }
+    ],
+    "welcomeMessage": {
+      "title": "مملكة ديماسيا -أرض الشرف والعدالة- ترحب بكم",
+      "text": "العب بشرف والنصر سيكون حتماً بإنتظارك!"
+    },
+    "tribalWarfareEnabled": false,
+    "timer": { "stopped": false, "title": "", "text": "", "enabled": false, "seconds": null },
+    "betting": false,
+    "bettingMessage": { "title": "", "text": "" }
+  },
+  "noxus": {
+    "id": "noxus",
+    "name": "نوكسوس",
+    "order": 2,
+    "themeColor": "#a41e1e",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": true,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": false,
+        "config": { "harmonyPoints": 5 }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": false,
+        "config": {}
+      }
+    ],
+    "welcomeMessage": {
+      "title": "مرحب دوماً بالاقوياء في امبراطورية نوكسوس",
+      "text": "حيث الكل لديه فرصة للترقي لأعلى الرتب... فقط إذا كانت لديه القوة والعزيمة لذلك!"
+    },
+    "tribalWarfareEnabled": false,
+    "timer": { "stopped": false, "title": "", "text": "", "enabled": false, "seconds": null },
+    "betting": false,
+    "bettingMessage": { "title": "", "text": "" }
+  },
+  "shurima": {
+    "id": "shurima",
+    "name": "شوريما",
+    "order": 3,
+    "themeColor": "#d1a441",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": true,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": false,
+        "config": { "harmonyPoints": 5 }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": false,
+        "config": { "openAssist": "helper" }
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": false,
+        "config": {}
+      }
+    ],
+    "welcomeMessage": {
+      "title": "اهلا بكم في شوريما",
+      "text": "حيث تمتد الرمال لمرمى البصر، ولكن يقع أسفلها إما الثراء... او الفناء"
+    },
+    "tribalWarfareEnabled": false,
+    "timer": { "stopped": false, "title": "", "text": "", "enabled": false, "seconds": null },
+    "betting": false,
+    "bettingMessage": { "title": "", "text": "" }
+  },
+  "ionia": {
+    "id": "ionia",
+    "name": "آيونيا",
+    "order": 4,
+    "themeColor": "#2f9e6e",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": true,
+        "config": {
+          "harmonyPoints": 4,
+          "welcomeTitle": "ارض الانسجام",
+          "welcomeText": "كل الاسئلة مهما كانت صعوبتها، نقاطها بقت زي بعض"
+        }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": false,
+        "config": {}
+      }
+    ],
+    "welcomeMessage": { "title": "الاراضي الاولى ترحب بالجميع", "text": "" },
+    "tribalWarfareEnabled": false,
+    "timer": { "stopped": false, "title": "", "text": "", "enabled": false, "seconds": null },
+    "betting": false,
+    "bettingMessage": { "title": "", "text": "" }
+  },
+  "freljord": {
+    "id": "freljord",
+    "name": "الفريليورد",
+    "order": 5,
+    "themeColor": "#4fa8e0",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": true,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": false,
+        "config": { "harmonyPoints": 5 }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": false,
+        "config": {}
+      }
+    ],
+    "welcomeMessage": {
+      "title": "صراع البقاء للأقوى!",
+      "text": "البقاء للأقوى، والأقوى هو من تحميه قبيلته ويصمد معها في وجه الصقيع."
+    },
+    "tribalWarfareEnabled": true,
+    "timer": { "stopped": false, "title": "", "text": "", "enabled": false, "seconds": null },
+    "betting": false,
+    "bettingMessage": { "title": "", "text": "" }
+  },
+  "bilgewater": {
+    "id": "bilgewater",
+    "name": "بيلجواتر",
+    "order": 6,
+    "themeColor": "#1f7a6c",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": true,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": false,
+        "config": { "harmonyPoints": 5 }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": false,
+        "config": {}
+      }
+    ],
+    "welcomeMessage": { "title": "", "text": "" },
+    "tribalWarfareEnabled": false,
+    "timer": { "stopped": true, "title": "", "text": "", "enabled": false, "seconds": 35 },
+    "betting": true,
+    "bettingMessage": {
+      "title": "أرض القراصنة ترحب بكم!",
+      "text": "راهن على سؤالك قبل ما يظهر وأحصل على ضِعف النقاط... او أخسر ضعفها"
+    }
+  },
+  "shadow_isles": {
+    "id": "shadow_isles",
+    "name": "الشادو آيلز",
+    "order": 7,
+    "themeColor": "#355e78",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": true,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": false,
+        "config": { "harmonyPoints": 5 }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": false,
+        "config": {}
+      }
+    ],
+    "welcomeMessage": { "title": "", "text": "" },
+    "tribalWarfareEnabled": false,
+    "timer": { "stopped": false, "title": "", "text": "", "enabled": false, "seconds": null },
+    "betting": false,
+    "bettingMessage": { "title": "", "text": "" }
+  },
+  "ixtal": {
+    "id": "ixtal",
+    "name": "إيشتال",
+    "order": 8,
+    "themeColor": "#4a8f3d",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": false,
+        "config": { "harmonyPoints": 5 }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": false,
+        "config": { "openAssist": "all" }
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": true,
+        "config": {
+          "welcomeTitle": "اهلا بكم في إيشتال",
+          "welcomeText": "في الادغال، إنت بمفردك. لا مساعدات في هذه المنطقة"
+        }
+      }
+    ],
+    "welcomeMessage": { "title": "", "text": "" },
+    "tribalWarfareEnabled": false,
+    "timer": { "stopped": false, "title": "", "text": "", "enabled": false, "seconds": null },
+    "betting": false,
+    "bettingMessage": { "title": "", "text": "" }
+  },
+  "targon": {
+    "id": "targon",
+    "name": "تارجون",
+    "order": 9,
+    "themeColor": "#6c4fa0",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": true,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": false,
+        "config": { "harmonyPoints": 5 }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": false,
+        "config": {}
+      }
+    ],
+    "welcomeMessage": { "title": "", "text": "" },
+    "tribalWarfareEnabled": false,
+    "timer": { "stopped": false, "title": "", "text": "", "enabled": false, "seconds": null },
+    "betting": false,
+    "bettingMessage": { "title": "", "text": "" }
+  },
+  "bandle_city": {
+    "id": "bandle_city",
+    "name": "باندل سيتي",
+    "order": 10,
+    "themeColor": "#d98a2e",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": true,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": false,
+        "config": { "harmonyPoints": 5 }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": false,
+        "config": {}
+      }
+    ],
+    "welcomeMessage": { "title": "", "text": "" },
+    "tribalWarfareEnabled": false,
+    "timer": { "stopped": true, "title": "", "text": "", "enabled": false, "seconds": null },
+    "betting": false,
+    "bettingMessage": { "title": "", "text": "" }
+  },
+  "piltover_zaun": {
+    "id": "piltover_zaun",
+    "name": "بيلتوفر وزون",
+    "order": 11,
+    "themeColor": "#8f8f3d",
+    "assets": { "background": null },
+    "modes": [
+      {
+        "modeId": "default",
+        "enabled": true,
+        "config": {}
+      },
+
+      {
+        "modeId": "all_negative",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "harmony",
+        "enabled": false,
+        "config": { "harmonyPoints": 5 }
+      },
+
+      {
+        "modeId": "open_assists",
+        "enabled": false,
+        "config": {}
+      },
+
+      {
+        "modeId": "no_assists",
+        "enabled": false,
+        "config": {}
+      }
+    ],
+    "welcomeMessage": { "title": "اهلا بيكم في مدينة التقدم، بيلتوفر! ومدينة، زون", "text": "" },
+    "tribalWarfareEnabled": false,
+    "timer": { "stopped": false, "title": "", "text": "", "enabled": false, "seconds": null },
+    "betting": false,
+    "bettingMessage": { "title": "", "text": "" }
+  }
+}

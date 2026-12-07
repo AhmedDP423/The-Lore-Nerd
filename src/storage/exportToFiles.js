@@ -5,8 +5,7 @@ import {
   withCrop,
   migrateLegacyCroppedFiles,
 } from "./imageCache.js";
-import { buildSeedBackup } from "./seed.js";
-import { formatSeedJson } from "./seedFormat.js";
+import { buildContentFiles } from "./contentFiles.js";
 
 // أي إشارة لصورة جوه البيانات: مخزّنة في المتصفح، base64 مضمّن، أو ملف في المشروع
 const WHOLE_REF_RE =
@@ -88,7 +87,7 @@ function labelFor(state, path) {
  * بيجمع كل الصور المستخدمة في البيانات (من المتصفح أو ملفات المشروع) ويكتبها في
  * public/user-images. الصور المتطابقة (نفس المحتوى) بتتدمج في ملف واحد، والصور اللي كان
  * ليها قص قديم (ملف مقصوص + أصل) بتتحول: الأصل بس هو اللي بيتحفظ والقص بيبقى بيانات
- * (#c=…) في القيمة. وبعدين بيكتب seed-data.json ويمسح أي ملفات صور مش مستخدمة.
+ * (#c=…) في القيمة. وبعدين بيكتب ملفات المحتوى (public/content) ويمسح أي ملفات صور مش مستخدمة.
  * writer = { list(), write(path, blob), remove(path), writeSeed(text) }
  */
 export async function exportToAppFiles(inputState, writer, onProgress) {
@@ -173,9 +172,9 @@ export async function exportToAppFiles(inputState, writer, onProgress) {
   }
 
   onProgress?.("كتابة ملف البيانات…");
-  const seed = await buildSeedBackup(newState, rectsOut);
-  const seedText = formatSeedJson(seed); // مرتب وسهل القراءة (بدل سطر واحد)، والقراءة بتدعم القديم والجديد
-  await writer.writeSeed(seedText);
+  // ملفات مقسّمة ومرتبة (أسئلة كل منطقة، مساعدين، إعدادات، أيقونات...)، والقراءة بتدعم الملف القديم كمان
+  const { files: contentFiles, chars: contentChars } = buildContentFiles(newState, rectsOut);
+  await writer.writeContent(contentFiles);
 
   // مسح ملفات الصور اللي مفيش أي عنصر مستخدمها (النسخ المقصوصة القديمة، المتكررة، اليتيمة)
   let removed = 0;
@@ -199,7 +198,7 @@ export async function exportToAppFiles(inputState, writer, onProgress) {
       removedOrphans: removed,
       missing,
       legacyConverted: legacy.count,
-      seedKB: Math.round(seedText.length / 1024),
+      seedKB: Math.round(contentChars / 1024),
     },
   };
 }
@@ -234,7 +233,7 @@ export async function createDevWriter() {
     list: async () => files,
     write: async (p, blob) => post("/__write-file", { path: p, dataUrl: await blobToDataUrl(blob) }),
     remove: (p) => post("/__remove-file", { path: p }),
-    writeSeed: (text) => post("/__save-seed", text),
+    writeContent: (files) => post("/__save-content", { files }),
   };
 }
 
@@ -293,11 +292,16 @@ export async function createFolderWriter() {
         /* اتمسحت قبل كده */
       }
     },
-    writeSeed: async (text) => {
-      const fh = await pub.getFileHandle("seed-data.json", { create: true });
-      const w = await fh.createWritable();
-      await w.write(text);
-      await w.close();
+    writeContent: async (files) => {
+      for (const [p, text] of Object.entries(files)) {
+        const segs = parts(p);
+        const file = segs.pop();
+        const dir = await dirOf(segs, true);
+        const fh = await dir.getFileHandle(file, { create: true });
+        const w = await fh.createWritable();
+        await w.write(text);
+        await w.close();
+      }
     },
   };
 }

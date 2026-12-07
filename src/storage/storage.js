@@ -413,11 +413,26 @@ export function saveState(state) {
   }
 }
 
-/** تصفير كل البيانات (بنك الأسئلة، المساعدين، إعدادات الـModes، الجلسة) */
-export function resetAllData() {
+/**
+ * الحالة بعد «حذف كل البيانات»: الأسئلة والمساعدين وإعدادات المناطق (الـModes، الإنترو، المؤقت،
+ * الرهان، نزاع القبائل) ونصوص الإنترو والجلسة بترجع للوضع الأولي.
+ * أيقونات اللاعبين (ومجموعاتها) وخلفيات المناطق والأصول العامة بتفضل زي ما هي.
+ */
+export function buildClearedState(state) {
   const fresh = buildDefaultState();
-  saveState(fresh);
-  return fresh;
+  const regionsData = {};
+  for (const [id, region] of Object.entries(state.regionsData || {})) {
+    const base = fresh.regionsData[id];
+    regionsData[id] = base ? { ...base, assets: region.assets || base.assets } : region;
+  }
+  return {
+    ...fresh,
+    regionsData,
+    playerIcons: state.playerIcons,
+    playerIconGroups: state.playerIconGroups,
+    globalAssets: state.globalAssets || {},
+    imagesMigrated: state.imagesMigrated,
+  };
 }
 
 export { STORAGE_KEY };

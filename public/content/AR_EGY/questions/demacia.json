@@ -1,0 +1,460 @@
+[
+  {
+    "id": "q_mrywjk5f_33243686",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "أكثر الشخصيات من ديماسيا نزل ليها اسكنات في اللعبة؟",
+    "answerText": "Lux",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "فتاة بتقدر تتحكم بالضوء",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/LUX-L01.webp#c=0.1325,0,0.65,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mrywlba9_dfd7ab43",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "عملاق حجري مصنوع من الحجر المضاد للسحر؟",
+    "answerText": "Galio",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "عملاق حجري حي ولونه ابيض وعنده جناحين ضخام",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Galio.webp#c=0.1119,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mrywooz5_53a95f27",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من هو الـDemon الي تسبب بموت عائلة Vayne؟",
+    "answerText": "Evelynn",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "الـ Demon دا معروف انه بيقوم بإغواء ضحاياه علشان يعذبهم ويتغذى عليهم",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Evelynn lvl 2.webp#c=0.1316,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mrywr63t_9bec9be9",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "شخصية كان عندها أخ تؤام اسمه Caleb ولكنه مات؟",
+    "answerText": "Quinn",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بتستعمل Crossbow كسلاحها الأساسي",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Quinn lvl (1).webp#c=0.165,0,0.65,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryzmb22_6a221942",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم الملك الثالث لديماسيا؟",
+    "answerText": "Jarvan III",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "اسمه قريب من اسم Jarvan IV",
+    "explanation": "مش محتاجة يعني",
+    "images": [
+      { "before": null, "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryzqyij_e6e417e5",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ما اسم الأخ الأكبر لـ Lux؟",
+    "answerText": "Garen Crownguard",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "رأسه مربعة",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Lux.webp#c=0.2687,0,0.7312,1",
+        "after": "/user-images/questions/Garen.webp#c=0.2687,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msatrkua_76c542ba",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "من الشخصية الي من جماعة الـ Illuminators؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "Garen ليس منهم",
+    "explanation": "جماعة الـ Illuminators هي جماعة دينية خيرية في ديماسيا تعمل على مساعدة المرضى والمحتاجين والأيتام",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Lux ", "image": "/user-images/questions/Lux.webp#c=0.3399,0,0.5625,1" },
+      { "text": "Sona", "image": "/user-images/questions/Sona.webp#c=0.4453,0,0.5547,1" },
+      { "text": "Jarvan IV", "image": "/user-images/questions/Jarvan IV.webp#c=0.4375,0,0.5625,1" },
+      { "text": "Garen", "image": "/user-images/questions/Garen.webp#c=0.4375,0,0.5625,1" }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msau1ke9_2c61353f",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "أذكر اسم عائلة نبيلة من عائلات ديماسيا الكبرى (كل اسم تقوله = 1 نقطة)",
+    "answerText": "عائلة Crownguard، عائلة Laurent،\nعائلة Buvelle،  عائلة Durand،\nعائلة Lightshield الملكية",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "عائلة Lux و Garen من احد هذه العائلات",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Demacia_LoR_Loading_Screen.webp#c=0.0563,0,0.65,1",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msauf7yi_c7f64b59",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من هو الجندي الملقب بأنه أقوى جندي في ديماسيا وتجسيد لكل مبادئها؟",
+    "answerText": "Garen",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "راسه مربعة",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Demacia_LoR_Background.webp#c=0,0,0.7324,1",
+        "after": "/user-images/questions/GAREN-L01.webp#c=0.2725,0,0.65,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu0alafi_4248d5ca",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه اسم الحجر النادر المضاد للسحر الي اتبنت بيه ديماسيا؟",
+    "answerText": "الـ Petricite",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "اسمه بيبدأ بـ \"Pet\"",
+    "explanation": "نفس الحجر اللي بيُستخدم في سجون السحرة",
+    "images": [
+      { "before": "/user-images/questions/image (20).webp#c=0.0304,0,0.888,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu0b0c53_750b93bc",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من الذي تم إتهامه بقتل الملك جارفان الثالث؟",
+    "answerText": "Sylas",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "هو الي بدأ ثورة السحرة بعد هروبه من السجن",
+    "explanation": "الاتهام دا كان من وجهة نظر Jarvan IV، ولكن مكانش في اي إثبات انه هو الي قتله فعلاً",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Sylas.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu0b3oow_a238449c",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم سلاح Jarvan IV؟",
+    "answerText": "Drakebane",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "اسمه معناه بالانجليزية \"قاتل التنانين\"",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Jarvan IV-2-2.webp#c=0.1437,0,0.65,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu0b5jc0_27a66ed8",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "مين اللي علّم Jarvan IV القتال واستخدام سلاحه؟",
+    "answerText": "Xin Zhao",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "حارس مُخلص للملك وبيقاتل بالرمح",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Jarvan IV-2.webp#c=0.1275,0,0.65,1",
+        "after": "/user-images/questions/Xin_Zhao_Jarvan_IV_Aftermath.webp#c=0.1472,0,0.7675,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu0b8pvj_fe567259",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "ايه هو اسم العائلة النبيلة الي Fiora كانت هتتزوج احد افرادها ولكنها رفضته؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "العيلة دي ليها تاريخ عريق في حماية العرش",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Crownguard", "image": null },
+      { "text": "Buvelle", "image": null },
+      { "text": "Durand", "image": null },
+      { "text": "Laurent", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "mcqImage": {
+      "before": "/user-images/questions/Fiora.webp#c=0.2687,0,0.7312,1",
+      "afterCorrect": null,
+      "afterWrong": null
+    }
+  },
+
+  {
+    "id": "q_mu0bwy94_4a461b7a",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "مين هو الحداد الي صنع المطرقة الأسطورية الي مع Poppy؟",
+    "answerText": "Orlon",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "اسمه بيبدأ بحرفي الـ Or",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Poppy.webp#c=0.2687,0,0.7312,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mu0c0imw_a6c6cbe7",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "ايه هو اسم النسر الي بيرافق Quinn في كل مهماتها؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "اسمه معناه بالانجليزي \"الشجاعة\"",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Valor", "image": null },
+      { "text": "Pix", "image": null },
+      { "text": "Scarl", "image": null },
+      { "text": "Tibbers", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "mcqImage": {
+      "before": "/user-images/questions/Quinn lvl (2).webp#c=0.2238,0,0.65,1",
+      "afterCorrect": null,
+      "afterWrong": null
+    }
+  },
+
+  {
+    "id": "q_mu0c2ctk_c2f0b5ad",
+    "type": "ordering",
+    "header": "رتب ما يلي:",
+    "questionText": "رتب أحداث قصة Sylas:",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "القصة بتبدأ بسجنه وبتنتهي بهروبه",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "سجنه بسبب قوته السحرية", "image": null },
+      { "text": "تحريره للسحرة المضطهدين", "image": null },
+      { "text": "موت الملك جارفان الثالث", "image": null },
+      { "text": "الهرب من ديماسيا", "image": null }
+    ],
+    "orderingImage": { "before": "/user-images/questions/Sylas.webp#c=0.1344,0,0.7312,1", "after": null }
+  }
+]

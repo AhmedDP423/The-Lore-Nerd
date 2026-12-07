@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useGame } from "../context/GameContext.jsx";
-import AdminPasswordModal from "../components/AdminPasswordModal.jsx";
+import AdminNoticeModal from "../components/AdminNoticeModal.jsx";
 import ResumeSessionModal from "../components/ResumeSessionModal.jsx";
 import VersionBadge from "../components/VersionBadge.jsx";
 import LanguageMenu from "../components/LanguageMenu.jsx";
@@ -72,9 +72,9 @@ export default function StartScreen({ navigate }) {
       <LanguageMenu />
 
       {showPassword && (
-        <AdminPasswordModal
+        <AdminNoticeModal
           onClose={() => setShowPassword(false)}
-          onSuccess={() => navigate("admin")}
+          onContinue={() => navigate("admin")}
         />
       )}
       {showResume && (

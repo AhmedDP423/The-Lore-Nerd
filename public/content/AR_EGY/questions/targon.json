@@ -1,0 +1,363 @@
+[
+  {
+    "id": "q_mryxn7qx_3cd4d39b",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "احزر اسم الشخصية صاحبة الصورة",
+    "answerText": "Diana",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "ليها علاقة بالقمر",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Diana Part.webp#c=0.1167,0,0.7665,1",
+        "after": "/user-images/helpers/Diana.webp#c=0.2687,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryxrmtk_dd1e214e",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "احزر اسم الشخصية صاحبة الصورة",
+    "answerText": "Aphelios",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "عنده أخت توأم",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Aphelios Part.webp#c=0.0883,0,0.8235,1",
+        "after": "/user-images/helpers/Aphelios.webp#c=0.2561,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryxsqi8_ecd1f36d",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "شخصية تخلت عن قوتها وجائت رونتيرا علشان تنقذ شعبها؟",
+    "answerText": "Soraka",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "معروفة بقوتها في الشفاء",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Soraka (2).webp#c=0.1563,0,0.65,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryxun49_9c211563",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "شخصيتين هربوا وهما صغيرين من جبال تارجون علشان يعيشوا وسط البشر؟",
+    "answerText": "Kayle & Morgana",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "راحو يعيشوا وسط شعب ديماسيا",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Kayle & Morgana.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryxwvgy_60d390e9",
+    "type": "text",
+    "header": "من المقصود بقول الشاعر:",
+    "questionText": "يحملُ نارًا تُوقِظُ الجبلَ إن خَبَا, ويُعَانِدُ قدرًا عنيد,\nيسيرُ كأنَّ فوقَ كتفيهِ سَماء... ويضربُ في الأَرضِ برقٌ وليد.",
+    "answerText": "Pantheon",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "بيقاتل بالدرع والرمح",
+    "explanation": "تعبير جميل يلمّح لخصائص بانثيون في اللعبة؛ \"نارًا تُوقِظُ الجبلَ\" تشير إلى قوته الهجومية وقدرته على الهبوط من السماء, و\"يعاند قدرًا عنيدًا\" يعكس إرادته في القصة بعد فقده لقوته الـ Aspect.",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Pantheon.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryy2vve_0556a996",
+    "type": "text",
+    "header": "من المقصود بقول الشاعر:",
+    "questionText": "يتجوَّلُ بين الأكوانِ بلا خيطٍ يُربط\nيجمعُ صدى أشيَاء... تهزُّ الأرضَ إن انكشفَت.",
+    "answerText": "Bard",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "كلامه عبارة عن نغمات وأصوات فقط",
+    "explanation": "تعبير جميل يلمح لخصائص Bard في القصة و اللعبة ايضاً؛ \"يتجوَّلُ بين الأكوانِ\" يشير إلى حركته وتنقله المستمر في القصة واللعبة ايضاً, و\"يجمعُ صدى أشيَاء\" يرمز لهدفه في جمع الادوات الخطيرة وابعادها عن أيدي البشر.",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Bard.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt0fr8au_6b5faee1",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو الموطن الاصلي لـ Taric قبل ما يبقى Aspect؟",
+    "answerText": "ديماسيا",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "من مملكة كبيرة في قارة فالوران",
+    "explanation": "كان جندي في مملكة ديماسيا لحد ما تم نفيه لجبال تارجون",
+    "images": [
+      {
+        "before": "/user-images/questions/Taric lvl 2.webp#c=0.2885,0.0557,0.4884,0.7513",
+        "after": "/user-images/questions/Demacia_LoR_Background-2.webp#c=0.133,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt0g5a9f_938ee047",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "والدة Kayle & Morgana كانت Aspect لكيان ايه؟",
+    "answerText": "كيان العدالة / Aspect of Justice ",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "الأختين كلاهما بيمثلوا برضو منظورين مختلفين للفكرة الي الكيان دا بيمثله",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/08MT005-full.webp#c=0.1888,0,0.65,1",
+        "after": "/user-images/questions/06MT031-full.webp#c=0.2354,0,0.5372,0.8264"
+      }
+    ],
+    "bonus": {
+      "questionText": "اسم والدة Kayle & Morgana كان ايه؟",
+      "answerText": "Mihira",
+      "image": null,
+      "imageAfter": null,
+      "points": 1
+    },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt18mm3v_8ce737c1",
+    "type": "text",
+    "header": "من المقصود بقول الشاعر:",
+    "questionText": "رأتْ حضاراتٍ كثيرة تتهاوى، فما قسَتْ يومًا ولا يئستْ من بشر \nتركتْ عرشًا لا يموتُ صاحبه، لتعيشَ عمرًا قصيرًا بين مَن عَبَر",
+    "answerText": "Soraka",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "معروفة بطيبة قلبها وقدرتها على الشفاء",
+    "explanation": "إشارة لكونها راقبت حضارات كتيرة تسقط من عالمها السماوي، وقررت تتخلى عن خلودها عشان تعيش مع البشر وترشدهم",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Soraka.webp#c=0.1723,0,0.7925,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt18psey_9bc7fbb4",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "صمتُهُ أبلغُ من ألفِ كلمة، وصوتُهُ عند غيره استعارة\nخمسةُ أوجهٍ لروحٍ واحدة، تتبادلُ بينها القوةَ الغرارة",
+    "answerText": "Aphelios",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "بيستعمل أسلحة كتيرة ومتعددة",
+    "explanation": "إشارة لبُكمه وكونه بيتواصل عن طريق أخته، وأسلحته الخمسة اللي كل واحد فيها بيمثل \"وجه\" مختلف من قوته.",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Aphelios.webp#c=0.2469,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv71jd9c_c1b09695",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو الاسم الحقيقي لصاحب لقب Pantheon الحالي؟",
+    "answerText": "Atreus",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "اسمه مستوحاً من الحضارة اليونانية",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Pantheon lvl 1.webp#c=0.2237,0.0885,0.444,0.683",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv71lcs8_f77e2a17",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Darkness is my only true enemy.\"\n\"الظلام هو عدوي الحقيقي الوحيد.\"",
+    "answerText": "Aurelion Sol",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "مخلوق كوني قديم جداً وموجود منذ بداية الكون",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Aurelion Sol.webp#c=0.2497,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv71p29s_c2e10e9a",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Time is a tide. All that it gives, it also takes.\"\n\"الوقت كالموج، كل ما يعطيه يأخذه أيضاً.\"",
+    "answerText": "Zoe ",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "طفلة صغيرة عندها قوة كونية كبيرة",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Zoe.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  }
+]

@@ -1,0 +1,1190 @@
+{
+  "groups": [
+    { "id": "igroup_mw6zp8dv_13cb2479", "name": "Champions" },
+    { "id": "igroup_mwoyau2i_72259174", "name": "Content Creators" }
+  ],
+  "icons": [
+    {
+      "id": "icon_mw6zq85q_798578cd",
+      "image": "/user-images/icons/Aatrox-Icon.jpg",
+      "name": "Aatrox-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq86b_95cdb32d",
+      "image": "/user-images/icons/Ahri-Icon.jpg",
+      "name": "Ahri-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq86y_1595d163",
+      "image": "/user-images/icons/Akali-Icon.jpg",
+      "name": "Akali-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq87m_c9b5118d",
+      "image": "/user-images/icons/Akshan-Icon.jpg",
+      "name": "Akshan-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq881_7b0ccb89",
+      "image": "/user-images/icons/Alistar-Icon.jpg",
+      "name": "Alistar-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq88k_23ba106e",
+      "image": "/user-images/icons/Amumu-Icon.jpg",
+      "name": "Amumu-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq890_798d6acb",
+      "image": "/user-images/icons/Anivia-Icon.jpg",
+      "name": "Anivia-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq89j_9a6c3082",
+      "image": "/user-images/icons/Annie-Icon.jpg",
+      "name": "Annie-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8a2_f31abd0a",
+      "image": "/user-images/icons/Aphelios-Icon.jpg",
+      "name": "Aphelios-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8au_844b5b4f",
+      "image": "/user-images/icons/Ashe-Icon.jpg",
+      "name": "Ashe-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8ba_093b0791",
+      "image": "/user-images/icons/Aurelion-Sol-Icon.jpg",
+      "name": "Aurelion-Sol-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8bs_812e231e",
+      "image": "/user-images/icons/Azir-Icon.jpg",
+      "name": "Azir-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8c8_f60c8ee4",
+      "image": "/user-images/icons/Bard-Icon.jpg",
+      "name": "Bard-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8cp_e4c6b036",
+      "image": "/user-images/icons/BelVeth-Icon.jpg",
+      "name": "BelVeth-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8d7_8e6a86c4",
+      "image": "/user-images/icons/Blitzcrank-Icon.jpg",
+      "name": "Blitzcrank-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8dn_8b8c0645",
+      "image": "/user-images/icons/Brand-Icon.jpg",
+      "name": "Brand-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8e6_e0ebc6cc",
+      "image": "/user-images/icons/Braum-Icon.jpg",
+      "name": "Braum-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8en_71c449e8",
+      "image": "/user-images/icons/Caitlyn-Icon.jpg",
+      "name": "Caitlyn-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8f4_5e418da2",
+      "image": "/user-images/icons/Camille-Icon.jpg",
+      "name": "Camille-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8fn_543b7885",
+      "image": "/user-images/icons/Cassiopeia-Icon.jpg",
+      "name": "Cassiopeia-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8g9_1f8d36bf",
+      "image": "/user-images/icons/ChoGath-Icon.jpg",
+      "name": "ChoGath-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8gt_afd6c984",
+      "image": "/user-images/icons/Corki-Icon.jpg",
+      "name": "Corki-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8hd_cf72c842",
+      "image": "/user-images/icons/Darius-Icon.jpg",
+      "name": "Darius-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8hx_1f7671d2",
+      "image": "/user-images/icons/Diana-Icon.jpg",
+      "name": "Diana-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8ig_69fbb299",
+      "image": "/user-images/icons/Dr.jpg",
+      "name": "Dr",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8j2_c13b72f4",
+      "image": "/user-images/icons/Draven-Icon.jpg",
+      "name": "Draven-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8jp_8403181b",
+      "image": "/user-images/icons/Ekko-Icon.jpg",
+      "name": "Ekko-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8k6_bc7d9fb1",
+      "image": "/user-images/icons/Elise-Icon.jpg",
+      "name": "Elise-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8kx_e5e0c750",
+      "image": "/user-images/icons/Evelynn-Icon.jpg",
+      "name": "Evelynn-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8lk_ac92cd6b",
+      "image": "/user-images/icons/Ezreal-Icon.jpg",
+      "name": "Ezreal-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8m3_f2acbeb4",
+      "image": "/user-images/icons/Fiddlesticks-Icon.jpg",
+      "name": "Fiddlesticks-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8mm_1063ac4c",
+      "image": "/user-images/icons/Fiora-Icon.jpg",
+      "name": "Fiora-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8n7_9b5792c1",
+      "image": "/user-images/icons/Fizz-Icon.jpg",
+      "name": "Fizz-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8ns_18e50f71",
+      "image": "/user-images/icons/Galio-Icon.jpg",
+      "name": "Galio-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8o6_2cd39585",
+      "image": "/user-images/icons/Gangplank-Icon.jpg",
+      "name": "Gangplank-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8or_4d23ab3e",
+      "image": "/user-images/icons/Garen-Icon.jpg",
+      "name": "Garen-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8p9_b396c2f9",
+      "image": "/user-images/icons/Gnar-Icon.jpg",
+      "name": "Gnar-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8pu_4b3cc08b",
+      "image": "/user-images/icons/Gragas-Icon.jpg",
+      "name": "Gragas-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8qf_8feeeb71",
+      "image": "/user-images/icons/Graves-Icon.jpg",
+      "name": "Graves-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8r0_9823a4ea",
+      "image": "/user-images/icons/Gwen-Icon.jpg",
+      "name": "Gwen-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8rk_029d6e2e",
+      "image": "/user-images/icons/Hecarim-Icon.jpg",
+      "name": "Hecarim-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8s7_99c90e81",
+      "image": "/user-images/icons/Heimerdinger-Icon.jpg",
+      "name": "Heimerdinger-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8st_29aa0ec2",
+      "image": "/user-images/icons/Illaoi-Icon.jpg",
+      "name": "Illaoi-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8tg_7d39409c",
+      "image": "/user-images/icons/Irelia-Icon.jpg",
+      "name": "Irelia-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8tw_df57324d",
+      "image": "/user-images/icons/Ivern-Icon.jpg",
+      "name": "Ivern-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8ue_2c68d363",
+      "image": "/user-images/icons/Janna-Icon.jpg",
+      "name": "Janna-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8ux_0e514e03",
+      "image": "/user-images/icons/Jarvan-IV-Icon.jpg",
+      "name": "Jarvan-IV-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8vj_2f24d316",
+      "image": "/user-images/icons/Jax-Icon.jpg",
+      "name": "Jax-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8w4_0afe808e",
+      "image": "/user-images/icons/Jayce-Icon.jpg",
+      "name": "Jayce-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8wl_d8531e8c",
+      "image": "/user-images/icons/Jhin-Icon.jpg",
+      "name": "Jhin-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8x4_c9e60c52",
+      "image": "/user-images/icons/Jinx-Icon.jpg",
+      "name": "Jinx-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8xr_061f610f",
+      "image": "/user-images/icons/KaiSa-Icon.jpg",
+      "name": "KaiSa-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8ye_f43faf2c",
+      "image": "/user-images/icons/Kalista-Icon.jpg",
+      "name": "Kalista-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8yx_083b0d58",
+      "image": "/user-images/icons/Karma-Icon.jpg",
+      "name": "Karma-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8zf_d1a10bd8",
+      "image": "/user-images/icons/Karthus-Icon.jpg",
+      "name": "Karthus-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq8zy_b978315f",
+      "image": "/user-images/icons/Kassadin-Icon.jpg",
+      "name": "Kassadin-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq90o_0dd3dc22",
+      "image": "/user-images/icons/Katarina-Icon.jpg",
+      "name": "Katarina-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq919_89b6d98c",
+      "image": "/user-images/icons/Kayle-Icon.jpg",
+      "name": "Kayle-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq91t_e6f671d8",
+      "image": "/user-images/icons/Kayn-Icon.jpg",
+      "name": "Kayn-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq92c_987084c0",
+      "image": "/user-images/icons/Kennen-Icon.jpg",
+      "name": "Kennen-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq92v_6b75b677",
+      "image": "/user-images/icons/KhaZix-Icon.jpg",
+      "name": "KhaZix-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq93f_26109c08",
+      "image": "/user-images/icons/Kindred-Icon.jpg",
+      "name": "Kindred-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq93w_322c786c",
+      "image": "/user-images/icons/Kled-Icon.jpg",
+      "name": "Kled-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq94g_da856321",
+      "image": "/user-images/icons/KogMaw-Icon.jpg",
+      "name": "KogMaw-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq94y_4f08ebf1",
+      "image": "/user-images/icons/KSante-Icon.jpg",
+      "name": "KSante-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq95k_3e02c4c9",
+      "image": "/user-images/icons/LeBlanc-Icon.jpg",
+      "name": "LeBlanc-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq968_ab0a2f2a",
+      "image": "/user-images/icons/Lee-Sin-Icon.jpg",
+      "name": "Lee-Sin-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq96r_9fad741e",
+      "image": "/user-images/icons/Leona-Icon.jpg",
+      "name": "Leona-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq97f_4c42cae4",
+      "image": "/user-images/icons/Lillia-Icon.jpg",
+      "name": "Lillia-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq97y_e4e833f5",
+      "image": "/user-images/icons/Lissandra-Icon.jpg",
+      "name": "Lissandra-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq98k_7a5d05a0",
+      "image": "/user-images/icons/Lucian-Icon.jpg",
+      "name": "Lucian-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq99d_5643839d",
+      "image": "/user-images/icons/Lulu-Icon.jpg",
+      "name": "Lulu-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9a2_2e89ae0d",
+      "image": "/user-images/icons/Lux-Icon.jpg",
+      "name": "Lux-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9at_0a3debd5",
+      "image": "/user-images/icons/Malphite-Icon.jpg",
+      "name": "Malphite-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9bh_2c4b000c",
+      "image": "/user-images/icons/Malzahar-Icon.jpg",
+      "name": "Malzahar-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9c6_589ab7fc",
+      "image": "/user-images/icons/Maokai-Icon.jpg",
+      "name": "Maokai-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9cw_5914f02d",
+      "image": "/user-images/icons/Master-Yi-Icon.jpg",
+      "name": "Master-Yi-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9dj_f7dfedbe",
+      "image": "/user-images/icons/Milio-Icon.jpg",
+      "name": "Milio-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9ei_fa38bf9c",
+      "image": "/user-images/icons/Miss-Fortune-Icon.jpg",
+      "name": "Miss-Fortune-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9f4_08372438",
+      "image": "/user-images/icons/Mordekaiser-Icon.jpg",
+      "name": "Mordekaiser-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9fv_b60ed8e3",
+      "image": "/user-images/icons/Morgana-Icon.jpg",
+      "name": "Morgana-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9gg_130a7cff",
+      "image": "/user-images/icons/Naafiri-Icon.jpg",
+      "name": "Naafiri-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9h7_df1aee08",
+      "image": "/user-images/icons/Nami-Icon.jpg",
+      "name": "Nami-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9hq_82fcac9d",
+      "image": "/user-images/icons/Nasus-Icon.jpg",
+      "name": "Nasus-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9ie_81efb5a6",
+      "image": "/user-images/icons/Nautilus-Icon.jpg",
+      "name": "Nautilus-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9iw_3c46b503",
+      "image": "/user-images/icons/Neeko-Icon.jpg",
+      "name": "Neeko-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9ji_e97c98c4",
+      "image": "/user-images/icons/Nidale-Icon.jpg",
+      "name": "Nidale-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9kc_69dd2c3d",
+      "image": "/user-images/icons/Nilah-Icon.jpg",
+      "name": "Nilah-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9kx_044d7823",
+      "image": "/user-images/icons/Nocturne-Icon.jpg",
+      "name": "Nocturne-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9ll_50847342",
+      "image": "/user-images/icons/Nunu-Willump-Icon.jpg",
+      "name": "Nunu-Willump-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9mb_943c1c4f",
+      "image": "/user-images/icons/Olaf-Icon.jpg",
+      "name": "Olaf-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9n0_d47a3e2b",
+      "image": "/user-images/icons/Orianna-Icon.jpg",
+      "name": "Orianna-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9no_6dbbc8e2",
+      "image": "/user-images/icons/Ornn-Icon.jpg",
+      "name": "Ornn-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9ob_77aa7173",
+      "image": "/user-images/icons/Pantheon-Icon.jpg",
+      "name": "Pantheon-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9p3_57760722",
+      "image": "/user-images/icons/Poppy-Icon.jpg",
+      "name": "Poppy-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9po_61a96c74",
+      "image": "/user-images/icons/Pyke-Icon.jpg",
+      "name": "Pyke-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9qg_6ba8d64b",
+      "image": "/user-images/icons/Qiyana-Icon.jpg",
+      "name": "Qiyana-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9r6_38d7b510",
+      "image": "/user-images/icons/Quinn-Icon.jpg",
+      "name": "Quinn-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9rw_e6c31530",
+      "image": "/user-images/icons/Rakan-Icon.jpg",
+      "name": "Rakan-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9sj_3eb2b63d",
+      "image": "/user-images/icons/Rammus-Icon.jpg",
+      "name": "Rammus-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9t9_0fda841d",
+      "image": "/user-images/icons/RekSai-Icon.jpg",
+      "name": "RekSai-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9ty_d15f5baa",
+      "image": "/user-images/icons/Rell-Icon.jpg",
+      "name": "Rell-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9up_e39ebe7e",
+      "image": "/user-images/icons/Renata-Glasc-Icon.jpg",
+      "name": "Renata-Glasc-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9ve_25f59973",
+      "image": "/user-images/icons/Renekton-Icon.jpg",
+      "name": "Renekton-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9w1_4c510e41",
+      "image": "/user-images/icons/Rengar-Icon.jpg",
+      "name": "Rengar-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9ws_a0c59e23",
+      "image": "/user-images/icons/Riven-Icon.jpg",
+      "name": "Riven-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9xl_be1ede7c",
+      "image": "/user-images/icons/Rumble-Icon.jpg",
+      "name": "Rumble-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9yb_545037f1",
+      "image": "/user-images/icons/Ryze-Icon.jpg",
+      "name": "Ryze-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9z0_731527b5",
+      "image": "/user-images/icons/Samira-Icon.jpg",
+      "name": "Samira-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zq9zp_1f38e4bb",
+      "image": "/user-images/icons/Sejuani-Icon.jpg",
+      "name": "Sejuani-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa0d_19ed1c06",
+      "image": "/user-images/icons/Senna-Icon.jpg",
+      "name": "Senna-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa16_d93a97ac",
+      "image": "/user-images/icons/Seraphine-Icon.jpg",
+      "name": "Seraphine-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa1s_162c9b60",
+      "image": "/user-images/icons/Sett-Icon.jpg",
+      "name": "Sett-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa2j_659c4d4f",
+      "image": "/user-images/icons/Shaco-Icon.jpg",
+      "name": "Shaco-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa39_66713a51",
+      "image": "/user-images/icons/Shen-Icon.jpg",
+      "name": "Shen-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa41_68d677cc",
+      "image": "/user-images/icons/Shyvana-Icon.jpg",
+      "name": "Shyvana-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa4t_cb8042f7",
+      "image": "/user-images/icons/Singed-Icon.jpg",
+      "name": "Singed-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa5i_023c093a",
+      "image": "/user-images/icons/Sion-Icon.jpg",
+      "name": "Sion-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa6d_f3f7438a",
+      "image": "/user-images/icons/Sivir-Icon.jpg",
+      "name": "Sivir-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa75_ccf93604",
+      "image": "/user-images/icons/Skarner-Icon.jpg",
+      "name": "Skarner-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa7v_a56298cd",
+      "image": "/user-images/icons/Sona-Icon.jpg",
+      "name": "Sona-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa8m_689ba118",
+      "image": "/user-images/icons/Soraka-Icon.jpg",
+      "name": "Soraka-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqa9d_eaf56adb",
+      "image": "/user-images/icons/Swain-Icon.jpg",
+      "name": "Swain-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaa0_54ca9db4",
+      "image": "/user-images/icons/Sylas-Icon.jpg",
+      "name": "Sylas-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaas_b9b94cf5",
+      "image": "/user-images/icons/Syndra-Icon.jpg",
+      "name": "Syndra-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqabj_e26c6265",
+      "image": "/user-images/icons/Tahm-Kench-Icon.jpg",
+      "name": "Tahm-Kench-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqac2_46b49e8b",
+      "image": "/user-images/icons/Taliyah-Icon.jpg",
+      "name": "Taliyah-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqacr_4fcd4f3f",
+      "image": "/user-images/icons/Talon-Illustrated-Icon.jpg",
+      "name": "Talon-Illustrated-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqadi_2d97a31a",
+      "image": "/user-images/icons/Taric-Icon.jpg",
+      "name": "Taric-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqae7_0e446359",
+      "image": "/user-images/icons/Teemo-Icon.jpg",
+      "name": "Teemo-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaf0_f71effeb",
+      "image": "/user-images/icons/Thresh-Icon.jpg",
+      "name": "Thresh-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqafp_621f50eb",
+      "image": "/user-images/icons/Tristana-Icon.jpg",
+      "name": "Tristana-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqagf_21b18571",
+      "image": "/user-images/icons/Trundle-Icon.jpg",
+      "name": "Trundle-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqahb_b9692cab",
+      "image": "/user-images/icons/Tryndamere-Icon.jpg",
+      "name": "Tryndamere-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqai1_184d92d1",
+      "image": "/user-images/icons/Twisted-Fate.jpg",
+      "name": "Twisted-Fate",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaj0_5c4ae9a6",
+      "image": "/user-images/icons/Twitch-Icon.jpg",
+      "name": "Twitch-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqajx_7e2ac424",
+      "image": "/user-images/icons/Udyr-Icon.jpg",
+      "name": "Udyr-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqal0_4643557e",
+      "image": "/user-images/icons/Urgot-Icon.jpg",
+      "name": "Urgot-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaln_79092e73",
+      "image": "/user-images/icons/Varus-Icon.jpg",
+      "name": "Varus-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqame_3c986564",
+      "image": "/user-images/icons/Vayne-Icon.jpg",
+      "name": "Vayne-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqan4_39b27276",
+      "image": "/user-images/icons/Veigar-Icon.jpg",
+      "name": "Veigar-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqanv_8475a0f9",
+      "image": "/user-images/icons/VelKoz-Icon.jpg",
+      "name": "VelKoz-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaoi_30ea14e0",
+      "image": "/user-images/icons/Vex-Icon.jpg",
+      "name": "Vex-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqapa_14345516",
+      "image": "/user-images/icons/Vi_Illustration_profileicon.jpg",
+      "name": "Vi_Illustration_profileicon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqapz_bfd51e5d",
+      "image": "/user-images/icons/Viego-Icon.jpg",
+      "name": "Viego-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaqu_49f193fb",
+      "image": "/user-images/icons/Vi-Icon.jpg",
+      "name": "Vi-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqari_514dd669",
+      "image": "/user-images/icons/Viktor-Icon.jpg",
+      "name": "Viktor-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqas9_5e91e51e",
+      "image": "/user-images/icons/Vladimir-Icon.jpg",
+      "name": "Vladimir-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqasz_9c781936",
+      "image": "/user-images/icons/Volibear-Icon.jpg",
+      "name": "Volibear-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqatq_66e47b0e",
+      "image": "/user-images/icons/Warwick-Icon.jpg",
+      "name": "Warwick-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqauo_d2c407be",
+      "image": "/user-images/icons/Wukong-Icon.jpg",
+      "name": "Wukong-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqavg_6e6bcb4e",
+      "image": "/user-images/icons/Xayah-Icon.jpg",
+      "name": "Xayah-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaw4_ee34d7c1",
+      "image": "/user-images/icons/Xerath-Icon.jpg",
+      "name": "Xerath-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaww_b229935f",
+      "image": "/user-images/icons/Xin-Zhao-Icon.jpg",
+      "name": "Xin-Zhao-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaxh_ac9b4906",
+      "image": "/user-images/icons/Yasuo-Icon.jpg",
+      "name": "Yasuo-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqayb_64643b84",
+      "image": "/user-images/icons/Yone-Icon.jpg",
+      "name": "Yone-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqaz2_852602f1",
+      "image": "/user-images/icons/Yorick-Icon.jpg",
+      "name": "Yorick-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqazw_3a3613e6",
+      "image": "/user-images/icons/Yuumi-Icon.jpg",
+      "name": "Yuumi-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqb0s_b69a2cd7",
+      "image": "/user-images/icons/Zac-Icon.jpg",
+      "name": "Zac-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqb1n_6695b537",
+      "image": "/user-images/icons/Zed-Icon.jpg",
+      "name": "Zed-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqb2e_2631414c",
+      "image": "/user-images/icons/Zeri-Icon.jpg",
+      "name": "Zeri-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqb39_2d24edd9",
+      "image": "/user-images/icons/Ziggs-Icon.jpg",
+      "name": "Ziggs-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqb42_517d5b6d",
+      "image": "/user-images/icons/Zilean-Icon.jpg",
+      "name": "Zilean-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqb4x_f4123572",
+      "image": "/user-images/icons/Zoe-Icon.jpg",
+      "name": "Zoe-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mw6zqb5m_d0c0168a",
+      "image": "/user-images/icons/Zyra-Icon.jpg",
+      "name": "Zyra-Icon",
+      "groupId": "igroup_mw6zp8dv_13cb2479"
+    },
+
+    {
+      "id": "icon_mwoybi3e_a001e6ac",
+      "image": "/user-images/icons/Abo 3mmo.jpg",
+      "name": "Abo 3mmo",
+      "groupId": "igroup_mwoyau2i_72259174"
+    },
+
+    {
+      "id": "icon_mwoybi4g_7e7241de",
+      "image": "/user-images/icons/LORE-WHT-NO-BKG.png",
+      "name": "LORE-WHT-NO-BKG",
+      "groupId": "igroup_mwoyau2i_72259174"
+    },
+
+    {
+      "id": "icon_mwoybi6i_7becb3fc",
+      "image": "/user-images/icons/MrZar3a.jpg",
+      "name": "MrZar3a",
+      "groupId": "igroup_mwoyau2i_72259174"
+    },
+
+    {
+      "id": "icon_mwoybi7u_75fd3be1",
+      "image": "/user-images/icons/The-Lorenado.png",
+      "name": "The-Lorenado",
+      "groupId": "igroup_mwoyau2i_72259174"
+    }
+  ]
+}

@@ -9,7 +9,8 @@ import AdminHelperList from "../components/admin/AdminHelperList.jsx";
 import AdminModesPanel from "../components/admin/AdminModesPanel.jsx";
 import AdminPlayerIcons from "../components/admin/AdminPlayerIcons.jsx";
 import ExportToFilesModal from "../components/admin/ExportToFilesModal.jsx";
-import ResetDataModal from "../components/admin/ResetDataModal.jsx";
+import DeleteAllDataModal from "../components/admin/DeleteAllDataModal.jsx";
+import RestoreContentModal from "../components/admin/RestoreContentModal.jsx";
 
 const SCREEN_TITLES = {
   main: "لوحة التحكم",
@@ -25,6 +26,7 @@ export default function AdminScreen({ navigate }) {
   const { state, actions } = useGame();
   const [view, setView] = useState({ screen: "main" });
   const [showReset, setShowReset] = useState(false);
+  const [showRestore, setShowRestore] = useState(false);
   const [showExport, setShowExport] = useState(false);
 
   const go = (screen, extra = {}) => setView({ screen, ...extra });
@@ -124,10 +126,21 @@ export default function AdminScreen({ navigate }) {
                 📁 تصدير إلى ملفات التطبيق
               </button>
               <button
+                className="btn btn-icon-success"
+                onClick={() => setShowRestore(true)}
+                title="استعادة عناصر اللعبة"
+                aria-label="استعادة عناصر اللعبة"
+              >
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M3 12a9 9 0 1 0 3-6.7" />
+                  <path d="M3 4v5h5" />
+                </svg>
+              </button>
+              <button
                 className="btn btn-icon-danger"
                 onClick={() => setShowReset(true)}
-                title="تصفير كل البيانات"
-                aria-label="تصفير كل البيانات"
+                title="حذف كل البيانات"
+                aria-label="حذف كل البيانات"
               >
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M3 6h18" />
@@ -145,11 +158,20 @@ export default function AdminScreen({ navigate }) {
       </div>
 
       {showExport && <ExportToFilesModal onClose={() => setShowExport(false)} />}
+      {showRestore && (
+        <RestoreContentModal
+          onClose={() => setShowRestore(false)}
+          onDone={() => {
+            setShowRestore(false);
+            go("main");
+          }}
+        />
+      )}
       {showReset && (
-        <ResetDataModal
+        <DeleteAllDataModal
           onClose={() => setShowReset(false)}
           onConfirm={() => {
-            actions.resetAllData();
+            actions.deleteAllData();
             setShowReset(false);
             go("main");
           }}

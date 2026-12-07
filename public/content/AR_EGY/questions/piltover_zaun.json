@@ -1,0 +1,685 @@
+[
+  {
+    "id": "q_mry2ciq2_25329fe4",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم الشريكة الموثوقة لـSilco؟",
+    "answerText": "Savika",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "عندها ذراع آلية",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/1.webp#c=0.1194,0,0.7613,1" }
+    ],
+    "bonus": {
+      "questionText": "هي خسرت انهي ذراع بالظبط؟ اليمنى ام اليسرى؟",
+      "answerText": "الذراع اليسرى",
+      "image": null,
+      "points": 2,
+      "imageAfter": "/user-images/questions/2.webp#c=0.1374,0,0.7989,1"
+    },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mry2mzv6_479ef868",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من هو الباحث والعالِم المهووس بإجراء التجارب وتحويل البشر؟",
+    "answerText": "Singed",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "اسمه قريب من الكلمة الانجليزية لـ\"يغني\"",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/4.webp#c=0.1223,0,0.8184,1" }
+    ],
+    "bonus": {
+      "questionText": "ايه هو اسمه الحقيقي؟",
+      "answerText": "Corin Reveck",
+      "image": "/user-images/questions/3.webp#c=0.1084,0,0.7832,1",
+      "points": 2
+    },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_muzzleix_3b4e81e2",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "كم كان عدد اعضاء المجلس قبل هجوم Jinx؟",
+    "answerText": "7 اعضاء",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "رقم فردي يمثل عدد مقاعد الاعضاء الموجودين قبل الكارثة مباشر",
+    "explanation": "هيمردينجر لا يحتسب لأنه اصلا كان ساب المجلس قبلها بعد ما طُرد",
+    "images": [
+      {
+        "before": "/user-images/questions/Council Attack.webp#c=0.2004,0,0.5525,1",
+        "after": "/user-images/questions/Council.webp#c=0.2238,0,0.5525,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_muzztrnz_ae8a6052",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ما اسم شريك Silco الذي حاول خيانته؟",
+    "answerText": "Finn",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "اسمه قصير ويبدأ بحرف F",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Finn.webp#c=0.2025,0,0.5525,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_muzzy3va_c7ec859a",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "اذكر اسم الـChem-Barons الثلاثة الذين سيطروا على ثروة Silco بعد رحيله؟ (كل اسم = 1 نقطة)",
+    "answerText": "Chross, Smech, Margot\n\n",
+    "points": 3,
+    "difficulty": "medium",
+    "hint": "العجوز يبدأ اسمه بـ C، واليوردل يبدأ بـ S، والفتاة تبدأ بـ M",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Chembarons.webp#c=0.2265,0,0.547,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv0005d4_3b479785",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "اذكر اسم الشرطيين الثلاثة الذين انضموا للفرقة الخاصة مع Caitlyn و Vi؟ (كل اسم = 1 نقطة)",
+    "answerText": "Maddie, Loris, Steb",
+    "points": 3,
+    "difficulty": "medium",
+    "hint": "الفتاة اسمها يبدأ بـ M، والرجل الضخم يبدأ بـ L،  والشاب الأخضر يبدأ بـ S",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Vi and Cait Team.webp#c=0.1344,0,0.7312,1",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv001pen_65012083",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "ايه اللقب الي تم منحه لـJayce بعد اختراعه للـHextech؟",
+    "answerText": "",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "لقب يربطه مباشرة بالكلمة الإنجليزية التي تعبر عن التطور ونهضة المدينة التكنولوجية",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Man of Progress / رجل التقدم", "image": null },
+      { "text": "Man of Steel / الرجل الحديدي", "image": null },
+      { "text": "Man of Invention / رجل الاختراعات", "image": null },
+      { "text": "Man of Tomorrow / رجل الغد", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "mcqImage": {
+      "before": "/user-images/questions/Jayce.webp#c=0.245,0,0.5525,1",
+      "afterCorrect": "/user-images/questions/Cup.webp#c=0.1651,0,0.5564,1",
+      "afterWrong": "/user-images/questions/Cup.webp#c=0.1758,0,0.5564,1"
+    }
+  },
+
+  {
+    "id": "q_mv0044ku_cf6f54c8",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم المأمور الي كان شغال عميل مزدوج مع Silco؟",
+    "answerText": "Marcus",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "اسمه يبدأ بـ Ma..",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Marcus.webp#c=0.1344,0,0.7312,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv0kbxut_1800169b",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "كان ايه عنوان الحلقة الاولى من Arcane الموسم الاول؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "كان عنوان لأغنية كانت شغالة برضو في نفس الحلقة دي",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Welcome to the Playground", "image": null },
+      { "text": "Happy Progress Day!", "image": null },
+      { "text": "The Boy Savior", "image": null },
+      { "text": "Oil and Water", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "mcqImage": {
+      "before": "/user-images/questions/Arcane 1.webp#c=0,0,0.8961,1",
+      "afterCorrect": "/user-images/questions/Arcane 1 (2).webp#c=0,0.0113,1,0.9773",
+      "afterWrong": "/user-images/questions/Arcane 1 (2).webp#c=0,0.0113,1,0.9773"
+    }
+  },
+
+  {
+    "id": "q_mv0kejbg_52adf151",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "ايه هو وحوش الـ Jungle الي صورته كانت مرسومة على ظهر الجاكيت بتاع Vi؟",
+    "answerText": "",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "هو عبارة عن اشارة مخفية لأحد الشخصيات الي ظهرت بعدها في المسلسل",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      {
+        "text": "Murk Wolf",
+        "image": "/user-images/questions/Greater_Murk_Wolf_OriginalSkin.webp#c=0.2415,0,0.5625,1"
+      },
+
+      {
+        "text": "Gromp",
+        "image": "/user-images/questions/Gromp_OriginalSkin.webp#c=0.1701,0,0.5625,1"
+      },
+
+      {
+        "text": "Krug",
+        "image": "/user-images/questions/Ancient_Krug_OriginalSkin.webp#c=0.3042,0,0.5625,1"
+      },
+
+      {
+        "text": "Raptors",
+        "image": "/user-images/questions/Crimson_Raptor_OriginalSkin.webp#c=0.3183,0,0.5625,1"
+      }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "mcqImage": {
+      "before": "/user-images/questions/Vi front.webp#c=0,0.0246,1,0.9509",
+      "afterCorrect": "/user-images/questions/Vi back.webp#c=0,0.0999,1,0.9001",
+      "afterWrong": "/user-images/questions/Vi back.webp#c=0,0.0999,1,0.9001"
+    }
+  },
+
+  {
+    "id": "q_mv0kl5kr_0b1fee4a",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "كان ايه اسم لعبة القرد المتفجر الي Powder أطلقته في الموسم الاول؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "hard",
+    "hint": "اسمه قريب لكلمة \"فأر\" بالانجليزي",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Mouser", "image": null },
+      { "text": "Chomper", "image": null },
+      { "text": "Tippers", "image": null },
+      { "text": "Paw-Paw", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "mcqImage": {
+      "before": "/user-images/questions/Monkey Bomb.webp#c=0,0.0123,1,0.9754",
+      "afterCorrect": null,
+      "afterWrong": null
+    }
+  },
+
+  {
+    "id": "q_mv0kprbo_682d1293",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "مين الي قتل الشخصية دي؟",
+    "answerText": "Sevika",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "بقت رفيقة Jinx بعدها",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Smeech.webp#c=0.1273,0,0.7454,1",
+        "after": "/user-images/questions/Smeech killer.webp#c=0.2092,0,0.7201,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv0krmg4_9fc0f2c7",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو أسم المأمورة الي قُتلت على يد أحد اتباع Silco؟",
+    "answerText": "المأمورة Grayson",
+    "points": 3,
+    "difficulty": "medium",
+    "hint": "جزء من اسمها بيحتوى على كلمة \"رمادي\" بالانجليزية",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Grayson.webp#c=0,0.051,1,0.949", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv1n8p3x_68b11669",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هي المنطقة الي Mel Medarda في الاصل منها؟",
+    "answerText": "Noxus",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "من امبراطرية ضخمة معروف انها بتُقدس القوي ومش بترحم الضعيف",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Mel-2.webp#c=0.1189,0,0.7623,1",
+        "after": "/user-images/questions/efflam-mercier-gabriel-yeganyan-noxu-wide-shot.webp#c=0.3172,0,0.4421,1"
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv1ncafw_d9532d5d",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من إلي زود Vi وعصابتها في البداية بالمعلومات الي أدت إلى محاولة السرقة الفاشلة في Piltover؟",
+    "answerText": "Ekko",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "شاب صغير أسمر البشرة بيصلح ساعات",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Vi and the gang.webp#c=0.1227,0,0.6933,1",
+        "after": "/user-images/questions/Little man.webp#c=0,0,0.9804,1"
+      }
+    ],
+    "bonus": {
+      "questionText": "كان ايه اللقب بتاعه وقتها؟",
+      "answerText": "الرجل الصغير / Little Man",
+      "image": null,
+      "imageAfter": null,
+      "points": 1
+    },
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv1nhnbg_a28731a3",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم عائلة Caitlyn؟",
+    "answerText": "Kiramman",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "الاسم اخره كلمة \"man\"",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Caitlyn kid.webp#c=0.0601,0,0.9399,1", "after": null }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv1nqeck_4a1e80ce",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم عضو المجلس دا؟",
+    "answerText": "Salo",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "اسمه من 4 أحرف وبيبدأ بحرف S",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Salo.webp#c=0,0.0052,1,0.9749", "after": null }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv1nsuv7_934c40b6",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من الذي أخترع الـShimmer؟",
+    "answerText": "Singed",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "عالم مجنون ومهووس بعمل التجارب، ومن شخصيات اللعبة",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Arcane-Shimmer.webp#c=0.1477,0,0.7046,1",
+        "after": "/user-images/questions/Shimmer maker.webp#c=0.2705,0,0.5525,1"
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv1nw679_21d46961",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "Benzo و Ekko كانوا فاتحين محل ايه؟",
+    "answerText": "",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "ليه علاقة بالسلع المستعملة و\"القروض\"",
+    "explanation": "محل رهان هو مكان بيدي قروض مقابل رهان أحد الممتلكات، ولو القرض متمش سداده صاحب المحل بيحتفظ بالممتلكات ويبيعها",
+    "images": [],
+    "bonus": null,
+    "mcqImage": {
+      "before": "/user-images/questions/Benzo.webp#c=0.1929,0,0.5525,1",
+      "afterCorrect": null,
+      "afterWrong": null
+    },
+    "choices": [
+      { "text": "محل رهان", "image": null },
+      { "text": "بار", "image": null },
+      { "text": "محل خردة", "image": null },
+      { "text": "محل ملابس", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv1ob3y3_52a763bb",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم الحارس الضخم الخاص بـAmbessa؟",
+    "answerText": "Rictus",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "اسمه على وزن كلمة \"صبار\" بالانجليزية",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Rictus.webp#c=0,0,0.8877,1", "after": null }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv1od61v_da5a0e81",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم عصابة المتمردين الي Ekko بيقودها؟",
+    "answerText": "Firelights",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "بتبدأ بكلمة \"نار\" بالانجليزية",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/Firelight.webp#c=0.1736,0,0.7316,1", "after": null }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv1ofpwr_6d4647ad",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه كان مصير شقيق Mel؟",
+    "answerText": "تم أسره ثم قتله على يد الـBlack Rose",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "ليه علاقة بالـBlack Rose",
+    "explanation": "",
+    "images": [
+      {
+        "before": null,
+        "after": "/user-images/questions/arcane-s2-2-1100x606-d4eed1b1-87de-4f31-ae6d-2fe4516e8882.webp#c=0.1419,0,0.7162,1"
+      }
+    ],
+    "bonus": {
+      "questionText": "شقيق Mel كان اسمه ايه؟",
+      "answerText": "Kino Medarda",
+      "image": null,
+      "imageAfter": null,
+      "points": 2
+    },
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv1okivf_de750257",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "مين هي ابنة Singed؟",
+    "answerText": "Orianna",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "هى من شخصيات اللعبة",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Orianna Portrait.webp#c=0.22,0,0.78,1",
+        "after": "/user-images/questions/Orianna.webp#c=0.4831,0,0.4995,0.683"
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  }
+]

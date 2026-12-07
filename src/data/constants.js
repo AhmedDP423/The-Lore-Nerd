@@ -130,9 +130,6 @@ export function effectiveSettings(session, regionId) {
   });
 }
 
-/** رقم سري فتح "اعدادات الادمن" (يتغيّر من هنا). */
-export const ADMIN_PASSWORD = "123";
-
 export const TIMER_DEFAULT_SECONDS = 30;
 export const TIMER_MIN_SECONDS = 5;
 export const TIMER_MAX_SECONDS = 600;

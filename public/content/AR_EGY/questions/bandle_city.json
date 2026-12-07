@@ -1,0 +1,386 @@
+[
+  {
+    "id": "q_mt18uhdt_1f4cc351",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "كم عدد الشخصيات الـYordle في League of Legends و Wild Rift؟",
+    "answerText": "16 شخصية",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "عددهم يقبل القسمة على اثنين",
+    "explanation": "Amumu – Corki – Fizz – Gnar – Heimerdinger – Kennen – Kled – Lulu – Norra - Poppy – Rumble – Teemo – Tristana – Veigar – Vex – Ziggs\nبينما Kobuko في TFT فقط، علشان كدا لا يحتسب",
+    "images": [
+      {
+        "before": "/user-images/questions/Yordle_Expedition_Promo_01.webp#c=0.0533,0,0.7902,1",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt194h28_e3af8828",
+    "type": "mcq",
+    "header": "اختر الإجابة الخاطئة:",
+    "questionText": "مين من الشخصيات دول مش من الـ Yordles؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "عيد السؤال تاني",
+    "explanation": "رأس السؤال بيقول: اختر الإجابة \"الخاطئة\" مش الصحيحة",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Teemo", "image": "/user-images/questions/Teemo.webp#c=0.2761,0,0.5625,1" },
+
+      { "text": "Annie", "image": "/user-images/questions/Annie.webp#c=0.4375,0,0.5625,1" },
+
+      {
+        "text": "Nunu",
+        "image": "/user-images/helpers/Nunu & Willump.webp#c=0.4524,0.3728,0.3528,0.6272"
+      },
+
+      { "text": "Yuumi", "image": "/user-images/questions/Yuumi.webp#c=0.1766,0,0.5625,1" }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt19fvow_89b7690f",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "مين الـ Yordle الي الموت كان هيبقى ارحم ليه من الي حصله؟",
+    "answerText": "Veigar",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بيكره النكت الي عن الناس القصيرين",
+    "explanation": "بسبب Mordekaiser الي حبسه لسنين لحد ما خلاه يفقد بريق الـ Yordles وبراءتهم، وخلاه يفتكر انه شرير بسبب التعذيب الي كان بيحصله",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Veigar.webp#c=0.185,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt19n0bq_410aa186",
+    "type": "text",
+    "header": "بم تفسر:",
+    "questionText": "ليه Gnar مختلف عن باقي الـ Yordles الي في اللعبة؟",
+    "answerText": "لأنه يوردل \"من عصور ما قبل التاريخ\"",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "اظن المفروض الاجابة واضحة من منظره وطريقة كلامه",
+    "explanation": "عاش واتحبس في الـ True Ice لمئات القرون قبل باقي الـ Yordles الحاليين وقبل حتى وجود باندل سيتي بشكلها الحالي",
+    "images": [
+      { "before": "/user-images/questions/Gnar lvl (1).webp#c=0.35,0,0.65,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt19trgm_8fab3101",
+    "type": "text",
+    "header": "أجب ما يلي و ركز كويس قبل ما تجاوب:",
+    "questionText": "اكثر Yordle كئيب؟",
+    "answerText": "Vex ",
+    "points": 3,
+    "difficulty": "easy",
+    "hint": "مفيش غيرها اصلا",
+    "explanation": "حاسك مش مطمن لسبب ما",
+    "images": [
+      {
+        "before": null,
+        "after": "/user-images/questions/Vex lvl (1).webp#c=0.3702,0.0167,0.5372,0.8264"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt19wiz2_2aef7598",
+    "type": "ordering",
+    "header": "رتب ما يلي:",
+    "questionText": "رتب قوانين الـ Bandle Scouts بالترتيب الصحيح",
+    "answerText": "",
+    "points": 3,
+    "difficulty": "easy",
+    "hint": "انت بجد محتاج تلميحة بعد دا كله؟",
+    "explanation": "انا معرفش بجد مين الي ممكن يحتاج يستعمل تلميحة للسؤال دا",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "القاعدة رقم 13: تعامل مع كل يوم وكأنه مغامرة", "image": null },
+      { "text": "القاعدة رقم 42: لا تدعهم يحاصرونك أبداً!", "image": null },
+      { "text": "القاعدة رقم 92: لا يمكنك مساعدة الآخرين إذا لم تساعد نفسك أولاً", "image": null },
+      { "text": "القاعدة رقم 154: لا تخف من المجهول أبداً!", "image": null },
+      { "text": "القاعدة رقم 417: تأكد من أنك خارج منطقة الانفجار!", "image": null },
+      { "text": "القاعدة رقم 419: اعتني بمعداتك، وسوف تعتني بك", "image": null }
+    ],
+    "orderingImage": { "before": "/user-images/questions/Teemo lvl (1).webp#c=0.2625,0,0.65,1", "after": null }
+  },
+
+  {
+    "id": "q_mt1qk4mh_e32bc687",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "واحد من الشخصيات دول مختلف عن الباقي، مين هو؟",
+    "answerText": "",
+    "points": 3,
+    "difficulty": "medium",
+    "hint": "واحد منهم بيحب وطنه الأم اكثر ولسا عايش فيها",
+    "explanation": "Kennen عايش في آيونيا وعضو في الكينكو، Fizz عايش تحت مياه بيلجواتر، Poppy عايشة في ديماسيا. بينما تيمو لسا من كشافة باندل سيتي الأساسيين",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Teemo", "image": "/user-images/questions/Teemo.webp#c=0.2977,0,0.5625,1" },
+      { "text": "Kennen", "image": "/user-images/helpers/Kennen.webp#c=0.4243,0,0.5625,1" },
+      { "text": "Fizz", "image": "/user-images/helpers/Fizz.webp#c=0.4375,0,0.5625,1" },
+      { "text": "Poppy", "image": "/user-images/questions/Poppy.webp#c=0.4048,0,0.5625,1" }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt1qvppr_8b5cf9fb",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "مين الوحيد الي Poppy مستحيل تصدق انه هو البطل الحقيقي صاحب مطرقة Orlon؟",
+    "answerText": "Poppy نفسها",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "كلنا شايفين الحقيقة الا هي",
+    "explanation": "Poppy متواضعة جدًا لدرجة إنها ماصدقتش إنها هي بطلة النبوءة اللي بتدور عليها",
+    "images": [
+      {
+        "before": "/user-images/questions/Poppy lvl 1.webp#c=0.2,0,0.65,1",
+        "after": "/user-images/questions/Poppy lvl 2.webp#c=0.0075,0,0.65,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt1r2ka8_b3e4217f",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم زميل Kled ورفيقه الوحيد؟",
+    "answerText": "Skaarl",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "اسمه بيبدأ بحرف \"S\"",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/helpers/Kled.webp#c=0.1625,0,0.7312,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mt1r4ue7_b7476531",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم المخلوق الصغير الي بيرافق Lulu في كل حتا؟",
+    "answerText": "Pix",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "بتقول اسمه كتير في اللعبة، وبيبدأ بحرف \"P\"",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Lulu lvl 1.webp#c=0.3978,0.0686,0.4995,0.683",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv712zle_0c3faf0e",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"You'll see more with your eyes closed.\"\n\"سترى المزيد وعيناك مغمضتان.\"",
+    "answerText": "Lulu",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "شخصية مجنونة ودايما بتتصرف بطفولية",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Lulu.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv715j3d_12dcbf9c",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"If there's trouble, I'm there!\"\n\"إذا كانت هناك مشكلة، فأنا موجود!\"",
+    "answerText": "Teemo",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "من الكشافة في باندل سيتي",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Teemo.webp#c=0.1948,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv719fih_55aa9f4a",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "\"The bigger they are, the harder I hit 'em.\"\n\"كلما كبر حجمهم، زادت قوة ضربتي لهم.\"",
+    "answerText": "Rumble",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "راكب آلة",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Rumble.webp#c=0.2609,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv71ds4p_72e50f82",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو المكان الي رفيق Lulu جيه منه؟",
+    "answerText": "عالم الغليد / The Glade",
+    "points": 2,
+    "difficulty": "hard",
+    "hint": "معناه بالعربية \"فسحة / فرجة في الغابة\"",
+    "explanation": "عالم منفصل داخل عالم الارواح، مفيش غير Lulu الي دخلته",
+    "images": [
+      { "before": "/user-images/helpers/Lulu.webp#c=0.3274,0.0904,0.5494,0.7513", "after": null }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  }
+]

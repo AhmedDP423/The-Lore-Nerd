@@ -1,0 +1,333 @@
+[
+  {
+    "id": "q_mryrdv9x_7af6a3fe",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من هي الشخصية التي حصلت على قوتها من المخلوق الذي يدعى بـ Vilemaw؟",
+    "answerText": "Elise",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "Vilemaw هو عنكبوت ضخم موجود في الشادو آيلز",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Elise lvl 1 cen.webp#c=0.1013,0,0.65,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryrkzpw_2186f03d",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "أكثر شخص كان هو المسؤول عن تحويل الشادو آيلز لما هي عليه؟",
+    "answerText": "Thresh",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "كان هو الي رحب بالغرباء وقام بإرشادهم للمياه السحرية بتاعتهم",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Shadow_Isles_Ruins.webp#c=0.2012,0,0.5609,1",
+        "after": "/user-images/questions/THRESH-L02.webp#c=0.3025,0,0.65,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryrnang_7472da3f",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "حبيبها اتقتل قدام عينيها فقررت الانتقام؟",
+    "answerText": "Kalista",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بعد ما ماتت هي كمان قررت تنتقم من اي خائن",
+    "explanation": "Kalista كانت بتحب احد الحراس ولكن Hecarim قام بقتله قدام عينيها عبر طعنه في ظهره ثم خانها وقتلها هي كمان",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Kalista.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": {
+      "questionText": "كان ايه هو اسم الحارس الي هي كانت بتحبه؟",
+      "answerText": "Ledros",
+      "image": null,
+      "imageAfter": null,
+      "points": 1
+    },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msy88rmu_88241ab0",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم الحضارة الراقية الي كانت موجودة قبل ما تتحول للشادو آيلز؟",
+    "answerText": "الجزر المباركة / The Blessed Isles",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "الاسم فيه كلمة معناها \"مقدسة / مباركة\"",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Shadow_Isles_Flooded_Cities.webp#c=0.2559,0,0.4882,1",
+        "after": "/user-images/questions/The Blessed Isles.webp#c=0.1653,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msy8jvfy_e3f02a5e",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "مين اليوردل إلي ساعد Viego ينشر الخراب بتاعه في كل رونتيرا؟",
+    "answerText": "Vex",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "يوردل حزينة بتحب تعيش في كئابة",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Viego_She.webp#c=0.2046,0,0.7314,1",
+        "after": "/user-images/helpers/Vex.webp#c=0.1934,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msy8n0lq_bae0b1de",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم المخلوق الغامض الي دايماَ ماشي ورا Yorick؟",
+    "answerText": "Maiden of the Mist",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "اسمها اخره كلمة معناها بالانجليزية \"الضباب\"",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/helpers/Yorick.webp#c=0.2687,0,0.7312,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msy8slmt_7b3576cf",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "مين من شخصيات اللعبة كان معاه جزء من روح Isolde زوجة Viego؟ (3 شخصيات)",
+    "answerText": "Senna, Gwen, Yorick (Maiden of the Mist)",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "هما عبارة عن نصف ميت ، دمية حية، شبح حي",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Senna.webp#c=0.1611,0,0.7312,1" },
+      { "before": null, "after": "/user-images/helpers/Gwen.webp#c=0.1344,0,0.7312,1" },
+      { "before": null, "after": "/user-images/helpers/Yorick.webp#c=0.2687,0,0.7312,0.9999" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msy9034d_3c5a032d",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "شخصية معروف انها روح الانتقام؟",
+    "answerText": "Kalista",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "في رماح مغروسة في ظهرها",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/KALISTA-L02.webp#c=0.175,0,0.65,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msy93m8d_510f3f88",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "كان عايش في Noxus، ولكنه قرر يروح بنفسه للشادو آيلز ويبقى شبح ملعون؟",
+    "answerText": "Karthus",
+    "points": 2,
+    "difficulty": "hard",
+    "hint": "معروف انك حتى لو قتلته في اللعبة بيقدر يأذيك لسا",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Karthus.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv70t9mk_c58dcc7c",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Your life is a burden. I bring you freedom!\"\n\"إن حياتك عبء. وأنا سأمنحك الحرية!\"",
+    "answerText": "Hecarim",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "نصفه السفلي يخص حصان",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Hecarim.webp#c=0.1737,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv70vrqb_72ee363c",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Ever seen your soul? Would you like to?\"\n\"هل رأيت روحك من قبل؟ هل ترغب في ذلك؟\"",
+    "answerText": "Thresh",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بيستمتع بتعذيب الارواح وحبسها",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Thresh.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv70xks2_980e8e87",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "\"You all die, why not choose how?\"\n\"جميعكم ستموتون، فلماذا لا تختارون كيف؟\"",
+    "answerText": "Karthus",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بيحمل معاه دايماَ كتاب ",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Karthus.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  }
+]

@@ -400,6 +400,18 @@ export async function clearAllImages() {
   }
 }
 
+/**
+ * بتمسح من المتصفح كل الصور المخزّنة اللي مفيش أي حاجة في الحالة دي بتستخدمها
+ * (بتتنادى بعد «حذف كل البيانات»: صور الأسئلة والمساعدين بتتمسح، وصور الأيقونات والخلفيات بتفضل).
+ */
+export async function pruneStoredImages(keepState) {
+  const keep = new Set(
+    (JSON.stringify(keepState).match(/idb:\/\/[^"\\#]+/g) || []).map((r) => r.slice(REF_PREFIX.length))
+  );
+  const ids = [...cache.keys()].filter((k) => !k.endsWith(ORIG_SUFFIX) && !keep.has(k));
+  for (const id of ids) await deleteStoredImage(`${REF_PREFIX}${id}`);
+}
+
 /** بترجع كل الصور المخزّنة كـ object عادي (مش Map) عشان تتحط جوه ملف
  * النسخة الاحتياطية JSON مباشرة وقت التصدير. */
 export async function getAllImagesForExport() {

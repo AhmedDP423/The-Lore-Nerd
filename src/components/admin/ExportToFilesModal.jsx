@@ -7,7 +7,7 @@ import { replaceCropRects, deleteStoredImage, prepareCrops } from "../../storage
 /**
  * تصدير كل حاجة لملفات التطبيق: كل الصور (أسئلة، مساعدين، أيقونات اللاعبين، الخرائط...)
  * بتتكتب في public/user-images بأسماء مبنية على محتواها (يعني مفيش تكرار)، والبيانات في
- * public/seed-data.json، وأي صور مش مستخدمة بتتمسح.
+ * public/content (ملفات مقسّمة)، وأي صور مش مستخدمة بتتمسح.
  */
 export default function ExportToFilesModal({ onClose }) {
   const { state, actions } = useGame();
@@ -52,7 +52,7 @@ export default function ExportToFilesModal({ onClose }) {
           <p className="subtitle">
             هيجمع كل الصور المحفوظة عندك (صور الأسئلة والمساعدين وأيقونات اللاعبين والخرائط…) سواء
             في المتصفح أو في الملفات، ويكتبها في <b>public/user-images</b>، ويكتب كل البيانات في{" "}
-            <b>public/seed-data.json</b>.
+            <b>public/content</b> (ملفات مقسّمة: أسئلة كل منطقة، مساعدين، إعدادات، أيقونات...).
           </p>
           <ul className="field-hint" style={{ margin: 0, paddingInlineStart: 18 }}>
             <li>الصور المتطابقة بتتحفظ مرة واحدة بس (مفيش تكرار)، وإعادة التصدير آمنة.</li>

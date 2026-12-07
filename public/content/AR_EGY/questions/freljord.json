@@ -1,0 +1,380 @@
+[
+  {
+    "id": "q_mryy70ll_d179dade",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "حلم حياته انه يموت في معركة، ولكنه مهما حاول دايماً بيطلع عايش؟",
+    "answerText": "Olaf",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "اكتر شخصية \"بربرية\" فيهم",
+    "explanation": "Olaf شاف نبوءة بتقول انه هيموت موتة هانئة وهو عالسرير، ولكنه عايز يموت موتة محاربين، ولكن كل ما بيجي يدخل معركة بيطلع عايش منها",
+    "images": [
+      { "before": null, "after": "idb://questions/mryy8w4a4a8zfo" }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "Olaf", "image": "/user-images/questions/Olaf.webp#c=0.3486,0,0.5625,1" },
+
+      {
+        "text": "Tryndamere",
+        "image": "/user-images/questions/Tryndamere.webp#c=0.4243,0,0.5625,1"
+      },
+
+      { "text": "Braum", "image": "/user-images/questions/Braum.webp#c=0.4375,0,0.5625,1" },
+
+      { "text": "Trundle", "image": "/user-images/questions/Trundle-2.webp#c=0.4135,0,0.5625,1" }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryy8ywy_74417791",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "من الذي صنع الجليد الذي لا يذوب المعروف بالـ True Ice؟",
+    "answerText": "",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "شخصية عايشة من قبل وجود البشر",
+    "explanation": "Anivia هي من صنعت الجليد الذي لا يذوب، بينما Lissandra هي من قامت بالتلاعب به بسحر الـ Watchers وحولته للـ Dark Ice",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Anivia", "image": "/user-images/helpers/Anivia.webp#c=0.2415,0,0.5625,1" },
+      { "text": "Lissandra", "image": "/user-images/helpers/Lissandra.webp#c=0.4167,0,0.5625,1" },
+      { "text": "Ashe", "image": "/user-images/helpers/Ashe.webp#c=0.3691,0,0.5625,1" },
+      { "text": "Sejuani", "image": "/user-images/helpers/Sejuani.webp#c=0.2663,0,0.5625,1" }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryyhhc2_daaa6b70",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "ما هو مشروب Braum المفضل؟",
+    "answerText": "",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "مشروب طبيعي وكامل الدسم",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "حليب الماعز", "image": null },
+      { "text": "عصير القصب", "image": null },
+      { "text": "شاي بلبن", "image": null },
+      { "text": "قهوة إسبريسو", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "mcqImage": {
+      "before": "/user-images/helpers/Braum.webp#c=0.2687,0,0.7312,1",
+      "afterCorrect": null,
+      "afterWrong": null
+    }
+  },
+
+  {
+    "id": "q_mryym3je_8c6447f2",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "من هي الشخصية التي لديها القدرة على قراءة أحلام الـ Iceborn؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "شخصية عايشة من الآف السنين",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "choices": [
+      { "text": "Lissandra", "image": "/user-images/helpers/Lissandra.webp#c=0.4375,0,0.5625,1" },
+      { "text": "Ashe", "image": "/user-images/helpers/Ashe.webp#c=0.3921,0,0.5625,1" },
+      { "text": "Aurora", "image": "/user-images/questions/Aurora.webp#c=0.2187,0,0.5625,1" },
+      { "text": "Gragas", "image": "/user-images/questions/Gragas.webp#c=0.3464,0,0.5625,1" }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "mcqImage": {
+      "before": "/user-images/questions/Vaults of the Iceborn Beneath FrostHorn Peak.webp#c=0.2117,0,0.6547,1",
+      "afterCorrect": null,
+      "afterWrong": null
+    }
+  },
+
+  {
+    "id": "q_mryypbq2_22a4a242",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من الشخص الذي سافر لايونيا وشارك في حربهم ضد نوكسوس ثم عاد مجدداً للفريلورد؟",
+    "answerText": "Udyr",
+    "points": 3,
+    "difficulty": "medium",
+    "hint": "معروف انه من مستحضري الارواح",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/04IO006-full.webp#c=0.325,0,0.65,1",
+        "after": "/user-images/questions/Udyr.webp#c=0.1344,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mryyuak2_a684b603",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ما هو اسم الخنزير الضخم الخاص بـ Sejuani؟",
+    "answerText": "Bristle ",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "اسمه بيبدأ بـ Br...",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Sejuani lvl 1.webp#c=0.244,0.0632,0.5372,0.8264",
+        "after": "/user-images/questions/Sejuani lvl 2.webp#c=0.2362,0,0.65,1"
+      }
+    ],
+    "bonus": {
+      "questionText": "نوعه/فصيلته اسمها ايه؟",
+      "answerText": "دروفاسك / Drüvask",
+      "image": null,
+      "imageAfter": null,
+      "points": 2
+    },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqsjixk_62013263",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "اذكر اسم قائدة كل قبيلة من القبائل الثلاثة (الافاروسنز, الفروست جارد, الوينترز كلاو)؟",
+    "answerText": "قائدة الافاروسنز هي Ashe\nقائدة الفروست جارد هي Lissandra\nقائدة الوينترز كلاو هي Sejuani",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "واحدة منهم معاها قوس، والاخرى عمياء، والاخرى تمتطي مخلوقاً برياً",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/ASHE-L02.webp#c=0.2525,0,0.65,1" },
+
+      {
+        "before": null,
+        "after": "/user-images/questions/Lissandra Level (2).webp#c=0.3359,0.0963,0.5372,0.8264"
+      },
+
+      {
+        "before": null,
+        "after": "/user-images/questions/Sejuani lvl 1.webp#c=0.3087,0.0781,0.453,0.6969"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqsnkmf_467892df",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "قول اسماء الأخوات الثلاثة الي قدروا يحبسوا الـWatchers؟",
+    "answerText": "أفاروسا، ليساندرا ,سيريلدا",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "اسم الاولى بيبدأ بـ \"A\"، والثانية بـ \"L\"، والثالثة بـ \"S\"",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/Freljord_The_Eye_In_The_Abyss.webp#c=0.1091,0,0.7312,1",
+        "after": "/user-images/questions/The_Three_Sisters_SoN_Notebook.webp#c=0,0.1154,1,0.7692"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqsqqkf_2282a47a",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اللقب الي بيطلق على زعيمة القبيلة الي من الـ Iceborn؟",
+    "answerText": "الـ Warmother",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "اسم فيه بيجمع بين الحنان والقسوة في نفس الوقت",
+    "explanation": "",
+    "images": [
+      { "before": "/user-images/questions/ASHE-L02.webp#c=0.2413,0,0.65,1", "after": null }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_msqsw3rz_b8da60a8",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم والدة Ashe والزعيمة السابقة للافاروسانز ؟",
+    "answerText": "Grena",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "اسمها يشبه ماضي الكلمة \"نجري\" (نركض) ولكن بالعامية المصرية",
+    "explanation": "",
+    "images": [
+      {
+        "before": null,
+        "after": "/user-images/questions/Ashe_Warmother_1_pr02-2.webp#c=0.0734,0,0.9266,1"
+      }
+    ],
+    "bonus": null,
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv70jsm3_98de9085",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"How can anyone be afraid of ghosts? They're adorable!\"\n\"كيف يمكن لأي شخص أن يخاف من الأشباح؟ إنها ظريفة!\"",
+    "answerText": "Aurora",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "من مخلوقات الفاستايا",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Aurora.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv70lzdv_afdc0593",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Close your eyes and let the cold take you.\"\n\"أغمض عينيك ودع البرد يأخذك.\"",
+    "answerText": "Lissandra",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "بتدعى بـ\"ساحرة الجليد\"",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/helpers/Lissandra.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mv70ofnv_7868fca5",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Animals act on instinct, not choice.\"\n\"الحيوانات تتصرف وفقًا للغريزة، وليس وفقًا للاختيار.\"",
+    "answerText": "Udyr",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "مُسخّر ارواح قوي جداً",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Udyr.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  }
+]
