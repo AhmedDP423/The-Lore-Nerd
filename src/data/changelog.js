@@ -9,7 +9,7 @@
 export const APP_VERSION = "1.0";
 
 /** تاريخ آخر تحديث، بيظهر أعلى نافذة ملاحظات التحديث (غيّره مع كل تحديث). */
-export const APP_VERSION_DATE = "1 Dec 2026";
+export const APP_VERSION_DATE = "7 Dec 2026";
 
 export const PATCH_NOTES = {
   version: APP_VERSION,

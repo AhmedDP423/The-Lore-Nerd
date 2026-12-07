@@ -1,9 +1,9 @@
 {
-  "name": "loleque-dahih-alolly",
+  "name": "the-lore-nerd",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "مسابقة دحيح اللولي - أداة Game Master لمسابقة League of Legends Lore",
+  "description": "The Lore Nerd (مسابقة دحيح اللور) - أداة Game Master لمسابقة League of Legends Lore",
   "scripts": {
     "dev": "vite",
     "start": "vite --open",

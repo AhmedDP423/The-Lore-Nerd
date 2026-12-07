@@ -42,7 +42,7 @@ export default function StartScreen({ navigate }) {
           <h1 className="title-xl">
             مرحباً بكم في
             <br />
-            مسابقة دحيح اللولي
+            مسابقة دحيح اللور
           </h1>
           <p className="subtitle">إعداد: Lore of Legends</p>
         </div>

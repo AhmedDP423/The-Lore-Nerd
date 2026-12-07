@@ -1,5 +1,5 @@
 @echo off
-title Dahih Alolly Quiz
+title The Lore Nerd
 
 cd /d "%~dp0"
 

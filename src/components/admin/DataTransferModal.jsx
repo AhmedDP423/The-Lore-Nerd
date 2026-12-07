@@ -9,12 +9,12 @@ const KINDS = {
   questions: {
     title: "استيراد/تصدير أسئلة",
     noun: "الأسئلة",
-    file: "dahih-alolly-questions",
+    file: "the-lore-nerd-questions",
   },
   helpers: {
     title: "استيراد/تصدير مساعدين",
     noun: "المساعدين",
-    file: "dahih-alolly-helpers",
+    file: "the-lore-nerd-helpers",
   },
 };
 
@@ -79,7 +79,7 @@ export default function DataTransferModal({ kind, onClose }) {
             : "الملف ده ملف أسئلة، استخدم «استيراد/تصدير أسئلة»."
         );
       } else if (res) setSummary(res);
-      else setMessage("الملف ده مش ملف صالح لمسابقة دحيح اللولي.");
+      else setMessage("الملف ده مش ملف صالح لمسابقة دحيح اللور.");
     };
     reader.onerror = () => {
       setBusy(false);
