@@ -139,6 +139,7 @@ public/
   assets/       صور اللعبة الأساسية (الخريطة، الشعارات، الخلفيات)
   content/      بيانات اللعبة (انظر فوق)
   user-images/  الصور اللي بترفعها
+  favicon.ico, favicon.png, apple-touch-icon.png   أيقونة الموقع اللي بتظهر في التبويب
 ```
 
 ---
