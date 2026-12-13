@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { useGame, selectMapTurnParticipant } from "../context/GameContext.jsx";
 import { getMarkerPosition } from "../data/mapLayout.js";
 import {
@@ -25,6 +25,15 @@ export default function MapScreen({ navigate, params = {} }) {
   const [showAram, setShowAram] = useState(Boolean(params.showAram));
   const [markedRevealed, setMarkedRevealed] = useState(false);
   const [markersRevealed, setMarkersRevealed] = useState(false);
+  const canvasRef = useRef(null);
+  const [panHint, setPanHint] = useState(true); // تلميح «اسحب الخريطة» (موبايل طولي بس) بيختفي بعد أول سحب
+
+  // على الموبايل الطولي الخريطة أعرض من الشاشة وبتتحرك بالإصبع (انظر mobile.css)،
+  // فبنبدأ بيها متمركزة في النص (على الكمبيوتر مفيش سكرول فمفيش تأثير).
+  useEffect(() => {
+    const el = canvasRef.current;
+    if (el && el.scrollWidth > el.clientWidth) el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+  }, [Boolean(session)]);
 
   useEffect(() => {
     setMarkedRevealed(false);
@@ -71,7 +80,7 @@ export default function MapScreen({ navigate, params = {} }) {
   const unmarkedUrl = getDefaultRuneterraMapUnmarkedImage();
 
   return (
-    <div className="map-canvas">
+    <div className="map-canvas" ref={canvasRef} onScroll={() => setPanHint(false)}>
       <div className="map-bg-layer" style={{ backgroundImage: `url(${unmarkedUrl})` }} />
       <div
         className={`map-bg-layer map-bg-marked ${markedRevealed ? "revealed" : ""}`}
@@ -106,6 +115,8 @@ export default function MapScreen({ navigate, params = {} }) {
           دور <span dir="auto">{currentParticipant.name}</span> لأختيار المنطقة التالية
         </div>
       )}
+
+      {panHint && markersRevealed && <div className="map-pan-hint">↔ اسحب الخريطة يمين وشمال</div>}
 
       <div className={`map-markers-layer ${markersRevealed ? "revealed" : ""}`}>
         {Object.values(regionsData).map((region) => {

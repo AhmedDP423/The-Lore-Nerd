@@ -1,0 +1,824 @@
+/* ==========================================================================
+   تنسيقات الموبايل (بتتحمّل بعد global.css وبتتغلّب عليه)
+
+   على الكمبيوتر مفيش أي تغيير. وضعين للموبايل:
+   - طولي  (max-width: 640px), (max-width: 900px) and (orientation: portrait)                       الشريط العلوي فوق، المحتوى في النص، والأزرار
+                                                    ولوحة النقاط تحت من غير ما يتداخلوا.
+   - عرضي  (max-height: 520px + landscape)          نفس شكل الكمبيوتر مصغّر: لوحة النقاط شمال تحت
+                                                    والزر في المساحة اللي جنبها.
+
+   لوحة النقاط (Scoreboard.jsx) بتحسب حجمها وبتعلن المساحة اللي بتاخدها في المتغيرات
+   --sb-w و--sb-h، فباقي الشاشات تسيب لها مكان بدل ما تتداخل معاها.
+
+   ملحوظة: كل selector هنا ورا كلمة "html" عشان أولويته أعلى من global.css بغض النظر عن
+   ترتيب تحميل الملفين.
+   ========================================================================== */
+
+/* ارتفاع الشاشة الفعلي على الموبايل (شريط المتصفح بيظهر ويختفي) */
+@supports (height: 100dvh) {
+  html body,
+html #root {
+    height: 100dvh;
+  }
+  html #root {
+    width: 100%;
+  }
+}
+
+/* ===== اللمس ===== */
+@media (pointer: coarse) {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  html button,
+html .btn {
+    touch-action: manipulation;
+  }
+}
+
+/* زر «انتهيت من الترتيب» اللي في التذييل: مخفي على الكمبيوتر، وبيظهر على الموبايل بدل اللي جوه المحتوى */
+html .ordering-done-footer {
+  display: none;
+}
+
+/* تلميح سحب الخريطة: مخفي إلا على الموبايل الطولي */
+html .map-pan-hint {
+  display: none;
+}
+
+/* أزرار تحريك عناصر الترتيب (بتظهر على اللمس بس، انظر OrderingBoard.jsx) */
+html .ordering-move {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  margin-inline-start: auto;
+  flex-shrink: 0;
+}
+html .ordering-move button {
+  width: 40px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--border-soft);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+html .ordering-move button:disabled {
+  opacity: 0.3;
+}
+
+/* ==========================================================================
+   موبايل طولي
+   ========================================================================== */
+@media (max-width: 640px), (max-width: 900px) and (orientation: portrait) {
+  /* ---------- شاشة السؤال ---------- */
+  /* منطقة الرأس: صف (المنطقة + الرجوع) ثم لوحة المساعدات ثم صف (النقاط + المؤقت) */
+  html .question-header-zone {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px 10px;
+    padding: 8px 10px 6px;
+    order: 0;
+  }
+  html .question-top-bar {
+    position: static;
+    flex: 1 1 100%;
+    align-items: center;
+    gap: 8px;
+    pointer-events: auto;
+  }
+  html .region-chip {
+    gap: 6px;
+    padding: 5px 12px 5px 8px;
+    min-width: 0;
+  }
+  html .region-chip img {
+    width: 22px;
+    height: 22px;
+  }
+  html .region-chip span {
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+  html .region-chip .question-ordinal-tag {
+    font-size: 0.68rem;
+  }
+  html .question-top-bar > .btn {
+    padding: 7px 12px !important;
+    font-size: 0.82rem;
+    flex-shrink: 0;
+  }
+
+  /* لوحة المساعدات: ثلاث أزرار بنفس العرض، الأيقونة فوق والاسم تحتها */
+  html .assist-bar-dock,
+html .assist-bar-inner {
+    display: contents;
+  }
+  html .assist-bar {
+    flex: 1 1 100%;
+    flex-wrap: nowrap;
+    gap: 6px;
+    padding: 6px;
+    border-radius: 20px;
+  }
+  html .assist-btn {
+    flex: 1 1 0;
+    min-width: 0;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1px;
+    padding: 5px 4px;
+    border-radius: 14px;
+    font-size: 0.74rem;
+    line-height: 1.2;
+    text-align: center;
+  }
+  html .assist-icon {
+    font-size: 1.1rem;
+  }
+
+  /* النقاط والمؤقت جنب بعض تحت لوحة المساعدات */
+  html .points-badge-side {
+    position: static;
+    transform: none;
+    margin: 0;
+  }
+  html .points-badge {
+    flex-direction: row;
+    gap: 6px;
+    min-width: 0;
+    padding: 4px 10px;
+    font-size: 1.15rem;
+  }
+  html .points-badge .label {
+    margin: 0;
+    font-size: 0.7rem;
+  }
+  html .question-timer {
+    position: static;
+    width: auto;
+    flex-direction: row;
+    gap: 10px;
+    padding: 4px 12px 4px 10px;
+    border-width: 1.5px;
+  }
+  html .timer-number {
+    font-size: 1.7rem;
+  }
+  html .timer-corner {
+    display: none;
+  }
+  html .timer-btn {
+    width: 40px;
+    height: 34px;
+    font-size: 0.85rem;
+  }
+  html .status-icons-dock {
+    flex: 1 1 100%;
+  }
+
+  /* المحتوى */
+  html .question-content-zone,
+html .question-content-zone.v-center,
+html .question-content-zone.v-center.has-image {
+    padding: 6px 14px;
+    order: 2;
+  }
+  html .question-panel,
+html .question-content-zone.has-image .question-panel {
+    width: 100%;
+    gap: 14px;
+  }
+  html .question-text {
+    font-size: clamp(1.3rem, 5.6vw, 1.7rem);
+  }
+  html .question-header-text {
+    font-size: 1.05rem;
+  }
+  html .question-text-block {
+    width: 100%;
+  }
+  html .answer-block.explanation-limited {
+    width: 100%;
+  }
+
+  /* صور السؤال: في التدفق العادي تحت الرأس بدل الإطار الثابت على الشمال */
+  html .question-canvas > .question-images {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: calc(100% - 20px);
+    height: 23dvh;
+    margin: 4px 10px 0;
+    flex-shrink: 0;
+    order: 1;
+  }
+
+  /* الاختيارات: 2 × 2 */
+  html .mcq-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    max-width: 560px;
+    gap: 8px;
+  }
+  html .mcq-option {
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    padding: 12px 8px;
+    font-size: 1rem;
+    min-height: 64px;
+    justify-content: center;
+    text-align: center;
+  }
+
+
+  /* الترتيب: عناصر أقل ارتفاعًا (وزر «انتهيت» بقى في التذييل زي باقي الأزرار) */
+  html .ordering-board {
+    gap: 8px;
+  }
+  html .ordering-item {
+    padding: 8px 12px;
+    gap: 10px;
+    font-size: 1rem;
+  }
+  html .ordering-done-inline {
+    display: none;
+  }
+  html .ordering-done-footer {
+    display: inline-flex;
+  }
+
+  /* الأزرار تحت، وفوق لوحة النقاط مباشرة (التذييل بارتفاع ثابت عشان المحتوى ما يتحركش لما الأزرار تظهر وتختفي) */
+  html .question-footer-zone {
+    min-height: calc(var(--sb-h, 0px) + 68px);
+    padding: 8px 12px calc(var(--sb-h, 0px) + 8px);
+    order: 3;
+  }
+  html .question-actions {
+    width: 100%;
+    gap: 8px;
+  }
+  html .question-actions .btn {
+    flex: 1 1 140px;
+    padding: 13px 10px;
+  }
+
+  /* ---------- لوحة النقاط ---------- */
+  html .scoreboard-arrow {
+    width: 34px;
+    height: 34px;
+  }
+  html .score-box .controls button {
+    width: 42px;
+    height: 40px;
+  }
+  html .scoreboard-wrap {
+    left: 2px;
+    bottom: 12px;
+  }
+  html .score-slot .player-icon-box {
+    position: absolute;
+    top: -14px;
+    left: -6px;
+    width: 38px;
+    height: 38px;
+    aspect-ratio: auto;
+    z-index: 4;
+    border-radius: 10px;
+  }
+
+  /* ---------- شاشة الإنترو ---------- */
+  html .region-intro-canvas {
+    padding-bottom: var(--sb-h, 0px);
+    overflow-y: auto;
+  }
+  html .region-intro-panel {
+    padding: 16px 16px 8px;
+    gap: 10px;
+    width: min(480px, 100%);
+  }
+  html .region-intro-marker.large {
+    width: 150px;
+    height: 150px;
+  }
+  html .region-intro-name {
+    font-size: 1.8rem;
+  }
+  html .region-intro-mode {
+    padding: 12px 16px;
+  }
+
+  /* ---------- الخريطة: الخريطة كلها في صندوق بنفس نسبتها، وتتحرك بالإصبع يمين وشمال ---------- */
+  html .map-canvas {
+    --map-h: max(300px, calc(100dvh - var(--sb-h, 0px) - 120px));
+    overflow-x: auto;
+    overflow-y: hidden;
+    direction: ltr;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  html .map-canvas::-webkit-scrollbar {
+    display: none;
+  }
+  html .map-bg-layer,
+html .map-markers-layer {
+    inset: auto;
+    left: 0;
+    top: 60px;
+    width: calc(var(--map-h) * 16 / 9);
+    height: var(--map-h);
+    background-size: 100% 100%;
+  }
+  html .map-top-bar {
+    position: fixed;
+    top: 44px;
+    left: 8px;
+    right: 8px;
+    z-index: 40;
+  }
+  html .map-top-bar .btn {
+    padding: 7px 12px;
+    font-size: 0.8rem;
+  }
+  html .turn-banner {
+    position: fixed;
+    top: 8px;
+    left: 8px;
+    right: 8px;
+    transform: none;
+    text-align: center;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+  html .map-pan-hint {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: calc(var(--sb-h, 0px) + 10px);
+    z-index: 35;
+    display: block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: rgba(10, 13, 20, 0.78);
+    border: 1px solid var(--border-soft);
+    font-size: 0.78rem;
+    pointer-events: none;
+  }
+  html .region-marker .marker-ring {
+    width: 46px;
+    height: 46px;
+  }
+  html .region-marker img {
+    width: 30px;
+    height: 30px;
+  }
+  html .region-marker.runeterra-marker .marker-ring {
+    width: 62px;
+    height: 62px;
+  }
+  html .region-marker.runeterra-marker img {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* ==========================================================================
+   موبايل عرضي (قصير الارتفاع): نفس ترتيب الكمبيوتر مصغّر
+   ========================================================================== */
+@media (max-height: 520px) and (orientation: landscape) {
+  /* ---------- شاشة السؤال ---------- */
+  /* الرأس في صف واحد: المنطقة، الرجوع، المساعدات، النقاط، المؤقت (توفير ارتفاع للمحتوى) */
+  html .question-header-zone {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px 10px;
+    padding: 6px 14px 4px;
+  }
+  html .question-top-bar {
+    display: contents;
+  }
+  html .region-chip {
+    padding: 4px 12px 4px 8px;
+    gap: 6px;
+  }
+  html .region-chip img {
+    width: 22px;
+    height: 22px;
+  }
+  html .region-chip span {
+    font-size: 0.85rem;
+  }
+  html .region-chip .question-ordinal-tag {
+    display: none;
+  }
+  html .region-chip .question-ordinal-tag + * {
+    border: 0;
+  }
+  html .question-top-bar > .btn {
+    padding: 6px 12px !important;
+    font-size: 0.8rem;
+  }
+  html .assist-bar-dock,
+html .assist-bar-inner {
+    display: contents;
+  }
+  html .assist-bar {
+    flex: 0 1 auto;
+    gap: 6px;
+    padding: 4px;
+  }
+  html .assist-btn {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    gap: 6px;
+  }
+  html .assist-icon {
+    font-size: 1.15rem;
+  }
+  html .points-badge-side {
+    position: static;
+    transform: none;
+    margin: 0;
+  }
+  html .points-badge {
+    flex-direction: row;
+    gap: 6px;
+    min-width: 0;
+    padding: 3px 10px;
+    font-size: 1.05rem;
+  }
+  html .points-badge .label {
+    margin: 0;
+    font-size: 0.68rem;
+  }
+  html .question-timer {
+    position: static;
+    width: auto;
+    flex-direction: row;
+    gap: 8px;
+    padding: 3px 10px;
+  }
+  html .timer-number {
+    font-size: 1.4rem;
+  }
+  html .timer-corner {
+    display: none;
+  }
+  html .timer-btn {
+    width: 36px;
+    height: 30px;
+  }
+  html .status-icons-dock {
+    flex: 1 1 100%;
+  }
+
+  html .question-content-zone,
+html .question-content-zone.v-center,
+html .question-content-zone.v-center.has-image {
+    padding: 4px 16px;
+  }
+  html .question-panel,
+html .question-content-zone.has-image .question-panel {
+    gap: 8px;
+  }
+  html .question-text {
+    font-size: clamp(1rem, 2.7vw, 1.35rem);
+    line-height: 1.5;
+  }
+  html .question-header-text {
+    font-size: 0.9rem;
+  }
+  html .answer-block,
+  html .answer-block.explanation-limited {
+    width: 100%;
+    gap: 4px;
+    padding: 8px 16px;
+  }
+  html .answer-text,
+  html .answer-text.multi {
+    font-size: clamp(1.1rem, 2.6vw, 1.4rem);
+    line-height: 1.4;
+  }
+  html .explanation-text {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+  html .question-canvas > .question-images {
+    top: 24%;
+    height: 40%;
+  }
+  html .mcq-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    max-width: 560px;
+    gap: 8px;
+  }
+  html .mcq-option {
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    padding: 8px 10px;
+    min-height: 44px;
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+
+  /* الترتيب: عناصر أقل ارتفاعًا (وزر «انتهيت» بقى في التذييل زي باقي الأزرار) */
+  html .ordering-board {
+    gap: 8px;
+  }
+  html .ordering-item {
+    padding: 8px 12px;
+    gap: 10px;
+    font-size: 1rem;
+  }
+  /* لوحة النقاط */
+  html .scoreboard-arrow {
+    width: 34px;
+    height: 34px;
+  }
+  html .score-box .controls button {
+    width: 44px;
+    height: 40px;
+  }
+  /* الترتيب: عناصر في عمودين، وزر «انتهيت» في المساحة اللي جنب لوحة النقاط (زي باقي الأزرار) */
+  html .ordering-board {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 10px;
+  }
+  html .ordering-done-inline {
+    display: none;
+  }
+  html .ordering-done-footer {
+    display: inline-flex;
+  }
+
+  /* التذييل: بنفس ارتفاع لوحة النقاط، والزر في المساحة اللي جنبها */
+  html .question-footer-zone {
+    min-height: var(--sb-h, 0px);
+    padding: 4px 12px 8px calc(var(--sb-w, 0px) + 12px);
+    align-items: center;
+  }
+  html .question-actions {
+    width: 100%;
+    gap: 8px;
+  }
+  html .question-actions .btn {
+    padding: 9px 14px;
+    font-size: 0.95rem;
+  }
+
+  /* لوحة النقاط: أيقونة اللاعب شارة صغيرة على ركن الصندوق (بدل مربع كبير بياخد نص الارتفاع) */
+  html .scoreboard-wrap {
+    left: 2px;
+    bottom: 8px;
+  }
+  html .score-slot .player-icon-box {
+    position: absolute;
+    top: -12px;
+    left: -6px;
+    width: 32px;
+    height: 32px;
+    aspect-ratio: auto;
+    z-index: 4;
+    border-radius: 8px;
+  }
+
+  /* ---------- الإنترو ---------- */
+  html .region-intro-canvas {
+    padding-left: calc(var(--sb-w, 0px));
+    overflow-y: auto;
+  }
+  html .region-intro-panel {
+    padding: 8px 16px;
+    gap: 6px;
+  }
+  html .region-intro-marker.large {
+    width: 80px;
+    height: 80px;
+  }
+  html .region-intro-name {
+    font-size: 1.5rem;
+  }
+  html .region-intro-mode {
+    padding: 8px 14px;
+  }
+  html .region-intro-mode-desc {
+    font-size: 0.85rem;
+    line-height: 1.45;
+  }
+
+  /* ---------- الخريطة: الخريطة كلها ظاهرة (بنفس نسبتها) في نص الشاشة ---------- */
+  html .map-bg-layer,
+html .map-markers-layer {
+    inset: auto;
+    top: 0;
+    left: 50%;
+    height: 100%;
+    width: calc(100dvh * 16 / 9);
+    transform: translateX(-50%);
+    background-size: 100% 100%;
+  }
+  html .map-top-bar {
+    top: 8px;
+    left: 8px;
+    right: 8px;
+  }
+  html .map-top-bar .btn {
+    padding: 6px 12px;
+    font-size: 0.78rem;
+  }
+  html .turn-banner {
+    top: 8px;
+    padding: 5px 16px;
+    font-size: 0.82rem;
+  }
+  html .region-marker .marker-ring {
+    width: 40px;
+    height: 40px;
+  }
+  html .region-marker img {
+    width: 26px;
+    height: 26px;
+  }
+  html .region-marker.runeterra-marker .marker-ring {
+    width: 54px;
+    height: 54px;
+  }
+  html .region-marker.runeterra-marker img {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* موبايل عرضي ضيق (أقل من 900px): المساعدات أيقونات بس عشان الرأس يتساع في صف واحد */
+@media (max-height: 520px) and (orientation: landscape) and (max-width: 900px) {
+  html .assist-btn {
+    font-size: 0;
+    gap: 0;
+    padding: 6px 14px;
+  }
+  html .assist-icon {
+    font-size: 1.25rem;
+  }
+}
+
+/* ==========================================================================
+   موبايل (الوضعين): مساحة لمس أكبر من الشكل المرئي للأزرار الصغيرة، من غير ما الترتيب يتغيّر
+   ========================================================================== */
+@media (max-width: 640px), (max-width: 900px) and (orientation: portrait), (max-height: 520px) and (orientation: landscape) {
+  html .score-box .controls button,
+  html .scoreboard-arrow,
+  html .timer-btn,
+  html .ordering-move button {
+    position: relative;
+  }
+  html .score-box .controls button::after,
+  html .timer-btn::after,
+  html .ordering-move button::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+  }
+  html .scoreboard-arrow::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+  }
+}
+
+/* موبايل عرضي: الدوائر (المناطق) فوق لوحة النقاط، عشان أي منطقة تفضل تتضغط حتى لو اللوحة غطّت جزء منها */
+@media (max-height: 520px) and (orientation: landscape) {
+  html .map-markers-layer,
+  html .map-markers-layer.revealed {
+    z-index: 60;
+    pointer-events: none;
+  }
+  html .map-markers-layer.revealed .region-marker {
+    pointer-events: auto;
+  }
+}
+
+/* ==========================================================================
+   موبايل عرضي قصير: الشاشة الرئيسية والنوافذ
+   ========================================================================== */
+@media (max-height: 520px) and (orientation: landscape) {
+  /* الشاشة الرئيسية: العنوان في سطر واحد، والزرين جنب بعض، والسوشيال أصغر */
+  html .start-hg-page .title-xl {
+    font-size: clamp(1.4rem, 4.4vw, 2.1rem);
+  }
+  html .start-hg-page .title-xl br {
+    display: none;
+  }
+  html .start-hg-page .subtitle {
+    font-size: 0.9rem;
+  }
+  html .start-hg-page .center-col {
+    gap: 4px !important;
+  }
+  html .start-hg-page .center-col + .center-col {
+    flex-direction: row;
+    margin-top: 6px !important;
+    gap: 12px !important;
+  }
+  html .main-menu-btn {
+    font-size: 1rem;
+    padding: 10px 24px;
+    min-width: 190px;
+  }
+  html .contact-links {
+    bottom: 6px;
+    gap: 2px;
+  }
+  html .contact-links-title {
+    display: none;
+  }
+  html .contact-link {
+    width: 34px;
+    height: 34px;
+  }
+
+  /* النوافذ: بتتساع في الارتفاع القصير */
+  html .modal-backdrop {
+    padding: 8px;
+  }
+  html .modal-box {
+    max-height: calc(100dvh - 16px);
+  }
+  html .modal-header {
+    padding: 10px 16px;
+  }
+  html .modal-body {
+    padding: 10px 16px 14px;
+    line-height: 1.7;
+  }
+}
+
+/* نافذة ملاحظات التحديث: ما تطلعش برّه الشاشة على الموبايل (بتتسكرول جواها) */
+@media (max-width: 640px), (max-width: 900px) and (orientation: portrait), (max-height: 520px) and (orientation: landscape) {
+  html .version-changelog-popup {
+    width: min(340px, calc(100vw - 24px));
+    max-height: calc(100dvh - 76px);
+  }
+  html .version-changelog-scroll {
+    max-height: calc(100dvh - 120px);
+  }
+}
+
+/* فقاعة المساعد (طلب مساعد): على الموبايل بتبقى بطاقة في نص الشاشة فوق كل حاجة، من غير ما تتقص */
+@media (max-width: 640px), (max-width: 900px) and (orientation: portrait), (max-height: 520px) and (orientation: landscape) {
+  html .helper-bubble {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    height: fit-content;
+    width: min(92vw, 460px);
+    max-width: none;
+    max-height: calc(100dvh - 20px);
+    overflow-y: auto;
+    transform: none;
+    z-index: 70;
+    padding: 16px;
+    gap: 12px;
+  }
+}
+@media (max-width: 640px), (max-width: 900px) and (orientation: portrait) {
+  html .helper-bubble {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/* موبايل عرضي: سؤال الترتيب بياخد مساحة أكبر للعناصر (العنوان في سطر واحد، والعناصر أصغر) */
+@media (max-height: 520px) and (orientation: landscape) {
+  html .question-panel:has(.ordering-board) {
+    gap: 4px;
+  }
+  html .question-panel:has(.ordering-board) .question-header-text {
+    display: none;
+  }
+  html .question-panel:has(.ordering-board) .question-text {
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+  html .ordering-item {
+    padding: 3px 10px;
+    gap: 8px;
+    font-size: 0.9rem;
+  }
+  html .ordering-move button {
+    width: 34px;
+    height: 28px;
+  }
+}

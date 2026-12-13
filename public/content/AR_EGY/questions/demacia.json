@@ -456,5 +456,283 @@
       { "text": "الهرب من ديماسيا", "image": null }
     ],
     "orderingImage": { "before": "/user-images/questions/Sylas.webp#c=0.1344,0,0.7312,1", "after": null }
+  },
+
+  {
+    "id": "q_mxm84h64_6e0eebb0",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ما اسم المارشال الأعلى لديماسيا والتي من أقارب Lux و Garen؟",
+    "answerText": "Tianna Crownguard",
+    "points": 3,
+    "difficulty": "medium",
+    "hint": "عمة Lux و Garen واسمها يبدأ بحرف الـT",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/01DE002-hd-full.webp#c=0.2888,0,0.65,1" }
+    ],
+    "bonus": {
+      "questionText": "كانت وظيفتها ايه قبل ما تبقى المارشال الأعلى؟",
+      "answerText": "كانت سابقة قائدة الـDauntless Vanguard",
+      "image": null,
+      "imageAfter": null,
+      "points": 1
+    },
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxm89gyv_85e9fe82",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ماذا كان اسم العاصمة الأولى والسابقة لديماسيا؟",
+    "answerText": "Zeffira",
+    "points": 3,
+    "difficulty": "hard",
+    "hint": "ظهرت في الـMinigame الي اسمها Demacia Rising وكان اسم المكان بيبدأ بـZe",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/tim-warnock-nf-set5environments-petricitesculptorsstudio-ext-b-02.webp#c=0.1425,0,0.65,1",
+        "after": "/user-images/questions/league-of-legends-demacia-rising-minigame-guide-2.webp#c=0.1882,0.2186,0.4995,0.683"
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxm8e8wp_0c4ec79c",
+    "type": "mcq",
+    "header": "اختر الإجابة الصحيحة:",
+    "questionText": "مين الشخص الي كان هيتزوج Lux ولكن محصلش؟",
+    "answerText": "",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "من أقرب اصدقاء Garen",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "mcqImage": {
+      "before": "/user-images/questions/Lux-2.webp#c=0.2687,0,0.7312,1",
+      "afterCorrect": "/user-images/questions/Lux_Comic_1_pr13.webp#c=0,0.0184,1,0.9631",
+      "afterWrong": "/user-images/questions/Lux_Comic_1_pr13.webp#c=0,0.0184,1,0.9631"
+    },
+    "choices": [
+      {
+        "text": "Jarvan IV",
+        "image": "/user-images/questions/Jarvan IV-3.webp#c=0.4375,0,0.5625,1"
+      },
+
+      { "text": "Ezreal", "image": "/user-images/questions/Ezreal.webp#c=0.355,0,0.5625,1" },
+
+      { "text": "Taric", "image": "/user-images/questions/Taric.webp#c=0.4375,0,0.5625,1" },
+
+      { "text": "Sylas", "image": "/user-images/questions/Sylas-2.webp#c=0.2187,0,0.5625,1" }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxm8qlgj_edfc1213",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم الفرقة التي تطارد الـ Mages والسحرة في ديماسيا؟",
+    "answerText": "The Mageseekers\n",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "اسمهم بالانجليزي معناه \"مطاردو السحرة\"",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/01DE023-hd-full.webp#c=0.35,0,0.65,1",
+        "after": "/user-images/questions/01DE023-hd-full.webp#c=0.0512,0,0.65,1"
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxm8syrf_8caaa44b",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هي الحرب الضخمة الي أدت لاحقاً لتأسيس ديماسيا كملاذ منها؟",
+    "answerText": "حرب الرونز / The Rune Wars",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "حرب ضخمة حصلت بسبب احجار سحرية",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/tim-warnock-nf-set5environments-petricitesculptorsstudio-ext-a-02.webp#c=0.1325,0,0.65,1",
+        "after": "/user-images/questions/Noxus_Memories_Of_Destruction.webp#c=0.1063,0,0.7312,1"
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxm8vp18_529f0076",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "ايه هو اسم عاصمة ديماسيا الحالية؟",
+    "answerText": "مدينة ديماسيا العظيمة / The Great City of Demacia",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "اسمها من نفس اسم المملكة",
+    "explanation": "",
+    "images": [
+      {
+        "before": "/user-images/questions/The Grand Plaza of Demacia City. Where its Rulers are Appointed to Road Of Acclaim from The People.webp#c=0.1344,0,0.7312,1",
+        "after": null
+      }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxm8wt3t_e5ceec6a",
+    "type": "text",
+    "header": "أجب ما يلي:",
+    "questionText": "من هو الشخص الغامض الذي كان يحمل اسم Jarro Lightfeather؟",
+    "answerText": "Ezreal",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "أشقر الشعر ولديه قفاز سحري",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/09DE031-full.webp#c=0.3375,0,0.65,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxm8z417_d61900a7",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Cleansing blood with silver\"\n\"أطهر الدماء بالفضة\"",
+    "answerText": "Vayne",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بتصطاد الـDemons والشياطين",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Vayne.webp#c=0.3957,0.0103,0.6043,0.8264" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxm91qnp_6a4e5e34",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Every Demacian a king\"\n\"كل شخص من ديماسيا هو ملك\"",
+    "answerText": "Sylas",
+    "points": 2,
+    "difficulty": "medium",
+    "hint": "بيستعمل السلاسل كسلاح",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Sylas-2.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
   }
 ]

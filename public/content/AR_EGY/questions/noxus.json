@@ -393,5 +393,61 @@
       { "text": "", "image": null },
       { "text": "", "image": null }
     ]
+  },
+
+  {
+    "id": "q_mxm93g9k_d7eac6a5",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"I might be a weapon, but now only I wield myself!\"\n\"قد أكون سلاحاً، لكنني الآن وحدي من أستخدم نفسي!\"",
+    "answerText": "Briar",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "كائن حي مصنوعة من الدماء",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Briar.webp#c=0.1934,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxm98ucy_ad0214e5",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Life's simple. Take the shot or lose the chance.\"\n\"الحياة بسيطة. اغتنم الفرصة أو ستضيعها.\"",
+    "answerText": "Samira",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "بتستعمل السيف والمسدس معاً",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Samira.webp#c=0.1569,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
   }
 ]

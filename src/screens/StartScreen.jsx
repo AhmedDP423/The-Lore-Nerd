@@ -40,7 +40,7 @@ export default function StartScreen({ navigate }) {
       <HyperGrid>
         <div className="center-col" style={{ gap: 10 }}>
           <h1 className="title-xl">
-            مرحباً بكم في
+            مرحباً بكم في{" "}
             <br />
             مسابقة دحيح اللور
           </h1>

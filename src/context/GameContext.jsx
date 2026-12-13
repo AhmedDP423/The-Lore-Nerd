@@ -33,6 +33,7 @@ import {
 } from "../data/constants";
 import { aramPackPoints } from "../utils/aramBridge.js";
 import { preloadImages, essentialImageRefs } from "../utils/preload.js";
+import "../styles/mobile.css"; // تنسيقات الموبايل (بتتغلّب على global.css)
 import { RUNETERRA_ID, ARAM_ID, TIEBREAKER_ID, TIEBREAKER_QUESTIONS_PER_PLAYER } from "../data/regions";
 
 const GameStateContext = createContext(null);

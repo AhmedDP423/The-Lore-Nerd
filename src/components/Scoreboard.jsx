@@ -72,8 +72,62 @@ function FitName({ name, hasTribe }) {
   );
 }
 
-const WINDOW_SIZE = 5; // أقصى عدد صناديق ظاهرة في نفس اللحظة
+const WINDOW_SIZE = 5; // أقصى عدد صناديق ظاهرة في نفس اللحظة (على الكمبيوتر)
 const SLOT_WIDTH = 118; // px — المسافة بين مركز كل صندوق والي بعده
+
+// عرض اللوحة الطبيعي (بدون تصغير) لعدد صناديق ظاهرة k: المسافات + صندوق + السهمين
+const naturalWidth = (k) => (k - 1) * SLOT_WIDTH + 104 + 84; // 84 = سهمين 34px + مسافاتهم
+
+/**
+ * على الموبايل بنقلل عدد الصناديق الظاهرة ونصغّر اللوحة (zoom) عشان تتساع في الشاشة
+ * من غير ما تغطي باقي العناصر. على الكمبيوتر والتابلت الكبير مفيش أي تغيير (5 صناديق، zoom = 1).
+ * الارتفاع الطبيعي (naturalH) تقريبي: بيشمل الصندوق صاحب الدور المكبّر + التاج/الأيقونات فوقه.
+ */
+function computeLayout(vw, vh, n) {
+  const portraitTablet = vw <= 900 && vh > vw; // تابلت طولي بياخد نفس معاملة الموبايل الطولي
+  const compact = vw <= 700 || vh <= 520 || portraitTablet;
+  if (!compact) return { k: Math.min(n, WINDOW_SIZE), zoom: 1, compact: false, bandW: 0, bandH: 0 };
+  const landscape = vw > vh;
+  // الارتفاع الطبيعي للصندوق صاحب الدور (مكبّر) + التاج/الأيقونات فوقه، وأيقونة اللاعب بقت شارة صغيرة
+  // على ركن الصندوق (مش مربع فوقه) عشان نوفر ارتفاع. بعد الحافة السفلية (بيتظبط في mobile.css).
+  const naturalH = 196;
+  const edge = landscape ? 8 : 12;
+  const maxH = vh * (landscape ? 0.32 : 0.27);
+  const heightZoom = Math.min(1, maxH / naturalH);
+  const minK = Math.min(n, 3);
+  for (let k = Math.min(n, WINDOW_SIZE); k >= minK; k--) {
+    const z = Math.min(heightZoom, (vw - 12) / naturalWidth(k));
+    // نختار أكبر عدد صناديق يقدر يتعرض بتصغير مقبول (مش أصغر من 78% أو من حد الارتفاع)
+    if (z >= Math.min(0.78, heightZoom) - 0.001 || k === minK) {
+      const zoom = Math.max(0.45, Math.round(z * 100) / 100);
+      return {
+        k,
+        zoom,
+        compact: true,
+        bandW: Math.ceil(naturalWidth(k) * zoom) + 4, // العرض اللي بتاخده اللوحة من الشمال
+        bandH: Math.ceil((naturalH + edge) * zoom), // الارتفاع اللي بتاخده من تحت (مع بعد الحافة)
+      };
+    }
+  }
+  return { k: minK, zoom: 0.6, compact: true, bandW: Math.ceil(naturalWidth(minK) * 0.6), bandH: Math.ceil((naturalH + edge) * 0.6) };
+}
+
+function useViewportSize() {
+  const [size, setSize] = useState(() => ({
+    w: typeof window === "undefined" ? 1366 : window.innerWidth,
+    h: typeof window === "undefined" ? 768 : window.innerHeight,
+  }));
+  useEffect(() => {
+    const onResize = () => setSize({ w: window.innerWidth, h: window.innerHeight });
+    window.addEventListener("resize", onResize);
+    window.addEventListener("orientationchange", onResize);
+    return () => {
+      window.removeEventListener("resize", onResize);
+      window.removeEventListener("orientationchange", onResize);
+    };
+  }, []);
+  return size;
+}
 
 /**
  * لوحة النقاط: تظهر دائمًا أسفل يسار الشاشة (قسم 9 من الـSpec).
@@ -92,6 +146,7 @@ export default function Scoreboard() {
   const { state, actions } = useGame();
   const session = state.session;
   const [manualOffset, setManualOffset] = useState(0);
+  const viewport = useViewportSize();
 
   // أثناء جولة «كسر التعادل» بنعرض المتعادلين بس (باقي اللاعبين مش حاضرين).
   const tbIds = session?.tiebreak?.active ? session.tiebreak.participantIds : null;
@@ -106,10 +161,28 @@ export default function Scoreboard() {
     setManualOffset(0);
   }, [currentTurnIndex]);
 
-  if (!session || participants.length === 0) return null;
+  // على الموبايل: عدد الصناديق الظاهرة والتصغير حسب الشاشة (الكمبيوتر بيفضل زي ما هو)
+  const layout = computeLayout(viewport.w, viewport.h, participants.length);
+  const hasBoard = Boolean(session) && participants.length > 0;
+  const { compact, bandW, bandH } = layout;
+
+  // بنعلن حجم اللوحة (للموبايل بس) كمتغيرات CSS، عشان الشاشات التانية (الأسئلة والخريطة...)
+  // تسيب مكان لها وما تتداخلش معاها (انظر styles/mobile.css).
+  useEffect(() => {
+    if (!hasBoard || !compact) return undefined;
+    const root = document.documentElement;
+    root.style.setProperty("--sb-w", `${bandW}px`);
+    root.style.setProperty("--sb-h", `${bandH}px`);
+    return () => {
+      root.style.removeProperty("--sb-w");
+      root.style.removeProperty("--sb-h");
+    };
+  }, [hasBoard, compact, bandW, bandH]);
+
+  if (!hasBoard) return null;
 
   const n = participants.length;
-  const canScroll = n > WINDOW_SIZE;
+  const canScroll = n > layout.k;
   const centerIndex = (currentTurnIndex + manualOffset + n * 100) % n;
 
   // عدد الصناديق الظاهرة فعليًا (أقل من WINDOW_SIZE لو عدد المتسابقين أقل)،
@@ -120,11 +193,11 @@ export default function Scoreboard() {
   const minScore = Math.min(...scores);
   // 💩 بس لو في لاعب واحد هو الأقل (لو أكتر من واحد متعادلين على الأقل، مفيش 💩)
   const lastCount = scores.filter((s) => s === minScore).length;
-  const visibleCount = Math.min(n, WINDOW_SIZE);
+  const visibleCount = Math.min(n, layout.k);
   const centerSlot = Math.floor((visibleCount - 1) / 2);
 
   return (
-    <div className="scoreboard-wrap">
+    <div className="scoreboard-wrap" style={compact ? { zoom: layout.zoom } : undefined}>
       {/* السهمين مكانهم محجوز دايمًا (حتى لو مخفيين) عشان ألواح النقاط تفضل
           في نفس المكان سواء العدد 5 أو أقل أو أكتر. */}
       <button

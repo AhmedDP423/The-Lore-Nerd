@@ -817,6 +817,20 @@ export default function RegionPlayScreen({ navigate, regionId }) {
           </div>
         </div>
 
+        {/* مؤقت السؤال: جوه منطقة الرأس (على الكمبيوتر مكانه نفس مكانه لأن المنطقة بعرض الشاشة كلها،
+            وعلى الموبايل بيتحط في التدفق العادي من غير ما يتداخل) */}
+        {timerCfg.enabled && (
+          <QuestionTimer
+            ref={timerRef}
+            seconds={timerCfg.seconds}
+            resetKey={`${current.index}:${questionKey}`}
+            speed={timerSpeed}
+            frozen={Boolean(statusEffects.zonya)}
+            active={timerActive}
+            paused={timerPaused}
+          />
+        )}
+
         {showStatusDock && (
           <div className="status-icons-dock">
             <StatusEffectIcons
@@ -933,7 +947,7 @@ export default function RegionPlayScreen({ navigate, regionId }) {
                     checkedPositions={orderingChecked}
                   />
                   {orderingChecked === null && (
-                    <button className="btn btn-primary" onClick={handleOrderingCheck}>
+                    <button className="btn btn-primary ordering-done-inline" onClick={handleOrderingCheck}>
                       انتهيت من الترتيب
                     </button>
                   )}
@@ -1008,19 +1022,6 @@ export default function RegionPlayScreen({ navigate, regionId }) {
         />
       )}
 
-      {/* مؤقت السؤال */}
-      {timerCfg.enabled && (
-        <QuestionTimer
-          ref={timerRef}
-          seconds={timerCfg.seconds}
-          resetKey={`${current.index}:${questionKey}`}
-          speed={timerSpeed}
-          frozen={Boolean(statusEffects.zonya)}
-          active={timerActive}
-          paused={timerPaused}
-        />
-      )}
-
       {/* نافذة الرهان قبل ظهور السؤال */}
       {betPending && (
         <div className="bet-overlay">
@@ -1072,6 +1073,13 @@ export default function RegionPlayScreen({ navigate, regionId }) {
           {isAram && isFullyRevealed && (
             <button className="btn btn-aram-wrong" onClick={handleAramWrong}>
               إجابة خاطئة💀
+            </button>
+          )}
+          {/* نفس زر «انتهيت من الترتيب» بس في التذييل: بيظهر على الموبايل بدل اللي جوه المحتوى
+              (على الكمبيوتر مخفي، والزر اللي جوه المحتوى هو اللي بيظهر) */}
+          {question.type === QUESTION_TYPES.ORDERING && phase === "items" && orderingChecked === null && (
+            <button className="btn btn-primary ordering-done-footer" onClick={handleOrderingCheck}>
+              انتهيت من الترتيب
             </button>
           )}
         </div>
