@@ -7,6 +7,7 @@ import React, {
   useRef,
   useState,
 } from "react";
+import { modeAssetKey } from "../audio/tracks.js";
 import { mergeIncoming } from "../storage/merge.js";
 import { loadState, saveState, buildClearedState, parseBackupJson } from "../storage/storage";
 import { prepareBundledSeed, loadBundledSeed, markSeedApplied, setSeedOptOut, writeSeedToProject } from "../storage/seed.js";
@@ -651,6 +652,45 @@ function sessionReducer(session, action, regionsData) {
       // «رابط»: علامة بصرية فقط، مفيش مشاركة نقاط.
 
       return { ...session, participants };
+    }
+
+    // أرام ورونتيرا معزولين: أي تأثير برّه بيتركن وقت الدخول ويرجع وقت الخروج، وأي تأثير جوه بيتمسح.
+    case "ENTER_ISOLATED": {
+      if (!session || session.isolation) return session;
+      const { regionId } = action;
+      const resumed = session.regionProgress?.[regionId]?.currentIndex > 0;
+      return {
+        ...session,
+        isolation: {
+          regionId,
+          statusEffects: session.statusEffects,
+          activeCharm: session.activeCharm || null,
+          activeTribalWarfare: session.activeTribalWarfare || null,
+          pinnedHelpers: session.pinnedHelpers || {},
+          currentTurnIndex: session.currentTurnIndex,
+        },
+        statusEffects: {},
+        activeCharm: null,
+        activeTribalWarfare: null,
+        pinnedHelpers: {},
+        currentTurnIndex: (resumed ? session.isolatedTurns?.[regionId] : null) ?? session.currentTurnIndex,
+        aram:
+          regionId === ARAM_ID && session.regionProgress?.[ARAM_ID] && !session.completedRegions.includes(ARAM_ID)
+            ? { ...session.aram, active: true }
+            : session.aram,
+      };
+    }
+
+    case "LEAVE_ISOLATED": {
+      if (!session?.isolation) return session;
+      const { regionId, ...saved } = session.isolation;
+      return {
+        ...session,
+        ...saved,
+        isolation: null,
+        isolatedTurns: { ...session.isolatedTurns, [regionId]: session.currentTurnIndex },
+        aram: { ...session.aram, active: false },
+      };
     }
 
     case "ENTER_REGION": {
@@ -1347,6 +1387,14 @@ function rootReducer(state, action) {
     };
   }
 
+  if (action.type === "SET_REGION_ASSET" && (action.regionId === RUNETERRA_ID || action.regionId === ARAM_ID)) {
+    const key = modeAssetKey(action.regionId);
+    return {
+      ...state,
+      globalAssets: { ...state.globalAssets, [key]: { ...state.globalAssets?.[key], [action.key]: action.dataUrl } },
+    };
+  }
+
   if (action.type === "SET_GLOBAL_ASSET") {
     return {
       ...state,
@@ -1436,6 +1484,8 @@ function rootReducer(state, action) {
     "END_SESSION",
     "SET_LAST_ROUTE",
     "ADD_POINTS",
+    "ENTER_ISOLATED",
+    "LEAVE_ISOLATED",
     "ENTER_REGION",
     "ADVANCE_QUESTION",
     "CANCEL_ENTER_REGION",
@@ -1659,6 +1709,8 @@ export function GameProvider({ children }) {
       endSession: () => dispatch({ type: "END_SESSION" }),
       addPoints: (participantId, delta) =>
         dispatch({ type: "ADD_POINTS", participantId, delta }),
+      enterIsolated: (regionId) => dispatch({ type: "ENTER_ISOLATED", regionId }),
+      leaveIsolated: () => dispatch({ type: "LEAVE_ISOLATED" }),
       enterRegion: (regionId) => dispatch({ type: "ENTER_REGION", regionId }),
       advanceQuestion: (regionId, isLast, eliminate = false) =>
         dispatch({ type: "ADVANCE_QUESTION", regionId, isLast, eliminate }),
@@ -1850,6 +1902,14 @@ export function selectOpenAssistScope(state, regionId) {
   if (modeId !== "open_assists") return "all";
   const cfg = state.regionsData?.[regionId]?.modes?.find((m) => m.modeId === modeId)?.config;
   return cfg?.openAssist || "all";
+}
+
+/** في «المساعدات المغلقة»: مين المقفول؟ "all" أو نوع واحد، ولو المود مش متفعّل بيرجع null. */
+export function selectLockedAssistScope(state, regionId) {
+  if (selectAssistBehavior(state, regionId) !== ASSIST_BEHAVIOR.LOCKED) return null;
+  const modeId = state.session?.regionModeAssignment?.[regionId];
+  const cfg = state.regionsData?.[regionId]?.modes?.find((m) => m.modeId === modeId)?.config;
+  return cfg?.lockedAssist || "all";
 }
 
 export function selectWinners(state) {

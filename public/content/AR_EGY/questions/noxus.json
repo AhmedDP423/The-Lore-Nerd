@@ -449,5 +449,59 @@
       { "text": "", "image": null },
       { "text": "", "image": null }
     ]
+  },
+
+  {
+    "id": "q_mxmo4gvm_31911474",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Fools fear death. The strong wield it.\"\n\"الأغبياء يخشون الموت، أما الأقوياء فيستخدمونه.\"",
+    "answerText": "Mordekaiser",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "بيتحكم في الارواح",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Mordekaiser.webp#c=0.1344,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxmo6i2l_91abe2cf",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"It matters not whether you are my ally or my enemy.\"\n\"لا يهم إن كنت حليفاً لي أو عدواً.\"",
+    "answerText": "LeBlanc",
+    "points": 2,
+    "difficulty": "hard",
+    "hint": "عندها جماعة سرياً في نوكسوس",
+    "explanation": "",
+    "images": [],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
   }
 ]

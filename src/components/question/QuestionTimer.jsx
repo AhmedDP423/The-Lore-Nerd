@@ -1,4 +1,6 @@
 import React, { forwardRef, useEffect, useImperativeHandle, useLayoutEffect, useRef, useState } from "react";
+import { setTicking, setTickLevel, playAlarm, stopAlarm } from "../../audio/tickSound.js";
+import { duckMusic } from "../../audio/music.js";
 
 const WHITE = [255, 255, 255];
 const RED = [239, 68, 68];
@@ -15,6 +17,8 @@ function formatTime(sec) {
   const s = sec % 60;
   return `${m}:${String(s).padStart(2, "0")}`;
 }
+
+const SHAKE_MS = 1000; // نفس مدة أنيميشن الاهتزاز
 
 /**
  * مؤقت السؤال — مجرد عدّاد (مفيش أي تأثير لما يوصل 0).
@@ -59,8 +63,12 @@ const QuestionTimer = forwardRef(function QuestionTimer(
 
   useEffect(() => {
     if (!shaking) return undefined;
-    const t = setTimeout(() => setShaking(false), 1000);
-    return () => clearTimeout(t);
+    playAlarm(SHAKE_MS / 1000);
+    const t = setTimeout(() => setShaking(false), SHAKE_MS);
+    return () => {
+      clearTimeout(t);
+      stopAlarm();
+    };
   }, [shaking]);
 
   useEffect(() => {
@@ -77,9 +85,27 @@ const QuestionTimer = forwardRef(function QuestionTimer(
         setRunning(false);
         setShaking(true); // اهتزاز بسيط لمدة ثانية لما العداد يوصل 0
       }
-    }, 100);
+    }, 30); // خطوة صغيرة علشان الرقم يتغيّر مع الدقة
     return () => clearInterval(id);
   }, [running]);
+
+  // دقات الساعة طول ما العد شغال فعلًا، وسرعتها مع سرعة المؤقت
+  const ticking = running && !frozen && !paused && remaining > 0;
+  useEffect(() => {
+    setTicking(ticking, speed, remRef.current);
+  }, [ticking, speed]);
+  useEffect(() => () => setTicking(false), []);
+  const secondsLeft = Math.ceil(remaining - 1e-3);
+  useEffect(() => {
+    setTickLevel(secondsLeft);
+  }, [secondsLeft]);
+
+  // الموسيقى توطى في آخر 5 ثواني
+  const tense = (ticking && remaining <= 5) || shaking;
+  useEffect(() => {
+    duckMusic(tense);
+  }, [tense]);
+  useEffect(() => () => duckMusic(false), []);
 
   useImperativeHandle(ref, () => ({
     adjust(delta) {

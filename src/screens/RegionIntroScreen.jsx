@@ -10,6 +10,7 @@ import {
   ARAM_ID,
   ARAM_DEF,
 } from "../data/regions.js";
+import { assetsOf } from "../audio/tracks.js";
 import { resolveImageSrc } from "../storage/imageCache.js";
 import { getModeById } from "../data/modes.js";
 
@@ -43,6 +44,7 @@ export default function RegionIntroScreen({ navigate, regionId }) {
 
   useEffect(() => {
     // آمن يتنادى حتى لو الـMode كان متحدد فعلاً لهذه المنطقة (no-op وقتها)
+    if (regionId === ARAM_ID || regionId === RUNETERRA_ID) actions.enterIsolated(regionId);
     actions.enterRegion(regionId);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [regionId]);
@@ -79,9 +81,9 @@ export default function RegionIntroScreen({ navigate, regionId }) {
   const mode = !isRuneterra && modeId ? getModeById(modeId) : null;
   const marker = isRuneterra ? region.defaultMarker : getRegionMarker(region.id);
   const bgUrl = isAram
-    ? ARAM_DEF.defaultBackground
+    ? resolveImageSrc(assetsOf(state, regionId).background) || ARAM_DEF.defaultBackground
     : isRuneterra
-    ? null
+    ? resolveImageSrc(assetsOf(state, regionId).background) || null
     : resolveImageSrc(region.assets.background) || getDefaultRegionBackground(region.id);
 
   // أولوية الجملة الترحيبية: جملة خاصة بالـMode المُختار (لو مكتوبة) > جملة

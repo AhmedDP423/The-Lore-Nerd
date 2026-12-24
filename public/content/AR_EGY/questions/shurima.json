@@ -386,5 +386,117 @@
       { "text": "", "image": null },
       { "text": "", "image": null }
     ]
+  },
+
+  {
+    "id": "q_mxmoarsb_a072053d",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"I am doom!\"\n\"أنا الهلاك!\"",
+    "answerText": "Aatrox",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "أحد أقوى الداركن",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Aatrox-2.webp#c=0.2441,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxmocs18_dd03d051",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"We are the authors of history.\"\n\"نحن من نصنع التاريخ.\"",
+    "answerText": "Azir",
+    "points": 1,
+    "difficulty": "medium",
+    "hint": "من العائلة الملكية لشوريما",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Azir.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxmoeem0_c45b70b1",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"OK.\"\n\"أوكيه.\"",
+    "answerText": "Rammus",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "يشبه السلحفاة",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Rammus.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxmogkn7_37bf564c",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"No dawn comes without darkness.\"\n\"لا يأتي الفجر دون ظلام.\"",
+    "answerText": "Nasus",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "رأسه يشبه الكلب او ابن آوىَ",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Nasus.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
   }
 ]

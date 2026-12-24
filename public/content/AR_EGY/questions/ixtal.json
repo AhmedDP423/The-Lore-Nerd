@@ -441,10 +441,10 @@
     "id": "q_mv6zb3tc_eed21e83",
     "type": "text",
     "header": "أجب ما يلي:",
-    "questionText": "ايه الحاجة الي Qiyana مميزة فيها عن أغلب الـYun Tal؟",
+    "questionText": "ايه الحاجة الي بتميّز Qiyana عن باقي الـ Yun Tal؟",
     "answerText": "أتقنت ثلاثة عناصر مش عنصر واحد",
-    "points": 1,
-    "difficulty": "medium",
+    "points": 2,
+    "difficulty": "easy",
     "hint": "بتتمثل في قدراتها في اللعبة",
     "explanation": "",
     "images": [

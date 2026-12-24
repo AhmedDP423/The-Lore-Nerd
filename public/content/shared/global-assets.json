@@ -1,1 +1,20 @@
-{}
+{
+  "mode_runeterra": {
+    "music": {
+      "src": "/user-audio/track-afdeab341f0c.mp3",
+      "name": "Classic Summoner's Rift - Pt.  1 _ League of Legends Season 1 Soundtrack (128 kbps)",
+      "start": 18,
+      "end": null,
+      "volume": 45
+    }
+  },
+  "mode_aram": {
+    "music": {
+      "src": "/user-audio/track-c750bbf06fcd.mp3",
+      "name": "Freljord _ Music - League of Legends",
+      "start": 0,
+      "end": null,
+      "volume": 5
+    }
+  }
+}

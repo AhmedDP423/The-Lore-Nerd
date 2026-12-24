@@ -363,5 +363,89 @@
       { "text": "", "image": null },
       { "text": "", "image": null }
     ]
+  },
+
+  {
+    "id": "q_mxmokfu9_d222fc98",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"Which is the lie? The mask, or my face?\"\n\"أيّهما الكذبة؟ القناع أم وجهي؟\"",
+    "answerText": "Jhin",
+    "points": 1,
+    "difficulty": "easy",
+    "hint": "مغتال مقتنع",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Jhin.webp#c=0.2131,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxmondt5_d59deb94",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"You can't run from yourself, Riven... I've tried.\"\n\"لا يمكنك الهروب من نفسك يا ريفن... لقد حاولت.\"",
+    "answerText": "Yasuo",
+    "points": 2,
+    "difficulty": "easy",
+    "hint": "بيستعمل اسلوب الريح في القتال",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Yasuo.webp#c=0.2687,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
+  },
+
+  {
+    "id": "q_mxmor1wg_2d5f2b1d",
+    "type": "text",
+    "header": "من قائل العبارة التالية:",
+    "questionText": "\"To serve no one is to let your self-importance master you, Akali.\"\n\"إن عدم خدمة أحد يعني السماح لغرورك بالسيطرة عليك يا أكالي.\"",
+    "answerText": "Yunara",
+    "points": 2,
+    "difficulty": "hard",
+    "hint": "كانت قاعدة قرون في عالم الأرواح",
+    "explanation": "",
+    "images": [
+      { "before": null, "after": "/user-images/questions/Yunara.webp#c=0.1956,0,0.7312,1" }
+    ],
+    "bonus": null,
+    "mcqImage": { "before": null, "afterCorrect": null, "afterWrong": null },
+    "choices": [
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ],
+    "orderingImage": { "before": null, "after": null },
+    "items": [
+      { "text": "", "image": null },
+      { "text": "", "image": null }
+    ]
   }
 ]

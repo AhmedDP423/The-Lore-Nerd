@@ -11,7 +11,8 @@ import AdminScreen from "./screens/AdminScreen.jsx";
 /**
  * راوتنج داخلي بسيط بدون أي مكتبة خارجية (زي ما مطلوب في المواصفات).
  * كل شاشة بتستقبل `navigate(screen, params)` للانتقال، و`params` الحالية.
- */
+ */import BackgroundMusic from "./components/BackgroundMusic.jsx";
+
 export default function App() {
   const [route, setRoute] = useState({ screen: "start", params: {} });
 
@@ -30,6 +31,7 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [route, Boolean(state.session)]);
 
+  const screen = (() => {
   switch (route.screen) {
     case "start":
       return <StartScreen navigate={navigate} />;
@@ -54,4 +56,12 @@ export default function App() {
     default:
       return <StartScreen navigate={navigate} />;
   }
+  })();
+
+  return (
+    <>
+      <BackgroundMusic route={route} />
+      {screen}
+    </>
+  );
 }

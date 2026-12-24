@@ -9,6 +9,7 @@ import {
   selectStatusEffects,
   selectPinnedHelper,
   selectOpenAssistScope,
+  selectLockedAssistScope,
   getFreshSwapCandidates,
   ASSIST_BEHAVIOR,
 } from "../context/GameContext.jsx";
@@ -23,6 +24,7 @@ import {
   ARAM_ID,
   ARAM_DEF,
 } from "../data/regions.js";
+import { assetsOf } from "../audio/tracks.js";
 import { resolveImageSrc } from "../storage/imageCache.js";
 import { questionOrdinalLabel } from "../utils/ordinal.js";
 import { shuffle, pickRandom } from "../utils/shuffle.js";
@@ -99,7 +101,9 @@ export default function RegionPlayScreen({ navigate, regionId }) {
   const current = selectCurrentQuestion(state, regionId);
   const participant = selectCurrentParticipant(state);
   const assistBehavior = selectAssistBehavior(state, regionId);
-  const assistsLocked = assistBehavior === ASSIST_BEHAVIOR.LOCKED;
+  const lockedScope = selectLockedAssistScope(state, regionId);
+  const isLockedType = (type) => lockedScope === "all" || lockedScope === type;
+  const assistsLocked = lockedScope === "all"; // الكل مقفول
   const assistsOpen = assistBehavior === ASSIST_BEHAVIOR.OPEN;
   const statusEffects =
     participant && !isTiebreak
@@ -123,9 +127,9 @@ export default function RegionPlayScreen({ navigate, regionId }) {
   const openScope = selectOpenAssistScope(state, regionId);
   const isOpenType = (type) => assistsOpen && (openScope === "all" || openScope === type);
   const assistFlags = {
-    hint: isOpenType(ASSIST_TYPES.HINT) ? usedThisQuestion.hint : rawAssistFlags.hint,
-    helper: isOpenType(ASSIST_TYPES.HELPER) ? usedThisQuestion.helper : rawAssistFlags.helper,
-    swap: isOpenType(ASSIST_TYPES.SWAP) ? usedThisQuestion.swap : rawAssistFlags.swap,
+    hint: isLockedType(ASSIST_TYPES.HINT) || (isOpenType(ASSIST_TYPES.HINT) ? usedThisQuestion.hint : rawAssistFlags.hint),
+    helper: isLockedType(ASSIST_TYPES.HELPER) || (isOpenType(ASSIST_TYPES.HELPER) ? usedThisQuestion.helper : rawAssistFlags.helper),
+    swap: isLockedType(ASSIST_TYPES.SWAP) || (isOpenType(ASSIST_TYPES.SWAP) ? usedThisQuestion.swap : rawAssistFlags.swap),
   };
 
   // الـphase بيتربط بالسؤال اللي اتحدد له: لو السؤال اتغيّر (التالي/استبدال) وفضل
@@ -143,6 +147,17 @@ export default function RegionPlayScreen({ navigate, regionId }) {
   const [mcqSelected, setMcqSelected] = useState(null);
   const [orderingItems, setOrderingItems] = useState([]);
   const [orderingChecked, setOrderingChecked] = useState(null);
+
+  // موبايل: أول ما الإجابة تظهر الشاشة تنزل لها لوحدها
+  useEffect(() => {
+    if (!["answer", "resolved", "bonus_question", "bonus_answer"].includes(phase) && orderingChecked === null) return undefined;
+    if (!window.matchMedia("(max-width: 640px), (max-width: 900px) and (orientation: portrait)").matches) return undefined;
+    const t = setTimeout(() => {
+      const blocks = document.querySelectorAll(".question-canvas .answer-block.fade-in, .question-canvas .bonus-divider");
+      blocks[blocks.length - 1]?.scrollIntoView({ behavior: "smooth", block: "center" });
+    }, 200);
+    return () => clearTimeout(t);
+  }, [phase, orderingChecked]);
   const [hintVisible, setHintVisible] = useState(false);
   const [helperState, setHelperState] = useState(null);
   const [expandedSide, setExpandedSide] = useState("local"); // "local" | "pinned"
@@ -269,7 +284,10 @@ export default function RegionPlayScreen({ navigate, regionId }) {
   const displayPoints =
     statusEffects.snowballValue != null ? statusEffects.snowballValue : current.displayPoints;
   const displayRegion = current.sourceRegion;
+  // رونتيرا/أرام: لو ليهم خلفية مخصوصة بتغطي على خلفية منطقة السؤال
+  const modeBg = regionId === ARAM_ID || regionId === RUNETERRA_ID ? assetsOf(state, regionId).background : null;
   const bgUrl =
+    resolveImageSrc(modeBg) ||
     resolveImageSrc(displayRegion.assets?.background) || getDefaultRegionBackground(displayRegion.id);
   // «أرام»: اللاعبين اللي خسروا (جاوبوا غلط) بيخرجوا من اللعبة
   const aramEliminated = state.session?.aram?.eliminated || [];
@@ -393,7 +411,7 @@ export default function RegionPlayScreen({ navigate, regionId }) {
   };
 
   const handleAssistUse = (type) => {
-    if (!participant || assistsLocked) return;
+    if (!participant || isLockedType(type)) return;
 
     // مفيش أسئلة جديدة للاستبدال → ما نحسبش المساعدة كمستهلكة.
     if (type === ASSIST_TYPES.SWAP && !hasFreshSwap()) {
@@ -456,6 +474,7 @@ export default function RegionPlayScreen({ navigate, regionId }) {
     const bump = (id) => (effect.countCurrent === false && participant && id === participant.id ? 1 : 0);
     switch (effect.kind) {
       case "points": {
+        if (isAram) break; // أرام مفيهوش نقاط
         if (effect.scope === "all") {
           for (const p of getAllTargets(effect)) {
             actions.addPoints(p.id, effect.pointsDelta);
@@ -805,7 +824,7 @@ export default function RegionPlayScreen({ navigate, regionId }) {
 
         <div className="assist-bar-dock">
           <div className="assist-bar-inner">
-            {/* في "بدون مساعدات" وفي «كسر التعادل» الأزرار بتفضل ظاهرة بس مقفولة (شكل "مستخدمة") */}
+            {/* في "المساعدات المغلقة" وفي «كسر التعادل» الأزرار بتفضل ظاهرة بس مقفولة (شكل "مستخدمة") */}
             <AssistBar
               flags={assistsLocked ? { hint: true, helper: true, swap: true } : assistFlags}
               onUse={handleAssistUse}
@@ -1010,6 +1029,12 @@ export default function RegionPlayScreen({ navigate, regionId }) {
         phase !== "empty" && (
         <ImageBlock images={frameImages} revealed={question.type === QUESTION_TYPES.TEXT && (phase === "answer" || inBonus)} />
       )}
+
+      {/* سؤال صورته بتظهر بعد الإجابة بس: نحجز مكانها من الأول عشان السؤال مايتحركش */}
+      {hasImages && phase !== "empty" &&
+        !(frameImages || []).some((i) => i?.before || (question.type === QUESTION_TYPES.TEXT && (phase === "answer" || inBonus) && i?.after)) && (
+          <div className="question-images image-reserve" data-count={Math.max(1, (frameImages || []).filter((i) => i?.after).length)} aria-hidden="true" />
+        )}
 
       {/* mini map جسر أرام (تحت نافذة الشخصية المساعدة) */}
       {isAram && (

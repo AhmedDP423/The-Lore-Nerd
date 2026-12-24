@@ -2,10 +2,13 @@ import React from "react";
 import { useGame } from "../../context/GameContext.jsx";
 import { getRegionMarker, RUNETERRA_ID, ARAM_ID } from "../../data/regions.js";
 import { resolveImageSrc, deleteStoredImage } from "../../storage/imageCache.js";
+import { assetsOf } from "../../audio/tracks.js";
+import RegionMusic from "./RegionMusic.jsx";
 import ImageUploadButton from "../ImageUploadButton.jsx";
 
 export default function AdminRegionMenu({ region, helpers, go }) {
   const { state, actions } = useGame();
+  const background = assetsOf(state, region.id).background;
   const isAram = region.id === ARAM_ID;
   const isRuneterra = region.id === RUNETERRA_ID || isAram;
   const marker = isRuneterra ? region.defaultMarker : getRegionMarker(region.id);
@@ -43,7 +46,7 @@ export default function AdminRegionMenu({ region, helpers, go }) {
       {isAram && (
         <p className="field-hint">
           أرام وضع لعب خاص (أسئلة عشوائية من كل المناطق، مقسّمة سهل ← متوسط ← صعب، بدون مؤقت).
-          الأيقونة والخلفية ثابتين في النظام، وتقدر تعدّل عنوان ونص الإنترو من هنا.
+          الأيقونة ثابتة في النظام، وتقدر تعدّل عنوان ونص الإنترو من هنا.
         </p>
       )}
 
@@ -54,8 +57,8 @@ export default function AdminRegionMenu({ region, helpers, go }) {
         </p>
       )}
 
-      {/* الهوية البصرية — الشعار ثابت في النظام، فقط الخلفية قابلة للرفع (مش متاحة لرونتيرا) */}
-      {!isRuneterra && (
+      {/* الهوية البصرية — الشعار ثابت في النظام، فقط الخلفية قابلة للرفع */}
+      {(
         <div className="panel stack" style={{ padding: 18 }}>
           <span className="field-label">خلفية المنطقة الثيماتيكية</span>
           <span className="field-hint">
@@ -63,18 +66,18 @@ export default function AdminRegionMenu({ region, helpers, go }) {
           </span>
           <div className="row" style={{ flexWrap: "wrap" }}>
             <ImageUploadButton
-              label={region.assets.background ? "🖼 تغيير خلفية المنطقة" : "🖼 رفع خلفية المنطقة"}
+              label={background ? "🖼 تغيير خلفية المنطقة" : "🖼 رفع خلفية المنطقة"}
               category="regions"
-              existing={region.assets.background}
+              existing={background}
               onUpload={async (ref) => {
-                if (region.assets.background) await deleteStoredImage(region.assets.background);
+                if (background) await deleteStoredImage(background);
                 actions.setRegionAsset(region.id, "background", ref);
               }}
             />
           </div>
-          {region.assets.background && (
+          {background && (
             <img
-              src={resolveImageSrc(region.assets.background)}
+              src={resolveImageSrc(background)}
               alt=""
               style={{
                 width: "100%",
@@ -87,6 +90,8 @@ export default function AdminRegionMenu({ region, helpers, go }) {
           )}
         </div>
       )}
+
+      <RegionMusic key={region.id} region={region} />
 
       {/* الجملة الترحيبية الافتراضية لشاشة الإنترو */}
       {!isRuneterra && (

@@ -95,6 +95,27 @@ export default function AdminModesPanel({ region }) {
               </div>
             )}
 
+            {mode.id === "no_assists" && regionMode?.enabled && (
+              <div className="field-group" style={{ marginTop: 10 }}>
+                <span className="field-label">إيه المساعدة المقفولة في المنطقة دي؟</span>
+                <AppSegment
+                  ariaLabel="المساعدة المقفولة"
+                  size="md"
+                  items={[
+                    { value: "all", label: "الكل" },
+                    { value: "hint", label: "تلميحة" },
+                    { value: "helper", label: "طلب مساعد" },
+                    { value: "swap", label: "استبدال السؤال" },
+                  ]}
+                  value={regionMode?.config?.lockedAssist || "all"}
+                  onChange={(v) => actions.setModeConfig(region.id, mode.id, { lockedAssist: v })}
+                />
+                <span className="field-hint">
+                  المساعدات التانية بتفضل بحد استخدام واحد لكل لاعب في المنطقة.
+                </span>
+              </div>
+            )}
+
             {/* خانات العنوان والنص بتظهر بس لما الـMode يتفعّل */}
             {regionMode?.enabled && (
             <div className="field-group" style={{ marginTop: 10 }}>

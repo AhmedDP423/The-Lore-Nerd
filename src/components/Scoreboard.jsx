@@ -83,33 +83,30 @@ const naturalWidth = (k) => (k - 1) * SLOT_WIDTH + 104 + 84; // 84 = سهمين 
  * من غير ما تغطي باقي العناصر. على الكمبيوتر والتابلت الكبير مفيش أي تغيير (5 صناديق، zoom = 1).
  * الارتفاع الطبيعي (naturalH) تقريبي: بيشمل الصندوق صاحب الدور المكبّر + التاج/الأيقونات فوقه.
  */
-function computeLayout(vw, vh, n) {
+function computeLayout(vw, vh, n, isAram) {
   const portraitTablet = vw <= 900 && vh > vw; // تابلت طولي بياخد نفس معاملة الموبايل الطولي
   const compact = vw <= 700 || vh <= 520 || portraitTablet;
   if (!compact) return { k: Math.min(n, WINDOW_SIZE), zoom: 1, compact: false, bandW: 0, bandH: 0 };
   const landscape = vw > vh;
   // الارتفاع الطبيعي للصندوق صاحب الدور (مكبّر) + التاج/الأيقونات فوقه، وأيقونة اللاعب بقت شارة صغيرة
   // على ركن الصندوق (مش مربع فوقه) عشان نوفر ارتفاع. بعد الحافة السفلية (بيتظبط في mobile.css).
-  const naturalH = 196;
+  const naturalH = isAram ? 172 : 196;
   const edge = landscape ? 8 : 12;
-  const maxH = vh * (landscape ? 0.32 : 0.27);
+  const maxH = vh * (landscape ? 0.32 : 0.17);
   const heightZoom = Math.min(1, maxH / naturalH);
-  const minK = Math.min(n, 3);
-  for (let k = Math.min(n, WINDOW_SIZE); k >= minK; k--) {
-    const z = Math.min(heightZoom, (vw - 12) / naturalWidth(k));
-    // نختار أكبر عدد صناديق يقدر يتعرض بتصغير مقبول (مش أصغر من 78% أو من حد الارتفاع)
-    if (z >= Math.min(0.78, heightZoom) - 0.001 || k === minK) {
-      const zoom = Math.max(0.45, Math.round(z * 100) / 100);
-      return {
-        k,
-        zoom,
-        compact: true,
-        bandW: Math.ceil(naturalWidth(k) * zoom) + 4, // العرض اللي بتاخده اللوحة من الشمال
-        bandH: Math.ceil((naturalH + edge) * zoom), // الارتفاع اللي بتاخده من تحت (مع بعد الحافة)
-      };
-    }
-  }
-  return { k: minK, zoom: 0.6, compact: true, bandW: Math.ceil(naturalWidth(minK) * 0.6), bandH: Math.ceil((naturalH + edge) * 0.6) };
+  // التصغير محسوب على 3 صناديق دايمًا، فالحجم والمسافات ثابتين مهما كان العدد
+  const mapSize = isAram && !landscape ? Math.ceil(naturalH * heightZoom) : 0;
+  const avail = vw - 12 - (mapSize ? mapSize + 8 : 0);
+  const zoom = Math.max(0.45, Math.floor(Math.min(heightZoom, avail / naturalWidth(3)) * 100) / 100);
+  let k = Math.min(n, WINDOW_SIZE);
+  while (k > 3 && naturalWidth(k) * zoom > avail) k--;
+  return {
+    k,
+    zoom,
+    compact: true,
+    bandW: Math.ceil(naturalWidth(k) * zoom) + 4,
+    bandH: Math.ceil((naturalH + edge) * zoom),
+  };
 }
 
 function useViewportSize() {
@@ -161,8 +158,9 @@ export default function Scoreboard() {
     setManualOffset(0);
   }, [currentTurnIndex]);
 
+  const isAram = Boolean(session?.aram?.active);
   // على الموبايل: عدد الصناديق الظاهرة والتصغير حسب الشاشة (الكمبيوتر بيفضل زي ما هو)
-  const layout = computeLayout(viewport.w, viewport.h, participants.length);
+  const layout = computeLayout(viewport.w, viewport.h, participants.length, isAram);
   const hasBoard = Boolean(session) && participants.length > 0;
   const { compact, bandW, bandH } = layout;
 
@@ -197,7 +195,7 @@ export default function Scoreboard() {
   const centerSlot = Math.floor((visibleCount - 1) / 2);
 
   return (
-    <div className="scoreboard-wrap" style={compact ? { zoom: layout.zoom } : undefined}>
+    <div className={`scoreboard-wrap ${isAram ? "aram-board" : ""}`} style={compact ? { zoom: layout.zoom } : undefined}>
       {/* السهمين مكانهم محجوز دايمًا (حتى لو مخفيين) عشان ألواح النقاط تفضل
           في نفس المكان سواء العدد 5 أو أقل أو أكتر. */}
       <button
@@ -249,7 +247,7 @@ export default function Scoreboard() {
             >
               {/* مربع أيقونة اللاعب: منفصل عن صندوق النقاط (فيه مسافة بينهم)
                   وبنفس عرضه بالظبط. */}
-              {rankMark && (
+              {!isAram && rankMark && (
                 <span className={`rank-mark ${rankMark === "👑" ? "crown" : "poop"}`} aria-hidden="true">
                   {rankMark}
                 </span>
@@ -287,8 +285,8 @@ export default function Scoreboard() {
                 {tribe && <img className="tribe-icon" src={tribe.icon} alt="" />}
                 <FitName name={p.name} hasTribe={Boolean(tribe)} />
               </span>
-              <span className="value">{p.score}</span>
-              <span className="controls">
+              {!isAram && <span className="value">{p.score}</span>}
+              {!isAram && <span className="controls">
                 <button
                   className="minus"
                   onClick={() => actions.addPoints(p.id, -1)}
@@ -303,7 +301,7 @@ export default function Scoreboard() {
                 >
                   +
                 </button>
-              </span>
+              </span>}
             </div>
             </div>
           );

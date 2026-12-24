@@ -44,8 +44,8 @@ export const SYSTEM_MODES = [
   },
   {
     id: "no_assists",
-    name: "بدون مساعدات",
-    description: "المساعدات مقفولة تمامًا في هذه المنطقة، مفيش تلميحة ولا مساعد ولا استبدال.",
+    name: "المساعدات المغلقة",
+    description: "المساعدة اللي تختارها (أو الكل) بتكون مقفولة تمامًا في المنطقة دي.",
     assistBehavior: ASSIST_BEHAVIOR.LOCKED,
   },
 ];

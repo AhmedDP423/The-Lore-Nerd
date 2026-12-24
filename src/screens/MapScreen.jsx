@@ -11,6 +11,7 @@ import {
   ARAM_ID,
   ARAM_DEF,
 } from "../data/regions.js";
+import SettingsMenu from "../components/SettingsMenu.jsx";
 import Scoreboard from "../components/Scoreboard.jsx";
 import ResultsModal from "../components/ResultsModal.jsx";
 import AramResultsModal from "../components/AramResultsModal.jsx";
@@ -34,6 +35,12 @@ export default function MapScreen({ navigate, params = {} }) {
     const el = canvasRef.current;
     if (el && el.scrollWidth > el.clientWidth) el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
   }, [Boolean(session)]);
+
+  // الرجوع للخريطة بأي طريقة = خروج من أرام/رونتيرا
+  useEffect(() => {
+    actions.leaveIsolated();
+  }, []);
+  const [askAram, setAskAram] = useState(false);
 
   useEffect(() => {
     setMarkedRevealed(false);
@@ -64,7 +71,14 @@ export default function MapScreen({ navigate, params = {} }) {
 
   const openRegion = (regionId) => {
     const alreadyStarted = Boolean(session.regionModeAssignment[regionId]);
-    if (alreadyStarted) {
+    if (
+      regionId === ARAM_ID &&
+      !session.completedRegions.includes(ARAM_ID) &&
+      session.regionProgress?.[ARAM_ID]?.currentIndex > 0
+    ) {
+      setAskAram(true);
+    } else if (alreadyStarted) {
+      if (regionId === ARAM_ID || regionId === RUNETERRA_ID) actions.enterIsolated(regionId);
       navigate("region", { regionId });
     } else {
       navigate("regionIntro", { regionId });
@@ -81,6 +95,7 @@ export default function MapScreen({ navigate, params = {} }) {
 
   return (
     <div className="map-canvas" ref={canvasRef} onScroll={() => setPanHint(false)}>
+      <div className="map-blur-bg" style={{ backgroundImage: `url(${markedUrl})` }} />
       <div className="map-bg-layer" style={{ backgroundImage: `url(${unmarkedUrl})` }} />
       <div
         className={`map-bg-layer map-bg-marked ${markedRevealed ? "revealed" : ""}`}
@@ -135,7 +150,7 @@ export default function MapScreen({ navigate, params = {} }) {
               onClick={() => openRegion(region.id)}
             >
               <span className="marker-ring">
-                {marker && <img src={marker} alt={region.name} />}
+                {marker && <img src={marker} alt={region.name} draggable={false} />}
                 {done && (
                   <span
                     className="marker-check"
@@ -202,6 +217,35 @@ export default function MapScreen({ navigate, params = {} }) {
       </div>
 
       <Scoreboard />
+      <SettingsMenu />
+
+      {askAram && (
+        <div className="modal-backdrop" onClick={() => setAskAram(false)}>
+          <div className="modal-box" style={{ maxWidth: 420 }} onClick={(e) => e.stopPropagation()}>
+            <div className="modal-body stack center-col" style={{ gap: 10 }}>
+              <p>فيه مباراة أرام لسه مخلصتش.</p>
+              <button
+                className="btn btn-primary"
+                onClick={() => {
+                  actions.enterIsolated(ARAM_ID);
+                  navigate("region", { regionId: ARAM_ID });
+                }}
+              >
+                كمّلوا من مكان ما وقفتوا
+              </button>
+              <button
+                className="btn btn-secondary"
+                onClick={() => {
+                  actions.reopenRegion(ARAM_ID);
+                  navigate("regionIntro", { regionId: ARAM_ID });
+                }}
+              >
+                ابدأوا من الأول بأسئلة جديدة
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {showAram && (
         <AramResultsModal

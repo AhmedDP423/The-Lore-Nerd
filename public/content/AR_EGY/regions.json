@@ -4,7 +4,16 @@
     "name": "ديماسيا",
     "order": 1,
     "themeColor": "#9fb4d6",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-2d75a75fed0c.mp3",
+        "name": "Burden of Hope",
+        "start": 0,
+        "end": null,
+        "volume": 25
+      }
+    },
     "modes": [
       {
         "modeId": "default",
@@ -54,7 +63,16 @@
     "name": "نوكسوس",
     "order": 2,
     "themeColor": "#a41e1e",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-f3cc1ec5ce0f.mp3",
+        "name": "Legends of Runeterra - Noxus Extended Board Soundtrack (Reckoners Arena)-tagged",
+        "start": 7,
+        "end": null,
+        "volume": 20
+      }
+    },
     "modes": [
       {
         "modeId": "default",
@@ -87,7 +105,7 @@
       }
     ],
     "welcomeMessage": {
-      "title": "مرحب دوماً بالاقوياء في امبراطورية نوكسوس",
+      "title": "مُرحب دوماً بالاقوياء في امبراطورية نوكسوس",
       "text": "حيث الكل لديه فرصة للترقي لأعلى الرتب... فقط إذا كانت لديه القوة والعزيمة لذلك!"
     },
     "tribalWarfareEnabled": false,
@@ -100,7 +118,16 @@
     "name": "شوريما",
     "order": 3,
     "themeColor": "#d1a441",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-1f63ac3f4ccb.mp3",
+        "name": "Zaahen-the-Unsundered-Animated-Art-Music",
+        "start": 11,
+        "end": null,
+        "volume": 40
+      }
+    },
     "modes": [
       {
         "modeId": "default",
@@ -146,7 +173,16 @@
     "name": "آيونيا",
     "order": 4,
     "themeColor": "#2f9e6e",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-f362faeaabf1.mp3",
+        "name": "Legends of Runeterra - Ionia Extended Board Soundtrack (Clifftop Monastery)",
+        "start": 0,
+        "end": null,
+        "volume": 35
+      }
+    },
     "modes": [
       {
         "modeId": "default",
@@ -193,7 +229,16 @@
     "name": "الفريليورد",
     "order": 5,
     "themeColor": "#4fa8e0",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-ba19a5e07b3b.mp3",
+        "name": "Frozen Legends (Howling Abyss Early Game) _ Original Soundtrack - League of Legends_ Wild Rift",
+        "start": 2,
+        "end": null,
+        "volume": 17
+      }
+    },
     "modes": [
       {
         "modeId": "default",
@@ -239,7 +284,16 @@
     "name": "بيلجواتر",
     "order": 6,
     "themeColor": "#1f7a6c",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-fbaade2ef3c8.mp3",
+        "name": "Butcher_s Bridge Full Theme - League Of Legends Soundtrack",
+        "start": 13,
+        "end": null,
+        "volume": 30
+      }
+    },
     "modes": [
       {
         "modeId": "default",
@@ -285,7 +339,16 @@
     "name": "الشادو آيلز",
     "order": 7,
     "themeColor": "#355e78",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-c6db7380a316.mp3",
+        "name": "The Shadow Isles(MP3_320K)",
+        "start": 0,
+        "end": null,
+        "volume": 40
+      }
+    },
     "modes": [
       {
         "modeId": "default",
@@ -328,7 +391,16 @@
     "name": "إيشتال",
     "order": 8,
     "themeColor": "#4a8f3d",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-faa59de7c24e.mp3",
+        "name": "The Buhru Grotto",
+        "start": 0,
+        "end": null,
+        "volume": 35
+      }
+    },
     "modes": [
       {
         "modeId": "default",
@@ -374,7 +446,16 @@
     "name": "تارجون",
     "order": 9,
     "themeColor": "#6c4fa0",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-dc6400c00690.mp3",
+        "name": "Bard_ the Wandering Caretaker _ Login Screen - League of Legends",
+        "start": 0,
+        "end": null,
+        "volume": 27
+      }
+    },
     "modes": [
       {
         "modeId": "default",
@@ -417,7 +498,16 @@
     "name": "باندل سيتي",
     "order": 10,
     "themeColor": "#d98a2e",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-3a3d3e6d6944.mp3",
+        "name": "Inspiration-Isle-Bandle-Tale",
+        "start": 0,
+        "end": null,
+        "volume": 15
+      }
+    },
     "modes": [
       {
         "modeId": "default",
@@ -460,7 +550,16 @@
     "name": "بيلتوفر وزون",
     "order": 11,
     "themeColor": "#8f8f3d",
-    "assets": { "background": null },
+    "assets": {
+      "background": null,
+      "music": {
+        "src": "/user-audio/track-dd974b90031d.mp3",
+        "name": "Tidecaller _ Music - League of Legends(MP3_160K)_1",
+        "start": 0,
+        "end": null,
+        "volume": 21
+      }
+    },
     "modes": [
       {
         "modeId": "default",

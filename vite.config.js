@@ -183,6 +183,41 @@ function seedSync() {
         json(res, 200, { files: walkFiles(imgDir).map(toRel) });
       });
 
+      // الأغاني: public/user-audio. شرط Content-Type بيمنع أي موقع تاني من الكتابة من غير preflight
+      const audioDir = path.resolve(root, 'public', 'user-audio');
+      server.middlewares.use('/user-audio', (req, res, next) => {
+        const abs = path.join(audioDir, path.basename(decodeURIComponent(req.url.split('?')[0])));
+        if (!fs.existsSync(abs)) return next();
+        res.setHeader('Content-Type', 'audio/mpeg');
+        fs.createReadStream(abs).pipe(res);
+      });
+      server.middlewares.use('/__save-audio', async (req, res) => {
+        if (req.method !== 'POST' || !String(req.headers['content-type']).startsWith('audio/')) return json(res, 405, {});
+        try {
+          const buf = await readBody(req);
+          if (buf.length > 10 * 1024 * 1024) return json(res, 413, { error: 'too large' });
+          const raw = new URL(req.url, 'http://x').searchParams.get('name') || '';
+          const ext = (raw.match(/\.(mp3|ogg|wav|m4a|aac|flac)$/i)?.[1] || 'mp3').toLowerCase();
+          const name = `track-${sha(buf).slice(0, 12)}.${ext}`;
+          fs.mkdirSync(audioDir, { recursive: true });
+          fs.writeFileSync(path.join(audioDir, name), buf);
+          json(res, 200, { path: `/user-audio/${name}` });
+        } catch (e) {
+          json(res, 500, { error: String(e) });
+        }
+      });
+      server.middlewares.use('/__remove-audio', async (req, res) => {
+        if (req.method !== 'POST' || req.headers['content-type'] !== 'application/json') return json(res, 405, {});
+        try {
+          const { path: p } = JSON.parse((await readBody(req)).toString('utf-8'));
+          if (typeof p !== 'string' || !p.startsWith('/user-audio/')) return json(res, 400, {});
+          fs.rmSync(path.join(audioDir, path.basename(p)), { force: true });
+          json(res, 200, { ok: true });
+        } catch (e) {
+          json(res, 500, { error: String(e) });
+        }
+      });
+
       server.middlewares.use('/__write-file', async (req, res) => {
         if (req.method !== 'POST') return json(res, 405, {});
         try {

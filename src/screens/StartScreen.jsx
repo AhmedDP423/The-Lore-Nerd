@@ -3,7 +3,7 @@ import { useGame } from "../context/GameContext.jsx";
 import AdminNoticeModal from "../components/AdminNoticeModal.jsx";
 import ResumeSessionModal from "../components/ResumeSessionModal.jsx";
 import VersionBadge from "../components/VersionBadge.jsx";
-import LanguageMenu from "../components/LanguageMenu.jsx";
+import SettingsMenu from "../components/SettingsMenu.jsx";
 import ContactLinks from "../components/ContactLinks.jsx";
 import HyperGrid from "../components/HyperGrid.jsx";
 
@@ -69,7 +69,7 @@ export default function StartScreen({ navigate }) {
           </button>
         </div>
       </HyperGrid>
-      <LanguageMenu />
+      <SettingsMenu />
 
       {showPassword && (
         <AdminNoticeModal

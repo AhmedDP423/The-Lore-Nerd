@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { resolveImageSrc } from "../../storage/imageCache.js";
 
 /**
@@ -12,7 +12,12 @@ import { resolveImageSrc } from "../../storage/imageCache.js";
  * في الحالتين (قبول أو رفض) المساعدة بتتحسب مستهلكة فورًا وقت الضغط على
  * أيقونة "طلب مساعدة" نفسها (قبل الوصول لمرحلة confirm أصلاً).
  */
-export default function HelperBubble({
+export default function HelperBubble(props) {
+  // مفتاح بالشخصية: أي شخصية جديدة بتظهر مفتوحة
+  return <Bubble key={props.helper?.id || "none"} {...props} />;
+}
+
+function Bubble({
   helper,
   exhausted,
   stage,
@@ -23,6 +28,7 @@ export default function HelperBubble({
   isPinned,
   onClosePinned,
 }) {
+  const [minimized, setMinimized] = useState(false);
   if (!helper) {
     return (
       <div className="helper-bubble fade-in">
@@ -37,8 +43,19 @@ export default function HelperBubble({
     );
   }
 
+  if (minimized) {
+    return (
+      <button className="helper-mini fade-in" onClick={() => setMinimized(false)} aria-label={`فتح ${helper.name || "المساعد"}`}>
+        {helper.image ? <img src={resolveImageSrc(helper.image, { pendingAsNull: true })} alt="" /> : "🧑‍🤝‍🧑"}
+      </button>
+    );
+  }
+
   return (
     <div className="helper-bubble fade-in">
+      <button className="helper-min-btn" onClick={() => setMinimized(true)} aria-label="تصغير">
+        −
+      </button>
       {isPinned && (
         <button className="helper-pin-close" onClick={onClosePinned} title="إلغاء تثبيت هذه الشخصية">
           ✕
