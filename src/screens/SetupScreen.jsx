@@ -320,11 +320,7 @@ export default function SetupScreen({ navigate, params = {} }) {
             value={settings.difficulty}
             onChange={(id) => updateSetting({ difficulty: id })}
           />
-          {isAuto(settings.difficulty) ? (
-            <span className="field-hint">
-              تلقائي: الأسئلة بتيجي عشوائيًا بمختلف الصعوبات مع بعض.
-            </span>
-          ) : (
+          {!isAuto(settings.difficulty) && (
             <span className="field-hint">
               هتظهر في الجولة أسئلة الصعوبة دي بس.
               {regionsMissingDifficulty.length > 0 &&
@@ -341,7 +337,7 @@ export default function SetupScreen({ navigate, params = {} }) {
         {!isAramEdit && (
         <div className="row" style={{ justifyContent: "space-between" }}>
           <div className="stack" style={{ gap: 2 }}>
-            <span className="subtitle">تطبيق نظام توزيع نقاط الأسئلة</span>
+            <span className="subtitle">توزيع نقاط عادل</span>
             <span className="field-hint">
               {settings.pointsDistribution
                 ? "مفعل: كل اللاعبين بياخدو أسئلة بنفس النقاط"

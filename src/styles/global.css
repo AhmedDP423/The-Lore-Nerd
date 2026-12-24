@@ -1,5 +1,12 @@
 @import url("https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cairo:wght@200..1000&display=swap");
 @import "./variables.css";
+/* إيموجي موحّد على كل الأجهزة (Twemoji) */
+@font-face {
+  font-family: "LoreEmoji";
+  src: url("./fonts/twemoji.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+200D, U+FE0F, U+231A-231B, U+23E9-23F3, U+2600-2604, U+2611, U+2694, U+2699, U+26A1, U+2702, U+2705, U+2744, U+274C, U+2764, U+2B06-2B07, U+1F000-1FAFF;
+}
 
 * {
   box-sizing: border-box;
@@ -846,7 +853,7 @@ select option {
 
 .version-changelog-date {
   margin-left: 18px; /* بعيد عن الـscroll bar اللي على الشمال */
-  font-family: "Cairo", var(--font-main); /* Cairo بيدعم الأوزان الرفيعة */
+  font-family: "LoreEmoji", "Cairo", var(--font-main); /* Cairo بيدعم الأوزان الرفيعة */
   font-size: 0.8rem;
   font-weight: 300;
   color: var(--text-muted);

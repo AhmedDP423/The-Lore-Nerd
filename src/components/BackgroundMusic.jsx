@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { useGame } from "../context/GameContext.jsx";
-import { playMusic } from "../audio/music.js";
+import { playMusic, preloadMusic } from "../audio/music.js";
 import { trackOf } from "../audio/tracks.js";
 import { RUNETERRA_ID } from "../data/regions.js";
 
@@ -16,6 +16,11 @@ export default function BackgroundMusic({ route }) {
   useEffect(() => {
     playMusic(track);
   }, [track?.src, track?.start, track?.end, track?.volume]);
+
+  const upcoming = screen === "regionIntro" ? trackOf(state, params.regionId) : null;
+  useEffect(() => {
+    preloadMusic(upcoming);
+  }, [upcoming?.src]);
 
   return null;
 }

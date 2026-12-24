@@ -55,7 +55,7 @@ export const SESSION_DIFFICULTY_OPTIONS = [
   { id: QUESTION_DIFFICULTIES.EASY, name: "سهلة" },
   { id: QUESTION_DIFFICULTIES.MEDIUM, name: "متوسطة" },
   { id: QUESTION_DIFFICULTIES.HARD, name: "صعبة" },
-  { id: AUTO, name: "تلقائي" },
+  { id: AUTO, name: "عشوائي" },
 ];
 
 /** وضع المساعدات على مستوى الجلسة كلها (session.settings.assistPolicy). */

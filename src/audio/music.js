@@ -23,7 +23,7 @@ function load(src) {
         .then((b) => b.arrayBuffer())
         .then((data) => new Promise((ok, fail) => ctx.decodeAudioData(data, ok, fail)))
     );
-    if (buffers.size > 2) buffers.delete(buffers.keys().next().value);
+    if (buffers.size > 3) buffers.delete(buffers.keys().next().value);
   }
   return buffers.get(src);
 }
@@ -116,6 +116,11 @@ export function playMusic(track) {
       ramp(v.gain.gain, v.volume, FADE);
     })
     .catch((e) => console.warn("music failed", e));
+}
+
+/** بيحمّل الأغنية ويفكها من بدري (من شاشة الإنترو) علشان تبدأ على طول. */
+export function preloadMusic(track) {
+  if (track && init()) load(track.src).catch(() => buffers.delete(track.src));
 }
 
 export function duckMusic(on) {

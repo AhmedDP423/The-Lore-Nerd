@@ -148,7 +148,9 @@ const QuestionTimer = forwardRef(function QuestionTimer(
           disabled={!running && remaining <= 0}
           onClick={() => setRunning((r) => !r)}
         >
-          {running ? "⏸" : "◀"}
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+            {running ? <path d="M3 2h4v12H3zM9 2h4v12H9z" /> : <path d="M13 2v12L3 8z" />}
+          </svg>
         </button>
         <button
           type="button"
@@ -157,7 +159,9 @@ const QuestionTimer = forwardRef(function QuestionTimer(
           aria-label="إعادة ضبط"
           onClick={reset}
         >
-          ⏹
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+            <path d="M3 3h10v10H3z" />
+          </svg>
         </button>
       </div>
     </div>

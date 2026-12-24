@@ -25,7 +25,7 @@
   --shadow-soft: 0 6px 20px rgba(0, 0, 0, 0.35);
 
   /* ===== خطوط ===== */
-  --font-main: "Tajawal", "Cairo", "Segoe UI", system-ui, sans-serif;
+  --font-main: "LoreEmoji", "Tajawal", "Cairo", "Segoe UI", system-ui, sans-serif;
 
   /* ===== حركة ===== */
   --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);

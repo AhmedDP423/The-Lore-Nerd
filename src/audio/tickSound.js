@@ -2,8 +2,8 @@
 import { effectiveVolume, subscribeAudio } from "./audioSettings.js";
 const URL = `${import.meta.env.BASE_URL}assets/sounds/clock-ticking.mp3`;
 const LOOP_SECONDS = 8; // النمط بيتكرر كل 8 ثواني بالظبط
-const VOLUME = 0.3;
-const MAX_VOLUME = 0.8; // مستوى آخر ثانية
+const VOLUME = 0.06;
+const MAX_VOLUME = 0.3; // مستوى آخر ثانية
 const TENSION_SECONDS = 5;
 const FADE_SECONDS = 0.5;
 
