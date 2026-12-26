@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useLayoutEffect, useState } from "react";
 import { resolveImageSrc } from "../../storage/imageCache.js";
 
 /**
@@ -12,6 +12,9 @@ import { resolveImageSrc } from "../../storage/imageCache.js";
  * في الحالتين (قبول أو رفض) المساعدة بتتحسب مستهلكة فورًا وقت الضغط على
  * أيقونة "طلب مساعدة" نفسها (قبل الوصول لمرحلة confirm أصلاً).
  */
+// نفس شرط الموبايل الطولي في mobile.css
+const isPhone = () => window.matchMedia("(max-width: 640px), (max-width: 900px) and (orientation: portrait)").matches;
+
 export default function HelperBubble(props) {
   // مفتاح بالشخصية: أي شخصية جديدة بتظهر مفتوحة
   return <Bubble key={props.helper?.id || "none"} {...props} />;
@@ -29,6 +32,20 @@ function Bubble({
   onClosePinned,
 }) {
   const [minimized, setMinimized] = useState(false);
+  // على الموبايل: النافذة والدايرة تحت المؤقت على طول، مهما كان مقاس الشاشة
+  useLayoutEffect(() => {
+    const place = () => {
+      const timer = document.querySelector(".question-timer");
+      const anchor = timer?.offsetHeight ? timer : document.querySelector(".question-header-zone");
+      if (!anchor) return;
+      const extra = anchor === timer ? 8 : 80; // من غير مؤقت: نسيب مكان النقاط
+      document.documentElement.style.setProperty("--helper-top", `${Math.round(anchor.getBoundingClientRect().bottom + extra)}px`);
+    };
+    place();
+    window.addEventListener("resize", place);
+    return () => window.removeEventListener("resize", place);
+  });
+  const shrink = () => isPhone() && setMinimized(true);
   if (!helper) {
     return (
       <div className="helper-bubble fade-in">
@@ -53,16 +70,18 @@ function Bubble({
 
   return (
     <div className="helper-bubble fade-in">
-      <button className="helper-min-btn" onClick={() => setMinimized(true)} aria-label="تصغير">
-        −
-      </button>
       {isPinned && (
         <button className="helper-pin-close" onClick={onClosePinned} title="إلغاء تثبيت هذه الشخصية">
           ✕
         </button>
       )}
-      {helper.image && (
-        <img className="helper-avatar" src={resolveImageSrc(helper.image, { pendingAsNull: true })} alt={helper.name} decoding="async" />
+      {/* على الموبايل الضغط على الصورة بيصغّر النافذة، زي فقاعة ماسنجر */}
+      {helper.image ? (
+        <img className="helper-avatar" src={resolveImageSrc(helper.image, { pendingAsNull: true })} alt={helper.name} decoding="async" onClick={shrink} />
+      ) : (
+        <span className="helper-avatar helper-avatar-fallback" onClick={shrink}>
+          🧑‍🤝‍🧑
+        </span>
       )}
       <div className="helper-info">
         <div className="helper-name">{helper.name || "مساعد مجهول"}</div>

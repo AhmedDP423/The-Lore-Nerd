@@ -853,7 +853,7 @@ html .map-markers-layer {
 }
 
 /* عناصر خاصة بالموبايل: مخفية على الكمبيوتر */
-.helper-min-btn, .map-blur-bg { display: none; }
+.helper-avatar-fallback, .map-blur-bg { display: none; }
 
 @media (max-width: 640px), (max-width: 900px) and (orientation: portrait) {
   html button, html button * { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
@@ -928,7 +928,7 @@ html .map-markers-layer {
   html .setup-panel .row > .btn { width: auto; flex: 0 0 auto; padding: 10px 14px; font-size: 0.95rem; white-space: nowrap; }
 
   /* المساعد: نافذة تحت المؤقت، والتصغير بيسيب صورته في مكانها */
-  html .helper-bubble { display: block; position: fixed; inset: auto; top: 232px; right: 6px; left: auto; margin: 0; transform: none; animation: none; width: min(80vw, 320px); height: auto; max-height: calc(100dvh - 240px); overflow-y: auto; padding: 10px; z-index: 70; }
+  html .helper-bubble { display: block; position: fixed; inset: auto; top: var(--helper-top, 232px); right: 6px; left: auto; margin: 0; transform: none; animation: none; width: min(80vw, 320px); height: auto; max-height: calc(100dvh - var(--helper-top, 232px) - 8px); overflow-y: auto; padding: 10px; z-index: 70; }
   html .helper-bubble .helper-avatar { position: absolute; top: 10px; right: 10px; width: 52px; height: 52px; margin: 0; }
   html .helper-bubble .helper-name { min-height: 52px; display: flex; align-items: center; padding: 0 62px 0 34px; margin-bottom: 8px; font-size: 1rem; }
   html .helper-bubble .helper-speech { padding: 8px 10px; font-size: 0.88rem; line-height: 1.55; }
@@ -936,12 +936,11 @@ html .map-markers-layer {
   html .helper-bubble .helper-choice-btn { min-height: 0; padding: 7px 8px; gap: 6px; font-size: 0.85rem; }
   html .helper-bubble .helper-choice-btn img { width: 28px; height: 28px; flex: 0 0 28px; }
   html .helper-bubble .helper-choices:has(> :nth-child(4)) { display: grid; grid-template-columns: 1fr 1fr; }
-  html .helper-min-btn { display: block; position: absolute; top: 10px; left: 8px; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--border-soft); background: var(--bg-panel-solid); color: var(--text-primary); z-index: 3; }
-  html .helper-pin-close { left: 44px; right: auto; top: 10px; }
-  html .helper-mini { position: fixed; top: 243px; right: 17px; left: auto; transform: none; animation: none; width: 52px; height: 52px; padding: 0; border-radius: 50%; overflow: hidden; border: 2px solid var(--accent-gold); background: var(--bg-panel-solid); z-index: 70; font-size: 1.4rem; }
+  html .helper-pin-close { left: 8px; right: auto; top: 10px; }
+  html .helper-mini { position: fixed; top: calc(var(--helper-top, 232px) + 11px); right: 17px; left: auto; transform: none; animation: none; width: 52px; height: 52px; padding: 0; border-radius: 50%; overflow: hidden; border: 2px solid var(--accent-gold); background: var(--bg-panel-solid); z-index: 70; font-size: 1.4rem; }
   html .helper-mini img { width: 100%; height: 100%; object-fit: cover; }
   /* سؤال من غير صورة: النص يبدأ تحت الدايرة المصغّرة */
-  html .question-canvas:has(.helper-mini):not(:has(> .question-images)) .question-content-zone { justify-content: flex-start; padding-top: 185px; }
+  html .question-canvas:has(.helper-mini):not(:has(> .question-images)) .question-content-zone { justify-content: flex-start; padding-top: 148px; }
 }
 
 /* شاشات قصيرة: كل حاجة أضغط علشان السكرول يقل */
@@ -955,4 +954,28 @@ html .map-markers-layer {
   html .question-canvas:not(:has(> .question-images)):not(:has(.helper-mini)) .question-content-zone { padding-top: 66px; }
   html .question-footer-zone { min-height: calc(var(--sb-h, 0px) + 46px); padding-top: 2px; }
   html .question-actions .btn { padding-block: 8px; }
+}
+
+@media (max-width: 640px), (max-width: 900px) and (orientation: portrait) {
+  html .helper-bubble .helper-avatar { cursor: pointer; }
+  html .helper-bubble .helper-avatar-fallback { display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 2px solid var(--accent-gold); font-size: 1.4rem; }
+
+  /* القواعد واختيار الأيقونة: نافذة كاملة جوه الشاشة */
+  html .setup-side-box.side-top, html .setup-side-box.side-bottom { position: fixed; inset: 10px; width: auto; max-height: none; margin: 0; transform: none; animation: none; z-index: 60; }
+
+  /* أيقونات التواصل أصغر علشان رقم الإصدار */
+  html .contact-links-row { gap: 6px; }
+  html .contact-link { width: 36px; height: 36px; }
+  html .contact-link svg { width: 18px; height: 18px; }
+
+  /* إنترو المنطقة: زر البدء في سطر، والباقي تحته */
+  html .intro-actions { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+  html .intro-actions .intro-center { grid-column: 1 / -1; grid-row: 1; justify-self: center; }
+  html .intro-actions .intro-side-right { grid-column: 1; grid-row: 2; justify-self: end; }
+  html .intro-actions .intro-side-left { grid-column: 2; grid-row: 2; justify-self: start; }
+  html .intro-actions .btn { max-width: 100%; }
+
+  /* أزرار السؤال أضيق */
+  html .question-actions .btn { width: min(180px, 100%); }
+  html .question-actions:has(.btn-aram-wrong) .btn { width: min(150px, 46%); }
 }

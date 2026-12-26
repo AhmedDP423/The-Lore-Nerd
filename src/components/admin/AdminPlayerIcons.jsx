@@ -1,4 +1,5 @@
 import React, { useRef, useState } from "react";
+import { isRegionIcon } from "../../data/defaultData.js";
 import { useGame } from "../../context/GameContext.jsx";
 import { resolveImageSrc, deleteStoredImage } from "../../storage/imageCache.js";
 import ImageUploadButton from "../ImageUploadButton.jsx";
@@ -21,7 +22,7 @@ const NO_GROUP = "__none";
  */
 export default function AdminPlayerIcons() {
   const { state, actions } = useGame();
-  const icons = state.playerIcons || [];
+  const icons = (state.playerIcons || []).filter((i) => !isRegionIcon(i));
   const groups = state.playerIconGroups || [];
 
   const [collapsed, setCollapsed] = useState({});

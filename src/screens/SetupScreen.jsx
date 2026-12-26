@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { isRegionIcon } from "../data/defaultData.js";
 import { useGame } from "../context/GameContext.jsx";
 import {
   MIN_PARTICIPANTS,
@@ -58,7 +59,7 @@ export default function SetupScreen({ navigate, params = {} }) {
   const { state, actions } = useGame();
   const isEdit = Boolean(params.edit && state.session);
   const returnTo = params.returnTo;
-  const icons = state.playerIcons || [];
+  const icons = (state.playerIcons || []).filter((i) => !isRegionIcon(i));
   const iconGroups = state.playerIconGroups || [];
   // أقسام اختيار الأيقونة: المجموعات (بترتيبها) ثم «بدون مجموعة»، وأي قسم فاضي بيتخفي.
   const pickerSections = [

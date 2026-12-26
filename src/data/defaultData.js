@@ -69,6 +69,11 @@ export function buildDefaultIconGroups() {
   return [{ id: DEFAULT_ICON_GROUP_ID, name: "شعارات المناطق" }];
 }
 
+/** أيقونات المناطق مبقتش متاحة كأيقونات للاعبين. */
+export function isRegionIcon(icon) {
+  return REGION_DEFINITIONS.some((def) => icon.id === `icon_${def.id}` || icon.image === def.defaultMarker);
+}
+
 export function buildDefaultPlayerIcons() {
   return REGION_DEFINITIONS.map((def) => ({
     id: `icon_${def.id}`,
